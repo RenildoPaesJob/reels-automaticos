@@ -29,5 +29,31 @@
       "Take-Two via SaveState/Antihype/Outer Space",
       "Alinea via gta6.house"
     ]
+  },
+  {
+    "data": "2026-11-27",
+    "perfil": "fin",
+    "tema": "Dólar -3,97% no dia (R$ 5,516), maior queda semanal desde 2008; Ibovespa +6,13% e IFIX +5,14% na semana (anúncio de Trabuco na Fazenda)",
+    "fontes": [
+      "Agência Brasil",
+      "Suno",
+      "FIIs.com.br",
+      "BPMoney"
+    ],
+    "post_id": "6b0a0fbc41454797ead119ff",
+    "agendado": "2026-11-27T21:00:00-03:00",
+    "arquivo": "videos/fin/2026-11-27-dolar-semana-trabuco.mp4"
+  },
+  {
+    "data": "2026-11-27",
+    "perfil": "gta",
+    "tema": "1º patch de GTA 6 (01.002.002, 23/11): 7 correções, 603,8 MB no PS5",
+    "fontes": [
+      "notas da Rockstar via Insider Gaming",
+      "gta6.house"
+    ],
+    "post_id": "6b0a0fbc41454797ead11a53",
+    "agendado": "2026-11-27T21:00:00-03:00",
+    "arquivo": "videos/gta/2026-11-27-gta6-primeiro-patch.mp4"
   }
 ]
