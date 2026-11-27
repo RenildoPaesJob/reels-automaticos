@@ -1,0 +1,58 @@
+[
+  {
+    "cena": "hook",
+    "wav": "f1_hook.wav",
+    "fala": 2.667,
+    "lead": 0.35,
+    "segundos": 4.0,
+    "legenda": "Com 20 anos, você já era campeão mundial?"
+  },
+  {
+    "cena": "idade",
+    "wav": "f1_idade.wav",
+    "fala": 7.979,
+    "lead": 0.35,
+    "segundos": 9.23,
+    "legenda": "Kimi Antonelli foi campeão de Fórmula 1 com 20 anos e 68 dias. O recorde era do Vettel, com 23, em 2010."
+  },
+  {
+    "cena": "italia",
+    "wav": "f1_italia.wav",
+    "fala": 3.392,
+    "lead": 0.35,
+    "segundos": 4.64,
+    "legenda": "A Itália esperava esse título havia 73 anos."
+  },
+  {
+    "cena": "vitorias",
+    "wav": "f1_vitorias.wav",
+    "fala": 4.885,
+    "lead": 0.35,
+    "segundos": 6.14,
+    "legenda": "Em 2026, ele já tem 9 vitórias e 402 pontos."
+  },
+  {
+    "cena": "vantagem",
+    "wav": "f1_vantagem.wav",
+    "fala": 3.605,
+    "lead": 0.35,
+    "segundos": 4.86,
+    "legenda": "E abriu 98 pontos de vantagem sobre o Verstappen."
+  },
+  {
+    "cena": "antecedencia",
+    "wav": "f1_antecedencia.wav",
+    "fala": 3.563,
+    "lead": 0.35,
+    "segundos": 4.81,
+    "legenda": "O título veio no México, com 4 GPs de antecedência."
+  },
+  {
+    "cena": "outro",
+    "wav": "f1_outro.wav",
+    "fala": 4.544,
+    "lead": 0.35,
+    "segundos": 5.79,
+    "legenda": "Domingo tem Catar. Sai a 10ª vitória? Deixa teu palpite nos comentários."
+  }
+]

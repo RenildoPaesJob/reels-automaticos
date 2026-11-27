@@ -1,0 +1,12 @@
+{
+  "perfil": "f1",
+  "hook": {"kicker": "Com", "big": "20 ANOS", "sub": "campeão mundial de F1", "ask": "E você, com 20?", "source": "Antonelli · campeão de 2026",
+           "falado": "Com vinte anos, você já era campeão mundial?", "legenda": "Com 20 anos, você já era campeão mundial?"},
+  "cenas": [
+    {"kicker": "A Itália esperava", "to": 73, "suffix": " anos", "label": "por um título de pilotos", "source": "fonte: A Crítica",
+     "falado": "A Itália esperava esse título havia setenta e três anos.", "legenda": "A Itália esperava esse título havia 73 anos."},
+    {"kicker": "E no computador?", "bigText": "PC?", "label": "teste de texto fixo", "stamp": "SELO DE TESTE", "source": "fonte: teste",
+     "falado": "Teste de cena com texto fixo e selo.", "legenda": "Teste de cena com texto fixo e selo."}
+  ],
+  "outro": {"titulo": "SAI A 10ª\nVITÓRIA?", "pill": "Palpite nos comentários", "falado": "Deixa teu palpite nos comentários.", "legenda": "Deixa teu palpite nos comentários."}
+}

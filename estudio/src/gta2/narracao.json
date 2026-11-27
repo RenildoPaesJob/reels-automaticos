@@ -1,0 +1,58 @@
+[
+  {
+    "cena": "hook",
+    "wav": "gta_hook.wav",
+    "fala": 5.696,
+    "lead": 0.35,
+    "segundos": 6.95,
+    "legenda": "GTA 6 faturou US$ 3,79 bilhões em um único dia."
+  },
+  {
+    "cena": "pre",
+    "wav": "gta_pre.wav",
+    "fala": 5.696,
+    "lead": 0.35,
+    "segundos": 6.95,
+    "legenda": "Segundo a Take-Two, foram 32,5 milhões de cópias vendidas antes mesmo do lançamento."
+  },
+  {
+    "cena": "gta5",
+    "wav": "gta_gta5.wav",
+    "fala": 7.104,
+    "lead": 0.35,
+    "segundos": 8.35,
+    "legenda": "Pra comparar: o GTA 5, em 2013, fez US$ 800 milhões no primeiro dia. Quase 5 vezes menos."
+  },
+  {
+    "cena": "ultimato",
+    "wav": "gta_ultimato.wav",
+    "fala": 5.611,
+    "lead": 0.35,
+    "segundos": 6.86,
+    "legenda": "Até Vingadores: Ultimato fez US$ 1,22 bilhão no fim de semana de estreia."
+  },
+  {
+    "cena": "semana",
+    "wav": "gta_semana.wav",
+    "fala": 6.571,
+    "lead": 0.35,
+    "segundos": 7.82,
+    "legenda": "E uma consultoria estima 53 milhões de cópias na primeira semana. Mas a Take-Two ainda não confirmou."
+  },
+  {
+    "cena": "serie",
+    "wav": "gta_serie.wav",
+    "fala": 5.611,
+    "lead": 0.35,
+    "segundos": 6.86,
+    "legenda": "Segundo a Take-Two, a série GTA já soma 480 milhões de cópias vendidas."
+  },
+  {
+    "cena": "outro",
+    "wav": "gta_outro.wav",
+    "fala": 4.885,
+    "lead": 0.35,
+    "segundos": 6.14,
+    "legenda": "E você, já tá jogando? Comenta aí qual foi a primeira coisa que você fez em Vice City."
+  }
+]

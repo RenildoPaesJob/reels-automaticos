@@ -1,0 +1,40 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "GTA 6 faturou em 1 dia",
+    "big": "US$ 3,79 bi",
+    "sub": "maior estreia do entretenimento",
+    "ask": "segundo a Take-Two",
+    "source": "oficial: Take-Two · 20/11/2026",
+    "falado": "GTA 6 faturou três bilhões e setecentos e noventa milhões de dólares em um único dia.",
+    "legenda": "GTA 6 faturou US$ 3,79 bilhões em um único dia."
+  },
+  "cenas": [
+    {
+      "kicker": "Antes de lançar",
+      "to": 32.5,
+      "decimals": 1,
+      "suffix": " mi",
+      "label": "cópias vendidas na pré-venda",
+      "source": "oficial: Take-Two · 20/11",
+      "falado": "Segundo a Take-Two, foram trinta e dois milhões e meio de cópias vendidas antes mesmo do lançamento.",
+      "legenda": "Segundo a Take-Two, foram 32,5 milhões de cópias vendidas antes mesmo do lançamento."
+    },
+    {
+      "kicker": "1ª semana (estimativa)",
+      "to": 53,
+      "suffix": " mi",
+      "label": "cópias, segundo a Alinea Analytics",
+      "stamp": "TAKE-TWO NÃO CONFIRMOU",
+      "source": "via gta6.house",
+      "falado": "E uma consultoria estima cinquenta e três milhões de cópias na primeira semana. Mas a Take-Two ainda não confirmou.",
+      "legenda": "E uma consultoria estima 53 milhões de cópias na primeira semana. Mas a Take-Two ainda não confirmou."
+    }
+  ],
+  "outro": {
+    "titulo": "JÁ TÁ\nJOGANDO?",
+    "pill": "Comenta a 1ª coisa que você fez em Vice City",
+    "falado": "E você, já tá jogando? Comenta aí qual foi a primeira coisa que você fez em Vice City.",
+    "legenda": "E você, já tá jogando? Comenta aí qual foi a primeira coisa que você fez em Vice City."
+  }
+}

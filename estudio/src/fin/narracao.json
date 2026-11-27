@@ -1,0 +1,58 @@
+[
+  {
+    "cena": "hook",
+    "wav": "fii_hook.wav",
+    "fala": 5.269,
+    "lead": 0.35,
+    "segundos": 6.52,
+    "legenda": "Quanto você precisa investir em fundos imobiliários pra ganhar um salário mínimo por mês?"
+  },
+  {
+    "cena": "salario",
+    "wav": "fii_salario.wav",
+    "fala": 4.8,
+    "lead": 0.35,
+    "segundos": 6.05,
+    "legenda": "Em 2026, o salário mínimo é de R$ 1.621."
+  },
+  {
+    "cena": "dy",
+    "wav": "fii_dy.wav",
+    "fala": 5.675,
+    "lead": 0.35,
+    "segundos": 6.92,
+    "legenda": "Os principais FIIs, os do índice IFIX, pagam em média uns 12% ao ano em dividendos."
+  },
+  {
+    "cena": "conta",
+    "wav": "fii_conta.wav",
+    "fala": 11.093,
+    "lead": 0.35,
+    "segundos": 12.34,
+    "legenda": "A conta: R$ 1.621 vezes 12 meses dá R$ 19.452 por ano. Dividindo por 12%, você precisa de uns R$ 162 mil."
+  },
+  {
+    "cena": "faixa",
+    "wav": "fii_faixa.wav",
+    "fala": 5.077,
+    "lead": 0.35,
+    "segundos": 6.33,
+    "legenda": "Dependendo dos fundos, fica entre R$ 150 mil e R$ 177 mil."
+  },
+  {
+    "cena": "risco",
+    "wav": "fii_risco.wav",
+    "fala": 6.805,
+    "lead": 0.35,
+    "segundos": 8.06,
+    "legenda": "Mas atenção: dividendo não é garantido e a cota oscila. Só em novembro, o IFIX caiu 4,4%."
+  },
+  {
+    "cena": "outro",
+    "wav": "fii_outro.wav",
+    "fala": 4.629,
+    "lead": 0.35,
+    "segundos": 5.88,
+    "legenda": "Conteúdo educativo, não é recomendação. Salva pra fazer a sua conta depois."
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "cena": "hook",
+    "wav": "bf_hook.wav",
+    "fala": 6.464,
+    "lead": 0.35,
+    "segundos": 7.71,
+    "legenda": "A Black Friday é amanhã. E 70% das pessoas já se sentiram enganadas nela. Você vai ser o próximo?"
+  },
+  {
+    "cena": "naocai",
+    "wav": "bf_naocai.wav",
+    "fala": 4.501,
+    "lead": 0.35,
+    "segundos": 5.75,
+    "legenda": "Segundo o Procon de São Paulo, quase 40% acham que o preço nem cai."
+  },
+  {
+    "cena": "metade",
+    "wav": "bf_metade.wav",
+    "fala": 8.235,
+    "lead": 0.35,
+    "segundos": 9.48,
+    "legenda": "Primeiro sinal: a metade do dobro. A loja sobe o preço antes, depois anuncia 50% de desconto. E você paga o mesmo de sempre."
+  },
+  {
+    "cena": "cinquenta",
+    "wav": "bf_cinquenta.wav",
+    "fala": 4.736,
+    "lead": 0.35,
+    "segundos": 5.99,
+    "legenda": "Segundo sinal: desconto de mais de 50%. O Procon manda desconfiar."
+  },
+  {
+    "cena": "link",
+    "wav": "bf_link.wav",
+    "fala": 6.784,
+    "lead": 0.35,
+    "segundos": 8.03,
+    "legenda": "Terceiro: oferta que chega por link no WhatsApp ou SMS. Não clica. Digita o site da loja direto no navegador."
+  },
+  {
+    "cena": "pix",
+    "wav": "bf_pix.wav",
+    "fala": 4.544,
+    "lead": 0.35,
+    "segundos": 5.79,
+    "legenda": "E no Pix, confere o nome e o CNPJ de quem vai receber antes de pagar."
+  },
+  {
+    "cena": "outro",
+    "wav": "bf_outro.wav",
+    "fala": 3.008,
+    "lead": 0.35,
+    "segundos": 4.26,
+    "legenda": "Salva esse vídeo e manda pra quem vai comprar amanhã."
+  }
+]

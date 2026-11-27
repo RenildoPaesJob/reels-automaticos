@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/Anton.ttf"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/Inter-SemiBold.otf"); font-weight: 600; }
+      @font-face { font-family: "Inter"; src: url("assets/Inter-ExtraBold.otf"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/Inter-Black.otf"); font-weight: 900; }
+      :root { --bg: {{BG}}; --bg2: {{BG2}}; --lime: {{LIME}}; --cyan: {{CYAN}}; --ink: {{INK}}; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--bg); }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+      .clip { position: absolute; inset: 0; }
+      #bg { background: radial-gradient(ellipse at 50% 35%, var(--bg2) 0%, var(--bg) 70%); }
+      #checker {
+        position: absolute; inset: 0; opacity: .07;
+        background-image: linear-gradient({{LIME}} 2px, transparent 2px), linear-gradient(90deg, {{CYAN}} 2px, transparent 2px); background-size: 120px 120px;
+        -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 55%, #000 100%);
+      }
+      .streak { position: absolute; height: 4px; border-radius: 3px; }
+      #vig { background: radial-gradient(ellipse at 50% 45%, transparent 45%, rgba(3,5,12,.85) 100%); }
+      .stack { position: absolute; left: 110px; right: 110px; text-align: center; }
+      #bar { position: absolute; top: 150px; left: 110px; right: 110px; display: flex; gap: 10px; }
+      #bar i { flex: 1; height: 8px; border-radius: 4px; background: rgba(244,247,255,.18); overflow: hidden; }
+      #bar i:first-child b { display: block; height: 100%; width: 100%; background: var(--lime); transform-origin: 0 50%; }
+      #kicker { top: 340px; font: 800 {{KICKSIZE}}px/1.1 "Inter"; color: var(--lime); letter-spacing: .06em; text-transform: uppercase; }
+      #big {
+        top: 470px; left: 40px; right: 40px; font: 400 {{BIGSIZE}}px/1 "Anton"; color: var(--ink); white-space: nowrap;
+        text-shadow: 0 12px 0 rgba(3,5,12,.9), 0 0 60px rgba(255,255,255,.25);
+      }
+      #sub { top: 870px; font: 900 {{SUBSIZE}}px/1.15 "Inter"; color: var(--ink); }
+      #ask { top: 1060px; font: 900 {{ASKSIZE}}px/1.12 "Inter"; color: var(--bg); }
+      #ask span { display: inline-block; background: var(--lime); padding: 22px 38px 26px; border-radius: 20px;
+        transform: rotate(-2deg); box-shadow: 0 14px 0 rgba(3,5,12,.8); }
+      #source { top: 1360px; font: 600 32px/1 "Inter"; color: var(--ink); }
+      #source b { display: inline-block; font-weight: 600; background: rgba(3,5,12,.85);
+        border: 1px solid rgba(244,247,255,.15); padding: 12px 22px; border-radius: 12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="{{DUR}}" data-width="1080" data-height="1920">
+      <div id="bg" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="0"></div>
+      <div id="fx" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="1">
+        <div id="checker"></div>
+        <div class="streak" style="top:300px;width:420px;background:{{CYAN}};opacity:.3"></div>
+        <div class="streak" style="top:820px;width:640px;background:{{LIME}};opacity:.25"></div>
+        <div class="streak" style="top:1120px;width:360px;background:{{CYAN}};opacity:.3"></div>
+        <div class="streak" style="top:1420px;width:520px;background:{{LIME}};opacity:.22"></div>
+        <div class="streak" style="top:1640px;width:300px;background:{{CYAN}};opacity:.3"></div>
+      </div>
+      <div id="vig" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="2"></div>
+      <div id="text" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="3">
+        <div id="bar"><i><b id="fill"></b></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div id="kicker" class="stack">{{KICKER}}</div>
+        <div id="big" class="stack">{{BIG}}</div>
+        <div id="sub" class="stack">{{SUB}}</div>
+        <div id="ask" class="stack"><span>{{ASK}}</span></div>
+        <div id="source" class="stack"><b>{{SOURCE}}</b></div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#checker", { backgroundPosition: "0px 0px" }, { backgroundPosition: "240px 0px", duration: {{DUR}}, ease: "none" }, 0);
+      gsap.utils.toArray(".streak").forEach((el, i) => {
+        tl.fromTo(el, { x: -700 - i * 120 }, { x: 1300, duration: 1.1 + (i % 3) * 0.35, ease: "none", repeat: {{REPEAT}} }, i * 0.12);
+      });
+      tl.fromTo("#fill", { scaleX: 0 }, { scaleX: 1, duration: {{DUR}}, ease: "none" }, 0);
+      tl.fromTo("#big", { skewX: -16, scale: 1.1 }, { skewX: -6, scale: 1, duration: .45, ease: "power4.out" }, 0);
+      tl.fromTo("#kicker", { y: 20 }, { y: 0, duration: .35, ease: "power3.out" }, 0);
+      tl.fromTo("#sub", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: .35, ease: "power3.out" }, 1.6);
+      tl.fromTo("#ask span", { scale: 0, rotation: -12 }, { scale: 1, rotation: -2, duration: .4, ease: "back.out(2.2)" }, {{ASKAT}});
+      tl.fromTo("#source", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: .3 }, 2.6);
+      tl.to("#big", { scale: 1.05, duration: {{DRIFT}}, ease: "sine.inOut" }, 1.2);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
