@@ -1,0 +1,55 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "1º patch de GTA 6",
+    "big": "7 ajustes",
+    "sub": "versão 01.002.002",
+    "ask": "Já baixou?",
+    "source": "notas da Rockstar via Insider Gaming",
+    "falado": "Você já baixou o primeiro patch de GTA 6?",
+    "legenda": "Você já baixou o 1º patch de GTA 6?"
+  },
+  "cenas": [
+    {
+      "kicker": "Saiu em 23/11",
+      "to": 4,
+      "suffix": " dias",
+      "label": "depois do lançamento (19/11)",
+      "source": "fontes: Insider Gaming · gta6.house",
+      "falado": "A atualização saiu no dia vinte e três, só quatro dias depois do lançamento.",
+      "legenda": "A atualização saiu no dia 23, só 4 dias depois do lançamento."
+    },
+    {
+      "kicker": "Download no PS5",
+      "to": 603.8,
+      "decimals": 1,
+      "suffix": " MB",
+      "label": "no Xbox Series: cerca de 1,6 GB",
+      "source": "fontes: Insider Gaming · gta6.house",
+      "falado": "No PS5 são seiscentos e três megas. No Xbox Series, cerca de um vírgula seis giga.",
+      "legenda": "No PS5 são 603,8 MB. No Xbox Series, cerca de 1,6 GB."
+    },
+    {
+      "kicker": "O que corrigiu",
+      "bigText": "Crashes",
+      "label": "+ autosave e clima que não mudava",
+      "source": "notas da Rockstar via Insider Gaming",
+      "falado": "Corrigiu travamentos, o salvamento automático e o clima que ficava parado por muito tempo.",
+      "legenda": "Corrigiu travamentos, o salvamento automático e o clima que ficava parado por muito tempo."
+    },
+    {
+      "kicker": "E mais",
+      "bigText": "Procurado",
+      "label": "nível de procurado que não sumia",
+      "source": "notas da Rockstar via Insider Gaming",
+      "falado": "E também o nível de procurado que não sumia, ligações de missão que não chegavam e a barra da academia.",
+      "legenda": "E também o nível de procurado que não sumia, ligações de missão que não chegavam e a barra da academia."
+    }
+  ],
+  "outro": {
+    "titulo": "QUAL BUG\nVOCÊ PEGOU?",
+    "pill": "Comenta aí e segue o perfil",
+    "falado": "E você, qual bug pegou? Comenta aí.",
+    "legenda": "E você, qual bug pegou? Comenta aí."
+  }
+}

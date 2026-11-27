@@ -1,0 +1,59 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Dólar nesta sexta (27/11)",
+    "big": "-3,97%",
+    "sub": "fechou a R$ 5,516",
+    "ask": "Você viu?",
+    "source": "fonte: Agência Brasil · 27/11/2026",
+    "falado": "Você viu? O dólar caiu quase quatro por cento só nesta sexta.",
+    "legenda": "Você viu? O dólar caiu quase 4% só nesta sexta."
+  },
+  "cenas": [
+    {
+      "kicker": "Dólar comercial",
+      "to": 5.516,
+      "decimals": 3,
+      "prefix": "R$ ",
+      "label": "maior queda semanal desde out/2008",
+      "source": "fonte: Agência Brasil · 27/11/2026",
+      "falado": "Fechou a cinco reais e cinquenta e dois centavos. Segundo a Agência Brasil, foi a maior queda semanal desde outubro de dois mil e oito.",
+      "legenda": "Fechou a R$ 5,52. Segundo a Agência Brasil, foi a maior queda semanal desde outubro de 2008."
+    },
+    {
+      "kicker": "O gatilho",
+      "bigText": "Fazenda",
+      "label": "Trabuco anunciado ministro p/ 2027",
+      "source": "fontes: Suno · Agência Brasil",
+      "falado": "O gatilho foi o anúncio de Luiz Carlos Trabuco, do conselho do Bradesco, como ministro da Fazenda a partir de dois mil e vinte e sete.",
+      "legenda": "O gatilho foi o anúncio de Luiz Carlos Trabuco, do conselho do Bradesco, como ministro da Fazenda a partir de 2027."
+    },
+    {
+      "kicker": "Ibovespa na semana",
+      "to": 6.13,
+      "decimals": 2,
+      "prefix": "+",
+      "suffix": "%",
+      "label": "fechou a 176.573 pontos",
+      "source": "fontes: Agência Brasil · Suno · FIIs.com.br",
+      "falado": "Na semana, o Ibovespa subiu seis vírgula um três por cento. E o IFIX, dos fundos imobiliários, subiu cinco vírgula um.",
+      "legenda": "Na semana, o Ibovespa subiu 6,13%. E o IFIX, dos fundos imobiliários, subiu 5,1%."
+    },
+    {
+      "kicker": "Mas na sexta",
+      "bigText": "-0,13%",
+      "label": "Ibovespa devolveu mais de 7 mil pontos",
+      "stamp": "MERCADO OSCILA",
+      "source": "fontes: Suno · Agência Brasil · 27/11",
+      "falado": "Mas atenção: nesta sexta, o Ibovespa devolveu mais de sete mil pontos da máxima e fechou em queda. O mercado oscila, e muito.",
+      "legenda": "Mas atenção: nesta sexta, o Ibovespa devolveu mais de 7 mil pontos da máxima e fechou em queda. O mercado oscila, e muito."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "pra entender o mercado",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e segue pra entender o mercado.",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e segue pra entender o mercado."
+  }
+}
