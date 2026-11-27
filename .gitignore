@@ -4,3 +4,4 @@ estudio/tts/
 *.work/
 *.contato.jpg
 .hyperframes/
+__pycache__/
