@@ -1,0 +1,56 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "A Sony confirmou",
+    "big": "39 MI+",
+    "sub": "jogadores de GTA 6 no PS5",
+    "ask": "E você?",
+    "source": "fonte: PlayStation (X e Blog) · 23/11/2026",
+    "falado": "Trinta e nove milhões já jogaram GTA 6 no PS5. E você?",
+    "legenda": "39 milhões já jogaram GTA 6 no PS5. E você?"
+  },
+  "cenas": [
+    {
+      "kicker": "Horas jogadas no PS5",
+      "to": 683,
+      "suffix": " mi",
+      "label": "de 19 a 22/11, segundo a Sony",
+      "source": "fontes: PlayStation via Push Square · TechSpot",
+      "falado": "Segundo a Sony, foram seiscentos e oitenta e três milhões de horas jogadas no fim de semana de estreia.",
+      "legenda": "Segundo a Sony, foram 683 milhões de horas jogadas no fim de semana de estreia."
+    },
+    {
+      "kicker": "Média por jogador",
+      "to": 17.4,
+      "decimals": 1,
+      "suffix": " h",
+      "label": "no fim de semana de estreia",
+      "source": "fontes: PlayStation via Push Square · TechSpot",
+      "falado": "Dá uma média de dezessete vírgula quatro horas por jogador.",
+      "legenda": "Dá uma média de 17,4 horas por jogador."
+    },
+    {
+      "kicker": "No dia recorde de PS5 novos",
+      "to": 70,
+      "suffix": "%",
+      "label": "deles rodaram GTA 6",
+      "source": "fonte: PlayStation Blog via Push Square",
+      "falado": "E no dia recorde de consoles novos conectados, setenta por cento deles rodaram GTA 6.",
+      "legenda": "E no dia recorde de consoles novos conectados, 70% deles rodaram GTA 6."
+    },
+    {
+      "kicker": "Recorde oficial",
+      "bigText": "Nº 1",
+      "label": "maior lançamento da história do PS",
+      "source": "fonte: @PlayStation · 23/11/2026",
+      "falado": "Para a Sony, é o maior lançamento da história do PlayStation.",
+      "legenda": "Para a Sony, é o maior lançamento da história do PlayStation."
+    }
+  ],
+  "outro": {
+    "titulo": "QUANTAS HORAS\nVOCÊ JÁ JOGOU?",
+    "pill": "Conta nos comentários",
+    "falado": "E você, quantas horas já jogou? Conta nos comentários.",
+    "legenda": "E você, quantas horas já jogou? Conta nos comentários."
+  }
+}

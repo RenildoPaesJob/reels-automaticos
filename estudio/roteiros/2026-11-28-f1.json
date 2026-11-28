@@ -1,0 +1,53 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "GP do Catar · sexta (27/11)",
+    "big": "P1 e P1",
+    "sub": "Antonelli liderou TL1 e TL2",
+    "ask": "Alguém segura?",
+    "source": "fontes: PlanetF1 · F1Mania · Terra · 27/11/2026",
+    "falado": "Antonelli voou duas vezes na sexta do Catar.",
+    "legenda": "Antonelli voou duas vezes na sexta do Catar."
+  },
+  "cenas": [
+    {
+      "kicker": "Treino livre 1",
+      "bigText": "1:23.217",
+      "label": "0,507 s à frente de Russell",
+      "source": "fonte: PlanetF1 · 27/11/2026",
+      "falado": "Ele foi o mais rápido no primeiro treino livre, com meio segundo de vantagem sobre George Russell.",
+      "legenda": "Ele foi o mais rápido no TL1, com meio segundo de vantagem sobre George Russell."
+    },
+    {
+      "kicker": "Treino livre 2",
+      "bigText": "1:23.077",
+      "label": "Russell a 0,127 s · Norris 3º",
+      "source": "fontes: F1Mania · Terra · 27/11/2026",
+      "falado": "E repetiu no segundo treino: um minuto, vinte e três segundos e zero setenta e sete. Russell ficou a pouco mais de um décimo.",
+      "legenda": "E repetiu no TL2: 1min23s077. Russell ficou a pouco mais de um décimo."
+    },
+    {
+      "kicker": "Já campeão de 2026",
+      "to": 402,
+      "suffix": " pts",
+      "label": "Verstappen, o 2º, tem 304",
+      "source": "fontes: PlanetF1 · tabela F1Mania após Las Vegas",
+      "falado": "E ele já é o campeão de dois mil e vinte e seis: são quatrocentos e dois pontos, contra trezentos e quatro de Verstappen.",
+      "legenda": "E ele já é o campeão de 2026: são 402 pontos, contra 304 de Verstappen."
+    },
+    {
+      "kicker": "Corrida no domingo",
+      "bigText": "13h",
+      "label": "57 voltas · horário de Brasília",
+      "source": "fontes: Terra · PlanetF1",
+      "falado": "A corrida é domingo, às treze horas de Brasília, com cinquenta e sete voltas. É a penúltima etapa do ano.",
+      "legenda": "A corrida é domingo, às 13h de Brasília, com 57 voltas. É a penúltima etapa do ano."
+    }
+  ],
+  "outro": {
+    "titulo": "QUEM VENCE\nNO CATAR?",
+    "pill": "Palpite nos comentários",
+    "falado": "Quem vence no Catar? Deixa teu palpite nos comentários.",
+    "legenda": "Quem vence no Catar? Deixa teu palpite nos comentários."
+  }
+}

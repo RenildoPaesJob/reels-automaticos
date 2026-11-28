@@ -1,0 +1,61 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Tomate · IPCA-15 de nov/26",
+    "big": "38,9%",
+    "sub": "alta na prévia da inflação",
+    "ask": "Você sentiu?",
+    "source": "fonte: IBGE via CNN Brasil/Reuters · 26/11/2026",
+    "falado": "O tomate subiu quase trinta e nove por cento em novembro. Você sentiu?",
+    "legenda": "O tomate subiu quase 39% em novembro. Você sentiu?"
+  },
+  "cenas": [
+    {
+      "kicker": "Inflação geral (IPCA-15)",
+      "to": 0.22,
+      "decimals": 2,
+      "suffix": "%",
+      "label": "o mercado esperava 0,34%",
+      "source": "fontes: IBGE via CNN Brasil · pesquisa Reuters",
+      "falado": "Mesmo assim, a prévia da inflação de novembro subiu só zero vírgula vinte e dois por cento. O mercado esperava zero vírgula trinta e quatro.",
+      "legenda": "Mesmo assim, a prévia da inflação de novembro subiu só 0,22%. O mercado esperava 0,34%."
+    },
+    {
+      "kicker": "Comida em casa subiu",
+      "to": 2.02,
+      "decimals": 2,
+      "suffix": "%",
+      "label": "cebola +17,43% · carnes +3,65%",
+      "source": "fonte: IBGE via CNN Brasil · 26/11/2026",
+      "falado": "Mas a comida em casa ficou dois por cento mais cara, com cebola e carnes subindo também.",
+      "legenda": "Mas a comida em casa ficou 2% mais cara, com cebola e carnes subindo também."
+    },
+    {
+      "kicker": "Passagem aérea caiu",
+      "to": 9.57,
+      "decimals": 2,
+      "suffix": "%",
+      "label": "e a gasolina caiu 1,23%",
+      "source": "fonte: IBGE via CNN Brasil · 26/11/2026",
+      "falado": "O que segurou foi o transporte: passagem aérea caiu nove e meio por cento, e a gasolina, um vírgula dois.",
+      "legenda": "O que segurou foi o transporte: passagem aérea caiu 9,5%, e a gasolina, 1,2%."
+    },
+    {
+      "kicker": "E a Selic?",
+      "to": 13.75,
+      "decimals": 2,
+      "suffix": "",
+      "label": "% ao ano · próximo Copom: 9/12",
+      "source": "fontes: Copom 04/11/2026 · Rankia",
+      "falado": "A Selic está em treze vírgula setenta e cinco por cento. O Copom decide de novo em nove de dezembro.",
+      "legenda": "A Selic está em 13,75%. O Copom decide de novo em 9 de dezembro."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "pra entender a inflação",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e segue pra entender a inflação.",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e segue pra entender a inflação."
+  }
+}
