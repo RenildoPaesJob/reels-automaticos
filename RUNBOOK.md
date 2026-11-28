@@ -26,7 +26,10 @@ Os IDs dos canais mudam quando o usuário reconecta: **sempre** pegue com `list_
    "Conteúdo educativo. Não é recomendação de investimento."
 4. **Sempre Reel** (`metadata.instagram.type = "reel"`, `shouldShareToFeed: true`), `isAiGenerated: true`
    (narração é voz sintética), `schedulingType: "automatic"`.
-5. **Hashtags:** sempre, no fim da legenda, **no máximo 5** (limite do Instagram), específicas do nicho.
+5. **Hashtags:** sempre, no fim da legenda, **no máximo 5** (limite do Instagram). Obrigatórias (pedido do usuário), nesta ordem:
+   - Finanças: `#reels #viral #financas` + até 2 do tema do dia (ex.: `#educacaofinanceira`, `#selic`).
+   - F1: `#reels #viral #f1` + até 2 do tema do dia (ex.: `#formula1`, `#gpdocatar`).
+   - GTA: exatamente `#reels #viral #gta #gta6 #gamer`.
 6. Não repita tema já postado: confira `historico.json` antes de escolher.
 7. Voz: Kokoro `pm_santa` (já configurada no gerador). O usuário não quer gravar a própria voz.
 
@@ -48,7 +51,7 @@ Os IDs dos canais mudam quando o usuário reconecta: **sempre** pegue com `list_
 5. **Confira o vídeo:** abra `<saida>.mp4.contato.jpg` com a ferramenta de leitura de imagens. Texto cortado,
    sobreposto ou saindo da tela = ajuste o roteiro (encurte) e gere de novo. Apague o `.contato.jpg` depois.
 6. Legenda do post: 1ª linha forte (aparece antes do "mais"), 2–4 frases com os fatos, 1 pergunta/CTA,
-   até 5 hashtags. Passe por `python3 estudio/skills-ptbr/caption_ptbr.py`.
+   as hashtags da regra 5. Passe por `python3 estudio/skills-ptbr/caption_ptbr.py`.
 7. `git add` o MP4 + roteiro + `historico.json` atualizado, commit e `git push origin main`.
 8. Agende no Buffer com `create_post`: vídeo em
    `https://raw.githubusercontent.com/RenildoPaesJob/reels-automaticos/main/videos/<perfil>/<arquivo>.mp4`,
