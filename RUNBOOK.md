@@ -30,6 +30,9 @@ Os IDs dos canais mudam quando o usuário reconecta: **sempre** pegue com `list_
    - Finanças: `#reels #viral #financas` + até 2 do tema do dia (ex.: `#educacaofinanceira`, `#selic`).
    - F1: `#reels #viral #f1` + até 2 do tema do dia (ex.: `#formula1`, `#gpdocatar`).
    - GTA: exatamente `#reels #viral #gta #gta6 #gamer`.
+   - Nas vagas livres (finanças e F1), escolha as hashtags **com maior número de publicações** no Instagram entre as que
+     combinam com o tema: pesquise na web o volume de posts de 3–5 candidatas (ex.: sites de ranking de hashtags) e fique
+     com as maiores. Não use hashtag genérica sem relação com o vídeo.
 6. Não repita tema já postado: confira `historico.json` antes de escolher.
 7. Voz: Kokoro `pm_santa` (já configurada no gerador). O usuário não quer gravar a própria voz.
 
