@@ -55,5 +55,43 @@
     "post_id": "6b0a0fbc41454797ead11a53",
     "agendado": "2026-11-27T21:00:00-03:00",
     "arquivo": "videos/gta/2026-11-27-gta6-primeiro-patch.mp4"
+  },
+  {
+    "data": "2026-11-28",
+    "perfil": "fin",
+    "tema": "IPCA-15 de novembro 0,22% (esperado 0,34%); tomate +38,92%, comida em casa +2,02%, passagem aérea -9,57%; Selic 13,75%, Copom em 9/12",
+    "fontes": [
+      "IBGE via CNN Brasil/Reuters (26/11)",
+      "SouBrasília (Copom 04/11)",
+      "Rankia (calendário Copom)"
+    ],
+    "post_id": "6b0abb0f669c22f85dea936d",
+    "agendado": "2026-11-28T12:00:00-03:00",
+    "arquivo": "videos/fin/2026-11-28-ipca15-novembro-tomate.mp4"
+  },
+  {
+    "data": "2026-11-28",
+    "perfil": "f1",
+    "tema": "GP do Catar: Antonelli lidera TL1 (1:23.217) e TL2 (1:23.077); 402 x 304 pts; corrida domingo 13h, 57 voltas",
+    "fontes": [
+      "PlanetF1",
+      "F1Mania",
+      "Terra"
+    ],
+    "post_id": "6b0abb10039273f88fc5c7d4",
+    "agendado": "2026-11-28T19:00:00-03:00",
+    "arquivo": "videos/f1/2026-11-28-antonelli-domina-sexta-catar.mp4"
+  },
+  {
+    "data": "2026-11-28",
+    "perfil": "gta",
+    "tema": "Sony: 39 mi+ jogadores de GTA 6 no PS5, 683 mi de horas (19-22/11), 17,4 h média, 70% dos PS5 novos, maior lançamento do PlayStation",
+    "fontes": [
+      "@PlayStation / PlayStation Blog (23/11) via Push Square",
+      "TechSpot"
+    ],
+    "post_id": "6b0abb10039273f88fc5c80c",
+    "agendado": "2026-11-28T20:00:00-03:00",
+    "arquivo": "videos/gta/2026-11-28-gta6-39-milhoes-ps5.mp4"
   }
 ]
