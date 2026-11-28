@@ -1,13 +1,13 @@
 {
   "perfil": "f1",
   "hook": {
-    "kicker": "GP do Catar · sexta (27/11)",
-    "big": "P1 e P1",
-    "sub": "Antonelli liderou TL1 e TL2",
+    "kicker": "GP do Catar · treinos livres",
+    "big": "3 de 3",
+    "sub": "Antonelli liderou TL1, TL2 e TL3",
     "ask": "Alguém segura?",
-    "source": "fontes: PlanetF1 · F1Mania · Terra · 27/11/2026",
-    "falado": "Antonelli voou duas vezes na sexta do Catar.",
-    "legenda": "Antonelli voou duas vezes na sexta do Catar."
+    "source": "fontes: PlanetF1 · F1Mania · Terra · Grande Prêmio",
+    "falado": "Antonelli foi o mais rápido nos três treinos do Catar.",
+    "legenda": "Antonelli foi o mais rápido nos três treinos do Catar."
   },
   "cenas": [
     {
@@ -15,16 +15,24 @@
       "bigText": "1:23.217",
       "label": "0,507 s à frente de Russell",
       "source": "fonte: PlanetF1 · 27/11/2026",
-      "falado": "Ele foi o mais rápido no primeiro treino livre, com meio segundo de vantagem sobre George Russell.",
-      "legenda": "Ele foi o mais rápido no TL1, com meio segundo de vantagem sobre George Russell."
+      "falado": "Na sexta, liderou o primeiro treino, meio segundo à frente de George Russell.",
+      "legenda": "Na sexta, liderou o TL1, meio segundo à frente de George Russell."
     },
     {
       "kicker": "Treino livre 2",
       "bigText": "1:23.077",
       "label": "Russell a 0,127 s · Norris 3º",
       "source": "fontes: F1Mania · Terra · 27/11/2026",
-      "falado": "E repetiu no segundo treino: um minuto, vinte e três segundos e zero setenta e sete. Russell ficou a pouco mais de um décimo.",
-      "legenda": "E repetiu no TL2: 1min23s077. Russell ficou a pouco mais de um décimo."
+      "falado": "E repetiu no segundo, com Russell a pouco mais de um décimo.",
+      "legenda": "E repetiu no TL2, com Russell a pouco mais de um décimo."
+    },
+    {
+      "kicker": "Treino livre 3 · sábado",
+      "bigText": "1:22.400",
+      "label": "Russell a 0,249 s · Verstappen 3º",
+      "source": "fontes: Grande Prêmio · F1Mania · 28/11/2026",
+      "falado": "Neste sábado, no terceiro treino, baixou para um minuto, vinte e dois segundos e quatrocentos. Russell foi segundo e Verstappen, terceiro. Bortoleto ficou em décimo segundo.",
+      "legenda": "Neste sábado, no TL3, baixou para 1min22s400. Russell foi 2º e Verstappen, 3º. Bortoleto ficou em 12º."
     },
     {
       "kicker": "Já campeão de 2026",
