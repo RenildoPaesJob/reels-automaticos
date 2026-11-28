@@ -1,55 +1,54 @@
 {
   "perfil": "f1",
   "hook": {
-    "kicker": "GP do Catar · treinos livres",
-    "big": "3 de 3",
-    "sub": "Antonelli liderou TL1, TL2 e TL3",
-    "ask": "Alguém segura?",
-    "source": "fontes: PlanetF1 · F1Mania · Terra · Grande Prêmio",
-    "falado": "Antonelli foi o mais rápido nos três treinos do Catar.",
-    "legenda": "Antonelli foi o mais rápido nos três treinos do Catar."
+    "kicker": "GP do Catar · classificação",
+    "big": "POLE",
+    "sub": "Russell superou Antonelli",
+    "ask": "Vira amanhã?",
+    "source": "fontes: F1Mania · PlanetF1 · Crash.net · 28/11/2026",
+    "falado": "Russell tirou a pole do Antonelli no Catar.",
+    "legenda": "Russell tirou a pole do Antonelli no Catar."
   },
   "cenas": [
     {
-      "kicker": "Treino livre 1",
-      "bigText": "1:23.217",
-      "label": "0,507 s à frente de Russell",
-      "source": "fonte: PlanetF1 · 27/11/2026",
-      "falado": "Na sexta, liderou o primeiro treino, meio segundo à frente de George Russell.",
-      "legenda": "Na sexta, liderou o TL1, meio segundo à frente de George Russell."
+      "kicker": "Pole de Russell",
+      "bigText": "1:21.695",
+      "label": "Antonelli a 0,128 s · 1ª fila Mercedes",
+      "source": "fontes: F1Mania · PlanetF1 · Crash.net",
+      "falado": "George Russell cravou um minuto, vinte e um segundos e seiscentos e noventa e cinco. Antonelli ficou a pouco mais de um décimo, e a Mercedes fechou a primeira fila.",
+      "legenda": "George Russell cravou 1min21s695. Antonelli ficou a pouco mais de um décimo, e a Mercedes fechou a primeira fila."
     },
     {
-      "kicker": "Treino livre 2",
-      "bigText": "1:23.077",
-      "label": "Russell a 0,127 s · Norris 3º",
-      "source": "fontes: F1Mania · Terra · 27/11/2026",
-      "falado": "E repetiu no segundo, com Russell a pouco mais de um décimo.",
-      "legenda": "E repetiu no TL2, com Russell a pouco mais de um décimo."
+      "kicker": "Antonelli nos treinos",
+      "bigText": "3 de 3",
+      "label": "liderou TL1, TL2 e TL3, mas larga em 2º",
+      "source": "fontes: PlanetF1 · F1Mania · Grande Prêmio",
+      "falado": "E olha que o Antonelli tinha liderado os três treinos livres do fim de semana.",
+      "legenda": "E olha que o Antonelli tinha liderado os três treinos livres do fim de semana."
     },
     {
-      "kicker": "Treino livre 3 · sábado",
-      "bigText": "1:22.400",
-      "label": "Russell a 0,249 s · Verstappen 3º",
-      "source": "fontes: Grande Prêmio · F1Mania · 28/11/2026",
-      "falado": "Neste sábado, no terceiro treino, baixou para um minuto, vinte e dois segundos e quatrocentos. Russell foi segundo e Verstappen, terceiro. Bortoleto ficou em décimo segundo.",
-      "legenda": "Neste sábado, no TL3, baixou para 1min22s400. Russell foi 2º e Verstappen, 3º. Bortoleto ficou em 12º."
+      "kicker": "Segunda fila",
+      "bigText": "Norris 3º",
+      "label": "Piastri 4º · Hadjar 5º · Verstappen 6º",
+      "source": "fontes: F1Mania · PlanetF1 · 28/11/2026",
+      "falado": "Lando Norris larga em terceiro, Piastri em quarto, Hadjar em quinto e Verstappen só em sexto.",
+      "legenda": "Lando Norris larga em 3º, Piastri em 4º, Hadjar em 5º e Verstappen só em 6º."
     },
     {
-      "kicker": "Já campeão de 2026",
-      "to": 402,
-      "suffix": " pts",
-      "label": "Verstappen, o 2º, tem 304",
-      "source": "fontes: PlanetF1 · tabela F1Mania após Las Vegas",
-      "falado": "E ele já é o campeão de dois mil e vinte e seis: são quatrocentos e dois pontos, contra trezentos e quatro de Verstappen.",
-      "legenda": "E ele já é o campeão de 2026: são 402 pontos, contra 304 de Verstappen."
+      "kicker": "Brasileiros no grid",
+      "bigText": "13º e 15º",
+      "label": "Bortoleto e Câmara pararam no Q2",
+      "source": "fontes: F1Mania · PlanetF1 · 28/11/2026",
+      "falado": "Gabriel Bortoleto larga em décimo terceiro e Rafael Câmara em décimo quinto. Os dois pararam no Q2.",
+      "legenda": "Gabriel Bortoleto larga em 13º e Rafael Câmara em 15º. Os dois pararam no Q2."
     },
     {
       "kicker": "Corrida no domingo",
       "bigText": "13h",
       "label": "57 voltas · horário de Brasília",
       "source": "fontes: Terra · PlanetF1",
-      "falado": "A corrida é domingo, às treze horas de Brasília, com cinquenta e sete voltas. É a penúltima etapa do ano.",
-      "legenda": "A corrida é domingo, às 13h de Brasília, com 57 voltas. É a penúltima etapa do ano."
+      "falado": "A corrida é domingo, às treze horas de Brasília, com cinquenta e sete voltas.",
+      "legenda": "A corrida é domingo, às 13h de Brasília, com 57 voltas."
     }
   ],
   "outro": {
