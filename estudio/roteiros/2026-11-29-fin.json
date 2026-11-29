@@ -1,0 +1,57 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "IGP-M · inflação do aluguel",
+    "big": "6,26%",
+    "sub": "em 12 meses até novembro",
+    "ask": "Confere o seu",
+    "source": "fonte: FGV via O Povo/Estadão · Terra/Reuters · 27/11/2026",
+    "falado": "Cuidado: seu aluguel pode subir seis vírgula vinte e seis por cento.",
+    "legenda": "Cuidado: seu aluguel pode subir 6,26%."
+  },
+  "cenas": [
+    {
+      "kicker": "IGP-M de novembro",
+      "to": 1.24,
+      "decimals": 2,
+      "suffix": "%",
+      "label": "outubro foi 1,47% · mediana esperada 1,05%",
+      "source": "fonte: FGV via O Povo (Projeções Broadcast)",
+      "falado": "Só em novembro, o IGP-M subiu um vírgula vinte e quatro por cento, acima da mediana esperada pelo mercado, de um vírgula zero cinco.",
+      "legenda": "Só em novembro, o IGP-M subiu 1,24%, acima da mediana esperada pelo mercado, de 1,05%."
+    },
+    {
+      "kicker": "Quem puxou a alta",
+      "to": 1.62,
+      "decimals": 2,
+      "suffix": "%",
+      "label": "preços ao produtor (IPA) em novembro",
+      "source": "fonte: FGV via O Povo · 27/11/2026",
+      "falado": "Quem puxou foram os preços ao produtor, que subiram um vírgula sessenta e dois por cento, com tomate e cebola no topo.",
+      "legenda": "Quem puxou foram os preços ao produtor, que subiram 1,62%, com tomate e cebola no topo."
+    },
+    {
+      "kicker": "Exemplo: aluguel de R$ 2.000",
+      "bigText": "R$ 2.125",
+      "label": "se o reajuste for pelos 6,26% (+R$ 125,20)",
+      "source": "conta: R$ 2.000 × 1,0626 = R$ 2.125,20",
+      "falado": "Num aluguel de dois mil reais reajustado por esses seis vírgula vinte e seis por cento, a parcela vai para dois mil cento e vinte e cinco reais.",
+      "legenda": "Num aluguel de R$ 2.000 reajustado por esses 6,26%, a parcela vai para R$ 2.125,20."
+    },
+    {
+      "kicker": "Antes de assinar",
+      "bigText": "Contrato",
+      "label": "veja o índice e o mês do reajuste",
+      "source": "o índice usado é o que está no contrato",
+      "falado": "Vale olhar no contrato qual índice e qual mês valem para o seu reajuste. Dá pra negociar.",
+      "legenda": "Vale olhar no contrato qual índice e qual mês valem para o seu reajuste. Dá pra negociar."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "pra conferir seu reajuste",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva pra conferir seu reajuste.",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva pra conferir seu reajuste."
+  }
+}
