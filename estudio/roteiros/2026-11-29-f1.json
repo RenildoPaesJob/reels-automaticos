@@ -1,0 +1,61 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "GP do Catar · corrida",
+    "big": "+31 s",
+    "sub": "Antonelli venceu com sobra",
+    "ask": "Foi fácil?",
+    "source": "fontes: The Race · RaceFans · F1Mania · 29/11/2026",
+    "falado": "Pare tudo: Antonelli venceu no Catar por trinta e um segundos.",
+    "legenda": "Pare tudo: Antonelli venceu no Catar por 31 segundos."
+  },
+  "cenas": [
+    {
+      "kicker": "Vitória no Catar",
+      "bigText": "+31.476",
+      "label": "Antonelli à frente de Russell em 57 voltas",
+      "source": "fontes: The Race · F1Mania · 29/11/2026",
+      "falado": "Kimi Antonelli terminou trinta e um segundos e quatrocentos e setenta e seis à frente de George Russell.",
+      "legenda": "Kimi Antonelli terminou 31s476 à frente de George Russell."
+    },
+    {
+      "kicker": "O que travou Russell",
+      "bigText": "Dano",
+      "label": "carro danificado desde a volta 2",
+      "source": "fontes: The Race · F1Mania (rádio da equipe)",
+      "falado": "Russell, que largou na pole, correu com o carro danificado desde a segunda volta e perdeu a liderança no pit stop.",
+      "legenda": "Russell, que largou na pole, correu com o carro danificado desde a 2ª volta e perdeu a liderança no pit stop."
+    },
+    {
+      "kicker": "Pódio e top 5",
+      "bigText": "Piastri 3º",
+      "label": "Verstappen 4º · Norris 5º",
+      "source": "fontes: The Race · RaceFans · F1Mania",
+      "falado": "Oscar Piastri completou o pódio. Verstappen foi quarto e Norris, quinto.",
+      "legenda": "Oscar Piastri completou o pódio. Verstappen foi 4º e Norris, 5º."
+    },
+    {
+      "kicker": "Brasileiros",
+      "bigText": "10º e 16º",
+      "label": "Bortoleto pontuou · Câmara largou em 18º",
+      "source": "fontes: The Race · RaceFans · F1Mania",
+      "falado": "Gabriel Bortoleto foi décimo e marcou ponto. Rafael Câmara, que largou em décimo oitavo, terminou em décimo sexto.",
+      "legenda": "Gabriel Bortoleto foi 10º e marcou ponto. Rafael Câmara, que largou em 18º, terminou em 16º."
+    },
+    {
+      "kicker": "Campeonato",
+      "to": 427,
+      "suffix": " pts",
+      "label": "Antonelli · 111 à frente de Verstappen",
+      "source": "fontes: RaceFans · F1Mania · 29/11/2026",
+      "falado": "Já campeão, Antonelli soma quatrocentos e vinte e sete pontos, cento e onze à frente de Verstappen. Falta só Abu Dhabi.",
+      "legenda": "Já campeão, Antonelli soma 427 pontos, 111 à frente de Verstappen. Falta só Abu Dhabi."
+    }
+  ],
+  "outro": {
+    "titulo": "QUEM VENCE\nEM ABU DHABI?",
+    "pill": "Palpite nos comentários",
+    "falado": "Quem vence em Abu Dhabi? Deixa teu palpite nos comentários.",
+    "legenda": "Quem vence em Abu Dhabi? Deixa teu palpite nos comentários."
+  }
+}
