@@ -108,7 +108,9 @@
     "hashtags": "#reels #viral #financas #aluguel #economia",
     "post_id": "6b0c09306bb6589bea6cd525",
     "agendado": "2026-11-29T12:00:00-03:00",
-    "arquivo": "videos/fin/2026-11-29-igpm-aluguel-6-26.mp4"
+    "arquivo": "videos/fin/2026-11-29-igpm-aluguel-6-26.mp4",
+    "status": "publicado",
+    "link": "https://www.instagram.com/reel/DgVGlJcJCjy/"
   },
   {
     "data": "2026-11-29",
@@ -122,5 +124,19 @@
     "post_id": "6b0c0a2ab0c89c1e602279e7",
     "agendado": "2026-11-29T20:00:00-03:00",
     "arquivo": "videos/gta/2026-11-29-alinea-53-milhoes-semana.mp4"
+  },
+  {
+    "data": "2026-11-29",
+    "perfil": "f1",
+    "tema": "GP do Catar, corrida: Antonelli vence com 31s476 sobre Russell (carro danificado desde a volta 2); Piastri 3º, Verstappen 4º, Norris 5º; Bortoleto 10º, Câmara 16º (largou 18º); Antonelli 427 pts, 111 à frente de Verstappen",
+    "fontes": [
+      "The Race (29/11)",
+      "RaceFans (29/11)",
+      "F1Mania (29/11)"
+    ],
+    "hashtags": "#reels #viral #f1 #formula1 #motorsport",
+    "post_id": "6b0c7137fdca5b4894f271d5",
+    "agendado": "2026-11-29T19:00:00-03:00",
+    "arquivo": "videos/f1/2026-11-29-antonelli-vence-catar.mp4"
   }
 ]
