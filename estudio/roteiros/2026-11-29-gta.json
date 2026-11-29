@@ -1,0 +1,56 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Estimativa da Alinea Analytics",
+    "big": "53 MI",
+    "sub": "cópias na 1ª semana (não oficial)",
+    "ask": "Você comprou?",
+    "source": "estimativa Alinea via Wccftech · MakeTechEasier · 28/11/2026",
+    "falado": "Pare tudo: GTA 6 pode ter vendido cinquenta e três milhões em sete dias.",
+    "legenda": "Pare tudo: GTA 6 pode ter vendido 53 milhões em 7 dias."
+  },
+  "cenas": [
+    {
+      "kicker": "Receita estimada",
+      "bigText": "US$ 4,7 bi",
+      "label": "na primeira semana, segundo a Alinea",
+      "stamp": "ESTIMATIVA · NÃO OFICIAL",
+      "source": "estimativa Alinea via Wccftech · 28/11/2026",
+      "falado": "A consultoria Alinea estima quatro vírgula sete bilhões de dólares em receita na primeira semana.",
+      "legenda": "A consultoria Alinea estima US$ 4,7 bilhões em receita na primeira semana."
+    },
+    {
+      "kicker": "PS5 x Xbox",
+      "bigText": "40 x 13",
+      "label": "milhões de cópias, pela estimativa",
+      "stamp": "ESTIMATIVA · NÃO OFICIAL",
+      "source": "estimativa Alinea via Wccftech · MakeTechEasier",
+      "falado": "Pela conta deles, quarenta milhões no PS5 e treze milhões no Xbox.",
+      "legenda": "Pela conta deles, 40 milhões no PS5 e 13 milhões no Xbox."
+    },
+    {
+      "kicker": "Jogando sem parar",
+      "to": 7,
+      "suffix": " mi",
+      "label": "jogadores com mais de 50 horas",
+      "stamp": "ESTIMATIVA · NÃO OFICIAL",
+      "source": "estimativa Alinea via Wccftech · 28/11/2026",
+      "falado": "E cerca de sete milhões de jogadores já teriam passado de cinquenta horas de jogo.",
+      "legenda": "E cerca de 7 milhões de jogadores já teriam passado de 50 horas de jogo."
+    },
+    {
+      "kicker": "Número oficial?",
+      "bigText": "Ainda não",
+      "label": "a Take-Two não divulgou vendas da semana",
+      "source": "segundo MakeTechEasier · 28/11/2026",
+      "falado": "Detalhe: a Take-Two ainda não divulgou o número oficial da primeira semana.",
+      "legenda": "Detalhe: a Take-Two ainda não divulgou o número oficial da primeira semana."
+    }
+  ],
+  "outro": {
+    "titulo": "PS5 OU\nXBOX?",
+    "pill": "Conta nos comentários",
+    "falado": "E você, joga no PS5 ou no Xbox? Conta nos comentários.",
+    "legenda": "E você, joga no PS5 ou no Xbox? Conta nos comentários."
+  }
+}
