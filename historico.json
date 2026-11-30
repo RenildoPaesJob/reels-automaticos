@@ -138,5 +138,48 @@
     "post_id": "6b0c7137fdca5b4894f271d5",
     "agendado": "2026-11-29T19:00:00-03:00",
     "arquivo": "videos/f1/2026-11-29-antonelli-vence-catar.mp4"
+  },
+  {
+    "data": "2026-11-30",
+    "perfil": "fin",
+    "tema": "Desemprego (PNAD/IBGE) 5,1% no trimestre até out/2026, iguala mínima da série (dez/2025, série desde 2012); 5,4% um ano antes; 5,2% em jul-set",
+    "fontes": [
+      "IBGE via Agência Brasil (27/11)",
+      "BM&C (27/11)",
+      "Atlas Público (27/11)"
+    ],
+    "hashtags": "#reels #viral #financas #economia #emprego",
+    "post_id": "6b0d5bd35eb6485c3ebf0f37",
+    "agendado": "2026-11-30T12:00:00-03:00",
+    "arquivo": "videos/fin/2026-11-30-desemprego-5-1-recorde.mp4"
+  },
+  {
+    "data": "2026-11-30",
+    "perfil": "f1",
+    "tema": "O que falta decidir em Abu Dhabi: 3º lugar Russell 282 x Hamilton 275 x Norris 274; Red Bull e McLaren empatadas com 456; Antonelli campeão com 427 e 10 vitórias; Bortoleto 14º (15 pts), Câmara sem pontos; corrida 6/12 às 10h de Brasília",
+    "fontes": [
+      "Grande Prêmio (29/11)",
+      "Terra (29/11)",
+      "Mix Vale (29/11)",
+      "B3yond (24/11)"
+    ],
+    "hashtags": "#reels #viral #f1 #racing #motorsport",
+    "post_id": "6b0d5bd49a5a795287ab9dbd",
+    "agendado": "2026-11-30T19:00:00-03:00",
+    "arquivo": "videos/f1/2026-11-30-abu-dhabi-o-que-falta.mp4"
+  },
+  {
+    "data": "2026-11-30",
+    "perfil": "gta",
+    "tema": "Atualização 01.003.000 de GTA 6 (30/11): corrige progresso travado nas missões, clima, tela preta, crashes, GPS; 1,178 GB PS5 / 2,4 GB Xbox; liberação em fases até ~6h; patch anterior (23/11) teve 7 correções",
+    "fontes": [
+      "notas da Rockstar via Beebom e GTA6BUGS (30/11)",
+      "Instant Gaming / PlayStation Game Size (30/11)",
+      "tbreak (27/11)"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "post_id": "6b0d5bd5188215d5dd4e4486",
+    "agendado": "2026-11-30T20:00:00-03:00",
+    "arquivo": "videos/gta/2026-11-30-gta6-update-01-003-000.mp4"
   }
 ]
