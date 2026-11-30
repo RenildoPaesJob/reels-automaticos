@@ -31,15 +31,20 @@ Os IDs dos canais mudam quando o usuário reconecta: **sempre** pegue com `list_
    - F1: `#reels #viral #f1` + até 2 do tema do dia (ex.: `#formula1`, `#gpdocatar`).
    - GTA: exatamente `#reels #viral #gta #gta6 #gamer`.
    - Nas vagas livres (finanças e F1), escolha as hashtags **com maior número de publicações** no Instagram entre as que
-     combinam com o tema: pesquise na web o volume de posts de 3–5 candidatas (ex.: sites de ranking de hashtags) e fique
+     combinam com o tema: pesquise com o Firecrawl o volume de posts de 3–5 candidatas (ex.: sites de ranking de hashtags) e fique
      com as maiores. Não use hashtag genérica sem relação com o vídeo.
 6. Não repita tema já postado: confira `historico.json` antes de escolher.
 7. Voz: Kokoro `pm_santa` (já configurada no gerador). O usuário não quer gravar a própria voz.
+8. **Pesquisa na web sempre com o Firecrawl** (pedido do usuário): temas, checagem de fatos, horários e volume de
+   hashtags. Buscar com `firecrawl_search` (`sources: ["web"]` ou `["news"]`, `domainTools: false`); ler página com
+   `firecrawl_scrape` (`formats: ["markdown"]`, `onlyMainContent: true`, `maxAge: 0` para notícia do dia).
+   `firecrawl_agent` só se busca + scrape não resolverem. Não use WebSearch/WebFetch enquanto o Firecrawl funcionar.
+   Fallback só se as ferramentas não aparecerem na sessão ou falharem 2 vezes seguidas; aí avise no resumo.
 
 ## Passo a passo
 
 1. `bash estudio/setup.sh`
-2. Para cada perfil, escolha o tema do dia: algo **recente** (últimos dias) e com dados concretos.
+2. Para cada perfil, escolha o tema do dia (pesquisando com o Firecrawl, regra 8): algo **recente** (últimos dias) e com dados concretos.
    - F1: resultados, classificação, recordes, calendário, estatísticas. (Use o calendário: véspera de GP = prévia; pós-GP = resumo.)
    - Finanças: Selic/Copom, IPCA, IFIX, dividendos, Ibovespa, Tesouro, contas práticas (ex.: quanto investir para X por mês).
    - GTA 6: números oficiais da Take-Two/Rockstar, atualizações, curiosidades confirmadas.
