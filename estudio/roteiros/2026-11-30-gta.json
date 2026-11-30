@@ -1,0 +1,60 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "GTA 6 · novo patch",
+    "big": "01.003.000",
+    "sub": "liberada hoje, 30/11",
+    "ask": "Já baixou?",
+    "source": "notas da Rockstar via Beebom · GTA6BUGS · 30/11/2026",
+    "falado": "Pare tudo: seu GTA 6 travou? Saiu a correção.",
+    "legenda": "Pare tudo: seu GTA 6 travou? Saiu a correção."
+  },
+  "cenas": [
+    {
+      "kicker": "Correção principal",
+      "bigText": "Softlock",
+      "label": "progresso travado nos capítulos",
+      "source": "notas da Rockstar via Beebom · GTA6BUGS · 30/11",
+      "falado": "A atualização zero um ponto zero zero três corrige o progresso travado nas missões da história.",
+      "legenda": "A atualização 01.003.000 corrige o progresso travado nas missões da história."
+    },
+    {
+      "kicker": "Também corrigido",
+      "bigText": "Clima",
+      "label": "clima travado · tela preta · GPS",
+      "source": "notas da Rockstar via Beebom · 30/11/2026",
+      "falado": "Também entram correções de clima travado, tela preta, travamentos e GPS.",
+      "legenda": "Também entram correções de clima travado, tela preta, travamentos e GPS."
+    },
+    {
+      "kicker": "Tamanho",
+      "bigText": "1,178 GB",
+      "label": "no PS5 · 2,4 GB no Xbox Series",
+      "source": "fontes: Beebom · Instant Gaming · 30/11/2026",
+      "falado": "No PS5, o download tem um vírgula cento e setenta e oito gigas. No Xbox, dois vírgula quatro.",
+      "legenda": "No PS5, o download tem 1,178 GB. No Xbox, 2,4 GB."
+    },
+    {
+      "kicker": "Liberação em fases",
+      "bigText": "até 6 h",
+      "label": "para chegar a todos no PS5",
+      "source": "PlayStation Game Size via Instant Gaming · Beebom",
+      "falado": "A liberação é em fases: pode levar até seis horas para chegar a todo mundo no PS5.",
+      "legenda": "A liberação é em fases: pode levar até 6 horas para chegar a todo mundo no PS5."
+    },
+    {
+      "kicker": "Patch anterior",
+      "bigText": "7 correções",
+      "label": "na versão 01.002.002, de 23/11",
+      "source": "fonte: tbreak · 27/11/2026",
+      "falado": "O patch anterior, de vinte e três de novembro, trouxe só sete correções.",
+      "legenda": "O patch anterior, de 23 de novembro, trouxe só 7 correções."
+    }
+  ],
+  "outro": {
+    "titulo": "O PATCH\nRESOLVEU?",
+    "pill": "Conta nos comentários",
+    "falado": "E aí, o patch resolveu teu jogo? Conta nos comentários.",
+    "legenda": "E aí, o patch resolveu teu jogo? Conta nos comentários."
+  }
+}

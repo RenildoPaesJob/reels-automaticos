@@ -1,0 +1,60 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "F1 · o que falta decidir",
+    "big": "7 pts",
+    "sub": "Russell x Hamilton pelo 3º lugar",
+    "ask": "Quem fica?",
+    "source": "fontes: Grande Prêmio · Terra · 29/11/2026",
+    "falado": "Pare tudo: sete pontos decidem o terceiro lugar da F1.",
+    "legenda": "Pare tudo: 7 pontos decidem o 3º lugar da F1."
+  },
+  "cenas": [
+    {
+      "kicker": "3º no Mundial",
+      "bigText": "282 x 275",
+      "label": "Russell x Hamilton · Norris tem 274",
+      "source": "fontes: Grande Prêmio · Terra · após o GP do Catar",
+      "falado": "Russell tem duzentos e oitenta e dois pontos, Hamilton tem duzentos e setenta e cinco e Norris, duzentos e setenta e quatro. A vitória vale vinte e cinco.",
+      "legenda": "Russell tem 282 pontos, Hamilton tem 275 e Norris, 274. A vitória vale 25."
+    },
+    {
+      "kicker": "Construtores",
+      "bigText": "456 x 456",
+      "label": "Red Bull e McLaren empatadas",
+      "source": "fontes: Grande Prêmio · Terra · 29/11/2026",
+      "falado": "Entre as equipes, Red Bull e McLaren estão empatadas com quatrocentos e cinquenta e seis pontos.",
+      "legenda": "Entre as equipes, Red Bull e McLaren estão empatadas com 456 pontos."
+    },
+    {
+      "kicker": "Já decidido",
+      "bigText": "427 pts",
+      "label": "Antonelli campeão · 10 vitórias",
+      "source": "fontes: Grande Prêmio · Terra · Mix Vale",
+      "falado": "O título já é de Antonelli, com quatrocentos e vinte e sete pontos e dez vitórias. Verstappen garantiu o vice.",
+      "legenda": "O título já é de Antonelli, com 427 pontos e 10 vitórias. Verstappen garantiu o vice."
+    },
+    {
+      "kicker": "Brasileiros",
+      "bigText": "15 pts",
+      "label": "Bortoleto é 14º · Câmara sem pontos",
+      "source": "fontes: Grande Prêmio · Terra · 29/11/2026",
+      "falado": "Gabriel Bortoleto é décimo quarto, com quinze pontos. Rafael Câmara ainda busca o primeiro ponto.",
+      "legenda": "Gabriel Bortoleto é 14º, com 15 pontos. Rafael Câmara ainda busca o 1º ponto."
+    },
+    {
+      "kicker": "Última etapa",
+      "bigText": "6/12 · 10h",
+      "label": "GP de Abu Dhabi · horário de Brasília",
+      "source": "fontes: B3yond · Mix Vale",
+      "falado": "Tudo se decide em Abu Dhabi, domingo, dia seis, às dez da manhã de Brasília.",
+      "legenda": "Tudo se decide em Abu Dhabi, domingo, dia 6, às 10h de Brasília."
+    }
+  ],
+  "outro": {
+    "titulo": "QUEM FICA\nEM 3º?",
+    "pill": "Palpite nos comentários",
+    "falado": "Quem termina em terceiro? Deixa teu palpite nos comentários.",
+    "legenda": "Quem termina em 3º? Deixa teu palpite nos comentários."
+  }
+}

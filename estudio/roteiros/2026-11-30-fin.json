@@ -1,0 +1,57 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Desemprego · PNAD/IBGE",
+    "big": "5,1%",
+    "sub": "trimestre até outubro de 2026",
+    "ask": "Sentiu aí?",
+    "source": "fonte: IBGE via Agência Brasil · BM&C · Atlas Público · 27/11/2026",
+    "falado": "Pare tudo: desemprego em cinco vírgula um por cento, igual ao recorde.",
+    "legenda": "Pare tudo: desemprego em 5,1%, igual ao recorde."
+  },
+  "cenas": [
+    {
+      "kicker": "Mínima da série",
+      "bigText": "Empate",
+      "label": "iguala dez/2025 · série desde 2012",
+      "source": "fonte: IBGE via BM&C · Atlas Público · 27/11/2026",
+      "falado": "A taxa do trimestre até outubro igualou a mínima da série do IBGE, iniciada em dois mil e doze, registrada antes em dezembro de dois mil e vinte e cinco.",
+      "legenda": "A taxa do trimestre até outubro igualou a mínima da série do IBGE, iniciada em 2012, registrada antes em dezembro de 2025."
+    },
+    {
+      "kicker": "Um ano atrás",
+      "to": 5.4,
+      "decimals": 1,
+      "suffix": "%",
+      "label": "mesmo trimestre de 2025 · -0,3 ponto",
+      "source": "fonte: IBGE via Atlas Público · 27/11/2026",
+      "falado": "No mesmo trimestre do ano passado, o desemprego estava em cinco vírgula quatro por cento.",
+      "legenda": "No mesmo trimestre do ano passado, o desemprego estava em 5,4%."
+    },
+    {
+      "kicker": "Trimestre anterior",
+      "to": 5.2,
+      "decimals": 1,
+      "suffix": "%",
+      "label": "julho a setembro de 2026 · -0,1 ponto",
+      "source": "fonte: IBGE via Atlas Público · BM&C",
+      "falado": "E no trimestre de julho a setembro, estava em cinco vírgula dois.",
+      "legenda": "E no trimestre de julho a setembro, estava em 5,2%."
+    },
+    {
+      "kicker": "Na prática",
+      "bigText": "Reserva",
+      "label": "emprego em alta não dispensa reserva",
+      "source": "dica de educação financeira",
+      "falado": "Mesmo com emprego em alta, vale manter uma reserva de emergência para imprevistos.",
+      "legenda": "Mesmo com emprego em alta, vale manter uma reserva de emergência para imprevistos."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem procura emprego",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e manda pra quem está procurando emprego.",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e manda pra quem está procurando emprego."
+  }
+}
