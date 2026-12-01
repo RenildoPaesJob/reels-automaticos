@@ -1,0 +1,52 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "GTA 6 · o que vem depois",
+    "big": "Expansão",
+    "sub": "Rockstar quer crescer para os lados",
+    "ask": "Quer DLC?",
+    "source": "Phil Hooker (Rockstar) via Push Square · Kotaku · 30/11/2026",
+    "falado": "Pare tudo: a Rockstar falou do futuro do GTA 6.",
+    "legenda": "Pare tudo: a Rockstar falou do futuro do GTA 6."
+  },
+  "cenas": [
+    {
+      "kicker": "Palavra da Rockstar",
+      "bigText": "Sideways",
+      "label": "mais para os lados que para cima",
+      "source": "Phil Hooker a Jason Schreier (out/2026) via Push Square",
+      "falado": "Phil Hooker, da Rockstar, disse que o motor, as ferramentas e a equipe do jogo permitem fazer tudo mais rápido, crescendo mais para os lados do que para cima.",
+      "legenda": "Phil Hooker, da Rockstar, disse que o motor, as ferramentas e a equipe do jogo permitem fazer tudo mais rápido, crescendo mais para os lados do que para cima."
+    },
+    {
+      "kicker": "Tradução",
+      "bigText": "+ rápido",
+      "label": "mais conteúdo em menos tempo",
+      "source": "Jason Schreier no podcast Pablo Torre Finds Out via Push Square · 30/11",
+      "falado": "O jornalista Jason Schreier resumiu assim: mais coisa, mais rápido.",
+      "legenda": "O jornalista Jason Schreier resumiu assim: mais coisa, mais rápido."
+    },
+    {
+      "kicker": "Ainda não anunciado",
+      "bigText": "DLC?",
+      "label": "nenhuma expansão oficial até agora",
+      "source": "Push Square · TweakTown · 30/11/2026",
+      "falado": "Mas atenção: nenhuma expansão foi anunciada oficialmente até agora.",
+      "legenda": "Mas atenção: nenhuma expansão foi anunciada oficialmente até agora."
+    },
+    {
+      "kicker": "Do 5 para o 6",
+      "bigText": "13 anos",
+      "label": "GTA 5 em 2013 · GTA 6 em 2026",
+      "source": "Kotaku · 30/11/2026",
+      "falado": "Entre GTA 5 e GTA 6 foram treze anos de espera. A ideia agora é não esperar tanto por novidades.",
+      "legenda": "Entre GTA 5 e GTA 6 foram 13 anos de espera. A ideia agora é não esperar tanto por novidades."
+    }
+  ],
+  "outro": {
+    "titulo": "DLC DE\nHISTÓRIA?",
+    "pill": "Comenta o que você quer",
+    "falado": "Você quer uma expansão de história? Comenta o que você quer ver.",
+    "legenda": "Você quer uma expansão de história? Comenta o que você quer ver."
+  }
+}
