@@ -181,5 +181,44 @@
     "post_id": "6b0d5bd5188215d5dd4e4486",
     "agendado": "2026-11-30T20:00:00-03:00",
     "arquivo": "videos/gta/2026-11-30-gta6-update-01-003-000.mp4"
+  },
+  {
+    "data": "2026-12-01",
+    "perfil": "fin",
+    "tema": "Boletim Focus 30/11: IPCA 2026 projetado em 5,17% (era 5,15%), acima do teto de 4,5%; dólar R$ 5,60 (era R$ 5,34 há 4 semanas); Selic 13,75% (2027: 13%); PIB 2027 de 1% para 0,9%",
+    "fontes": [
+      "Boletim Focus/BC via Agência Brasil (30/11)"
+    ],
+    "hashtags": "#reels #viral #financas #dinheiro #economia",
+    "post_id": "6b0eae4b1aaeadf702caf027",
+    "agendado": "2026-12-01T12:00:00-03:00",
+    "arquivo": "videos/fin/2026-12-01-focus-inflacao-5-17.mp4"
+  },
+  {
+    "data": "2026-12-01",
+    "perfil": "f1",
+    "tema": "Abu Dhabi: cada posição entre construtores vale US$ 9-12 mi (estimativa Lance!, não oficial); Red Bull x McLaren 456 x 456; Yas Marina 5,281 km, 16 curvas, 58 voltas, saída dos boxes por túnel; Stroll dúvida (Crawford opção)",
+    "fontes": [
+      "Lance! (30/11)",
+      "Jornal de Brasília (30/11)"
+    ],
+    "hashtags": "#reels #viral #f1 #racing #motorsport",
+    "post_id": "6b0eae4c73104974df448a7c",
+    "agendado": "2026-12-01T19:00:00-03:00",
+    "arquivo": "videos/f1/2026-12-01-abu-dhabi-milhoes-yas-marina.mp4"
+  },
+  {
+    "data": "2026-12-01",
+    "perfil": "gta",
+    "tema": "Expansão 'sideways' de GTA 6: Phil Hooker (Rockstar) diz que motor/ferramentas/equipe permitem crescer 'mais para os lados'; Schreier: 'mais coisa, mais rápido'; nenhuma expansão anunciada; 13 anos entre GTA 5 e 6",
+    "fontes": [
+      "Push Square (30/11)",
+      "Kotaku (30/11)",
+      "TweakTown (30/11)"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "post_id": "6b0eae5c3e0f4d909940329a",
+    "agendado": "2026-12-01T20:00:00-03:00",
+    "arquivo": "videos/gta/2026-12-01-gta6-expansao-sideways.mp4"
   }
 ]
