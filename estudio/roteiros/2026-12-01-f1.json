@@ -1,0 +1,61 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "F1 · última etapa",
+    "big": "US$ 12 mi",
+    "sub": "quanto pode valer 1 posição",
+    "ask": "Vale a briga?",
+    "source": "estimativa do Lance! (base: Liberty Media) · não oficial · 30/11/2026",
+    "falado": "Pare tudo: uma posição pode valer doze milhões de dólares na F1.",
+    "legenda": "Pare tudo: 1 posição pode valer US$ 12 milhões na F1."
+  },
+  "cenas": [
+    {
+      "kicker": "Por degrau na tabela",
+      "bigText": "9 a 12 mi",
+      "label": "dólares a mais por posição",
+      "stamp": "ESTIMATIVA · NÃO OFICIAL",
+      "source": "fonte: Lance! com base em balanços da Liberty Media · 30/11",
+      "falado": "Segundo estimativa do Lance, cada posição entre os construtores vale de nove a doze milhões de dólares a mais na premiação.",
+      "legenda": "Segundo estimativa do Lance!, cada posição entre os construtores vale de US$ 9 a 12 milhões a mais na premiação."
+    },
+    {
+      "kicker": "Briga pelo 3º",
+      "bigText": "456 x 456",
+      "label": "Red Bull e McLaren empatadas",
+      "source": "fontes: Lance! · Jornal de Brasília · 30/11/2026",
+      "falado": "E Red Bull e McLaren chegam empatadas, com quatrocentos e cinquenta e seis pontos, na briga pelo terceiro lugar.",
+      "legenda": "E Red Bull e McLaren chegam empatadas, com 456 pontos, na briga pelo 3º lugar."
+    },
+    {
+      "kicker": "Yas Marina",
+      "bigText": "5,281 km",
+      "label": "16 curvas · 58 voltas · anti-horário",
+      "source": "fontes: Lance! · Jornal de Brasília · 30/11/2026",
+      "falado": "A pista de Yas Marina tem cinco vírgula dois oito um quilômetros, dezesseis curvas e cinquenta e oito voltas.",
+      "legenda": "A pista de Yas Marina tem 5,281 km, 16 curvas e 58 voltas."
+    },
+    {
+      "kicker": "Curiosidade",
+      "bigText": "Túnel",
+      "label": "saída dos boxes é subterrânea",
+      "source": "fonte: Lance! · 30/11/2026",
+      "falado": "E tem uma curiosidade: a saída dos boxes passa por um túnel subterrâneo.",
+      "legenda": "E tem uma curiosidade: a saída dos boxes passa por um túnel subterrâneo."
+    },
+    {
+      "kicker": "Dúvida no grid",
+      "bigText": "Stroll?",
+      "label": "dor nas costas · Crawford é opção",
+      "source": "fonte: Jornal de Brasília · 30/11/2026",
+      "falado": "Lance Stroll é dúvida por dores nas costas. Se ele não correr, Jak Crawford é uma das opções da Aston Martin.",
+      "legenda": "Lance Stroll é dúvida por dores nas costas. Se ele não correr, Jak Crawford é uma das opções da Aston Martin."
+    }
+  ],
+  "outro": {
+    "titulo": "QUEM FICA\nEM 3º?",
+    "pill": "Red Bull ou McLaren?",
+    "falado": "Corrida domingo, às dez de Brasília. Red Bull ou McLaren? Comenta aí.",
+    "legenda": "Corrida domingo, às 10h de Brasília. Red Bull ou McLaren? Comenta aí."
+  }
+}
