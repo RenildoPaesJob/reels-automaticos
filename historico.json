@@ -220,5 +220,43 @@
     "post_id": "6b0eae5c3e0f4d909940329a",
     "agendado": "2026-12-01T20:00:00-03:00",
     "arquivo": "videos/gta/2026-12-01-gta6-expansao-sideways.mp4"
+  },
+  {
+    "data": "2026-12-02",
+    "perfil": "fin",
+    "tema": "PIB do 3º tri de 2026 recua 0,4% (IBGE): serviços -0,4% (1ª queda desde 2020), comércio -1,3%, indústria +1,0%, agro +0,6%; +1,9% no ano até set, +2,0% em 4 tri; PIB 2025 revisado de 2,3% para 2,5%",
+    "fontes": [
+      "IBGE Agência de Notícias (02/12/2026)"
+    ],
+    "hashtags": "#reels #viral #financas #economia #investimentos",
+    "post_id": "6b100be5a025ae277b94108c",
+    "agendado": "2026-12-02T12:00:00-03:00",
+    "arquivo": "videos/fin/2026-12-02-pib-3tri-recua-0-4.mp4"
+  },
+  {
+    "data": "2026-12-02",
+    "perfil": "f1",
+    "tema": "Antonelli pode igualar recorde de Hamilton de 11 vitórias num ano pela Mercedes (2014/18/19/20) em Abu Dhabi; tem 10; 5 pilotos com 10+ vitórias; recorde absoluto Verstappen 19 (2023); pode virar 3º maior vencedor da Mercedes (Hamilton 84, Rosberg 23)",
+    "fontes": [
+      "F1 Live Pulse (02/12/2026)"
+    ],
+    "hashtags": "#reels #viral #f1 #mercedes #hamilton",
+    "post_id": "6b0ffd3de555b876c8c86918",
+    "agendado": "2026-12-02T19:00:00-03:00",
+    "arquivo": "videos/f1/2026-12-02-antonelli-recorde-hamilton.mp4"
+  },
+  {
+    "data": "2026-12-02",
+    "perfil": "gta",
+    "tema": "DMCA da Take-Two no GitHub contra ports não oficiais de GTA 6 para PC: 3.007 repositórios do Leonida em 24/11; agora 11 pedidos e ~7.800 repositórios fora do ar (contagem não oficial de H4NK); sem versão oficial para PC",
+    "fontes": [
+      "Notebookcheck (01/12)",
+      "XDA (02/12)",
+      "PCMag"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "post_id": "6b0fffe9ea64aeeb7a257c35",
+    "agendado": "2026-12-02T20:00:00-03:00",
+    "arquivo": "videos/gta/2026-12-02-dmca-ports-pc.mp4"
   }
 ]
