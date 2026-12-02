@@ -1,0 +1,61 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "PIB · 3º trimestre",
+    "big": "-0,4%",
+    "sub": "economia encolheu de jul a set",
+    "ask": "Sentiu?",
+    "source": "fonte: IBGE · Contas Trimestrais · 02/12/2026",
+    "falado": "Pare tudo: a economia brasileira encolheu zero vírgula quatro por cento.",
+    "legenda": "Pare tudo: a economia brasileira encolheu 0,4%."
+  },
+  "cenas": [
+    {
+      "kicker": "Vilão do trimestre",
+      "bigText": "-0,4%",
+      "label": "Serviços · 1ª queda desde 2020",
+      "source": "fonte: IBGE · 02/12/2026",
+      "falado": "O PIB caiu zero vírgula quatro por cento frente ao segundo trimestre, puxado pelos serviços, que tiveram a primeira queda desde 2020.",
+      "legenda": "O PIB caiu 0,4% frente ao 2º trimestre, puxado pelos serviços, que tiveram a 1ª queda desde 2020."
+    },
+    {
+      "kicker": "O que mais pesou",
+      "bigText": "-1,3%",
+      "label": "Comércio no 3º trimestre",
+      "source": "fonte: IBGE · 02/12/2026",
+      "falado": "O comércio recuou um vírgula três por cento e foi a atividade que mais pesou.",
+      "legenda": "O comércio recuou 1,3% e foi a atividade que mais pesou."
+    },
+    {
+      "kicker": "Quem cresceu",
+      "bigText": "+1,0%",
+      "label": "Indústria · Agropecuária +0,6%",
+      "source": "fonte: IBGE · 02/12/2026",
+      "falado": "Do outro lado, a indústria cresceu um por cento e a agropecuária, zero vírgula seis.",
+      "legenda": "Do outro lado, a indústria cresceu 1% e a agropecuária, 0,6%."
+    },
+    {
+      "kicker": "No acumulado",
+      "bigText": "+1,9%",
+      "label": "em 2026 até setembro · 4 tri: +2,0%",
+      "source": "fonte: IBGE · 02/12/2026",
+      "falado": "Mesmo assim, no ano até setembro, o PIB ainda acumula alta de um vírgula nove por cento.",
+      "legenda": "Mesmo assim, no ano até setembro, o PIB ainda acumula alta de 1,9%."
+    },
+    {
+      "kicker": "Revisão do IBGE",
+      "bigText": "2,5%",
+      "label": "PIB de 2025 (antes: 2,3%)",
+      "source": "fonte: IBGE · 02/12/2026",
+      "falado": "E o IBGE revisou o crescimento de 2025, de dois vírgula três para dois vírgula cinco por cento.",
+      "legenda": "E o IBGE revisou o crescimento de 2025, de 2,3% para 2,5%."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem acompanha a economia",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e manda pra quem acompanha a economia.",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e manda pra quem acompanha a economia."
+  }
+}
