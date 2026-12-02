@@ -1,0 +1,61 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "GTA 6 · PC",
+    "big": "~7.800",
+    "sub": "projetos derrubados no GitHub",
+    "ask": "Sabia?",
+    "source": "Notebookcheck · XDA · 01-02/12/2026",
+    "falado": "Pare tudo: sumiram milhares de projetos de GTA 6 para PC.",
+    "legenda": "Pare tudo: sumiram milhares de projetos de GTA 6 para PC."
+  },
+  "cenas": [
+    {
+      "kicker": "Versão oficial",
+      "bigText": "Sem PC",
+      "label": "GTA 6 ainda não saiu para PC",
+      "source": "fonte: Notebookcheck · 01/12/2026",
+      "falado": "GTA 6 ainda não tem versão oficial para PC. Por isso, fãs criaram adaptações não oficiais no GitHub.",
+      "legenda": "GTA 6 ainda não tem versão oficial para PC. Por isso, fãs criaram adaptações não oficiais no GitHub."
+    },
+    {
+      "kicker": "1º golpe · 24/11",
+      "bigText": "3.007",
+      "label": "repositórios do projeto Leonida",
+      "source": "fonte: GitHub via PCMag · Notebookcheck",
+      "falado": "No dia vinte e quatro de novembro, um pedido da Take-Two derrubou três mil e sete repositórios do projeto Leonida.",
+      "legenda": "No dia 24 de novembro, um pedido da Take-Two derrubou 3.007 repositórios do projeto Leonida."
+    },
+    {
+      "kicker": "Nova ofensiva",
+      "bigText": "11",
+      "label": "pedidos de remoção (DMCA) no GitHub",
+      "source": "fonte: Notebookcheck · XDA · 01-02/12/2026",
+      "falado": "Agora a Take-Two enviou onze pedidos de remoção ao GitHub.",
+      "legenda": "Agora a Take-Two enviou 11 pedidos de remoção ao GitHub."
+    },
+    {
+      "kicker": "Resultado",
+      "bigText": "~7.800",
+      "label": "repositórios fora do ar, com cópias",
+      "stamp": "CONTAGEM NÃO OFICIAL",
+      "source": "contagem de H4NK no log público do GitHub via Notebookcheck",
+      "falado": "Segundo uma contagem não oficial no registro público do GitHub, cerca de sete mil e oitocentos repositórios saíram do ar.",
+      "legenda": "Segundo uma contagem não oficial no registro público do GitHub, cerca de 7.800 repositórios saíram do ar."
+    },
+    {
+      "kicker": "O motivo",
+      "bigText": "Copyright",
+      "label": "Take-Two alega violação de direitos",
+      "source": "fonte: Notebookcheck · 01/12/2026",
+      "falado": "O motivo alegado é violação de direitos autorais. Os desenvolvedores ainda podem recorrer.",
+      "legenda": "O motivo alegado é violação de direitos autorais. Os desenvolvedores ainda podem recorrer."
+    }
+  ],
+  "outro": {
+    "titulo": "ESPERA O\nPC OFICIAL?",
+    "pill": "Comenta aí",
+    "falado": "Você espera a versão oficial para PC? Comenta aí.",
+    "legenda": "Você espera a versão oficial para PC? Comenta aí."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "F1 · Abu Dhabi",
+    "big": "11 vitórias",
+    "sub": "o recorde de Hamilton na Mercedes",
+    "ask": "Ele iguala?",
+    "source": "F1 Live Pulse · 02/12/2026",
+    "falado": "Pare tudo: Antonelli pode igualar um recorde de Hamilton.",
+    "legenda": "Pare tudo: Antonelli pode igualar um recorde de Hamilton."
+  },
+  "cenas": [
+    {
+      "kicker": "Recorde da Mercedes",
+      "bigText": "11",
+      "label": "vitórias num ano · 2014, 18, 19 e 20",
+      "source": "fonte: F1 Live Pulse · 02/12/2026",
+      "falado": "Hamilton venceu onze corridas numa temporada pela Mercedes quatro vezes: em 2014, 2018, 2019 e 2020.",
+      "legenda": "Hamilton venceu 11 corridas numa temporada pela Mercedes 4 vezes: em 2014, 2018, 2019 e 2020."
+    },
+    {
+      "kicker": "Antonelli em 2026",
+      "bigText": "10",
+      "label": "vitórias · a última foi no Catar",
+      "source": "fonte: F1 Live Pulse · 02/12/2026",
+      "falado": "Antonelli já tem dez vitórias em 2026. Se vencer em Abu Dhabi, chega a onze e iguala a marca.",
+      "legenda": "Antonelli já tem 10 vitórias em 2026. Se vencer em Abu Dhabi, chega a 11 e iguala a marca."
+    },
+    {
+      "kicker": "Clube dos 10+",
+      "bigText": "5 pilotos",
+      "label": "com 10 ou mais vitórias num ano",
+      "source": "fonte: F1 Live Pulse · 02/12/2026",
+      "falado": "Só cinco pilotos venceram dez ou mais corridas num ano: Schumacher, Vettel, Hamilton, Verstappen e agora Antonelli.",
+      "legenda": "Só 5 pilotos venceram 10 ou mais corridas num ano: Schumacher, Vettel, Hamilton, Verstappen e agora Antonelli."
+    },
+    {
+      "kicker": "Recorde absoluto",
+      "bigText": "19",
+      "label": "vitórias de Verstappen em 2023",
+      "source": "fonte: F1 Live Pulse · 02/12/2026",
+      "falado": "O recorde absoluto segue com Verstappen: dezenove vitórias em 2023.",
+      "legenda": "O recorde absoluto segue com Verstappen: 19 vitórias em 2023."
+    },
+    {
+      "kicker": "Ranking da Mercedes",
+      "bigText": "3º lugar",
+      "label": "à frente: Hamilton 84 e Rosberg 23",
+      "source": "fonte: F1 Live Pulse · 02/12/2026",
+      "falado": "E mais uma vitória deixa Antonelli sozinho em terceiro entre os maiores vencedores da Mercedes, atrás só de Hamilton e Rosberg.",
+      "legenda": "E mais uma vitória deixa Antonelli sozinho em 3º entre os maiores vencedores da Mercedes, atrás só de Hamilton e Rosberg."
+    }
+  ],
+  "outro": {
+    "titulo": "11 EM\nABU DHABI?",
+    "pill": "Ele iguala Hamilton?",
+    "falado": "Corrida domingo, às dez de Brasília. Ele iguala Hamilton? Comenta aí.",
+    "legenda": "Corrida domingo, às 10h de Brasília. Ele iguala Hamilton? Comenta aí."
+  }
+}
