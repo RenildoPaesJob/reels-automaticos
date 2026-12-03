@@ -1,0 +1,61 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Indústria · desde maio",
+    "big": "-4,5%",
+    "sub": "perda acumulada da produção",
+    "ask": "Sentiu?",
+    "source": "fonte: IBGE · PIM-PF · 03/12/2026",
+    "falado": "Pare tudo: a indústria já perdeu quatro vírgula cinco por cento desde maio.",
+    "legenda": "Pare tudo: a indústria já perdeu 4,5% desde maio."
+  },
+  "cenas": [
+    {
+      "kicker": "Frente a setembro",
+      "bigText": "-0,2%",
+      "label": "produção industrial em outubro",
+      "source": "fonte: IBGE · 03/12/2026",
+      "falado": "Segundo o IBGE, a produção industrial recuou zero vírgula dois por cento em outubro, frente a setembro.",
+      "legenda": "Segundo o IBGE, a produção industrial recuou 0,2% em outubro, frente a setembro."
+    },
+    {
+      "kicker": "Desde maio",
+      "bigText": "-4,5%",
+      "label": "perda acumulada desde maio de 2026",
+      "source": "fonte: IBGE · 03/12/2026",
+      "falado": "Desde maio, o comportamento é predominantemente negativo, e a perda acumulada chega a quatro vírgula cinco por cento.",
+      "legenda": "Desde maio, o comportamento é predominantemente negativo, e a perda acumulada chega a 4,5%."
+    },
+    {
+      "kicker": "Contra 1 ano atrás",
+      "bigText": "-2,8%",
+      "label": "outubro/2026 x outubro/2025",
+      "source": "fonte: IBGE · 03/12/2026",
+      "falado": "Na comparação com outubro do ano passado, a queda é de dois vírgula oito por cento.",
+      "legenda": "Na comparação com outubro do ano passado, a queda é de 2,8%."
+    },
+    {
+      "kicker": "No ano",
+      "bigText": "+0,1%",
+      "label": "jan-out · em 12 meses: -0,1%",
+      "source": "fonte: IBGE · 03/12/2026",
+      "falado": "No ano, a indústria acumula alta de só zero vírgula um por cento. Em doze meses, recua zero vírgula um.",
+      "legenda": "No ano, a indústria acumula alta de só 0,1%. Em 12 meses, recua 0,1%."
+    },
+    {
+      "kicker": "Por que importa",
+      "bigText": "Emprego",
+      "label": "indústria fraca pesa no PIB e nas vagas",
+      "source": "contexto: PIB do 3º tri caiu 0,4% · IBGE 02/12",
+      "falado": "Isso importa porque a indústria puxa emprego e renda. E vem depois de o PIB do terceiro trimestre cair zero vírgula quatro por cento.",
+      "legenda": "Isso importa porque a indústria puxa emprego e renda. E vem depois de o PIB do 3º trimestre cair 0,4%."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem acompanha a economia",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e manda pra quem acompanha a economia.",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e manda pra quem acompanha a economia."
+  }
+}
