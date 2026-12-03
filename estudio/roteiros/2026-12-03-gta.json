@@ -1,0 +1,52 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "GTA 6 · EUA",
+    "big": "Nº 1",
+    "sub": "jogo físico mais vendido de 2026",
+    "ask": "Sabia?",
+    "source": "fonte: Circana via Mat Piscatella · 02/12/2026",
+    "falado": "Pare tudo: GTA 6 vendeu caixa sem disco e virou recorde.",
+    "legenda": "Pare tudo: GTA 6 vendeu caixa sem disco e virou recorde."
+  },
+  "cenas": [
+    {
+      "kicker": "Caixa sem disco",
+      "bigText": "Só código",
+      "label": "a versão física traz um código",
+      "source": "fonte: GameSpot · 02/12/2026",
+      "falado": "A versão física de GTA 6 não tem disco. Na caixa vem só um código para baixar o jogo.",
+      "legenda": "A versão física de GTA 6 não tem disco. Na caixa vem só um código para baixar o jogo."
+    },
+    {
+      "kicker": "Mesmo assim",
+      "bigText": "Nº 1",
+      "label": "jogo físico mais vendido de 2026 nos EUA",
+      "source": "fonte: Circana · semana até 21/11/2026",
+      "falado": "Mesmo assim, em uma semana, já é o jogo físico mais vendido de 2026 nos Estados Unidos.",
+      "legenda": "Mesmo assim, em 1 semana, já é o jogo físico mais vendido de 2026 nos Estados Unidos."
+    },
+    {
+      "kicker": "Comparação",
+      "bigText": "Desde 2023",
+      "label": "maior estreia física desde Zelda TotK",
+      "source": "fonte: Circana via Mat Piscatella · 02/12/2026",
+      "falado": "É a maior estreia em mídia física, em unidades e em dólares, desde Zelda Tears of the Kingdom, de 2023.",
+      "legenda": "É a maior estreia em mídia física, em unidades e em dólares, desde Zelda: Tears of the Kingdom, de 2023."
+    },
+    {
+      "kicker": "No 1º dia",
+      "bigText": "32,5 mi",
+      "label": "cópias no total, todas as versões",
+      "source": "fonte: Take-Two via GameSpot · TradingView",
+      "falado": "No total, somando todas as versões, a Take-Two informou trinta e dois vírgula cinco milhões de cópias no primeiro dia.",
+      "legenda": "No total, somando todas as versões, a Take-Two informou 32,5 milhões de cópias no 1º dia."
+    }
+  ],
+  "outro": {
+    "titulo": "CAIXA OU\nDIGITAL?",
+    "pill": "Comenta aí",
+    "falado": "E você, compra caixa ou digital? Comenta aí.",
+    "legenda": "E você, compra caixa ou digital? Comenta aí."
+  }
+}

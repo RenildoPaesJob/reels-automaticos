@@ -1,0 +1,60 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Teste em Abu Dhabi",
+    "big": "3",
+    "sub": "brasileiros na pista em 8/12",
+    "ask": "Sabia?",
+    "source": "fonte: UOL · ge · 02-03/12/2026",
+    "falado": "Pare tudo: três brasileiros vão andar de F1 na terça.",
+    "legenda": "Pare tudo: 3 brasileiros vão andar de F1 na terça."
+  },
+  "cenas": [
+    {
+      "kicker": "Quando",
+      "bigText": "8/12",
+      "label": "terça · teste pós-temporada · Yas Marina",
+      "source": "fonte: ge · AutoRacing1 · 02-03/12/2026",
+      "falado": "Depois do GP de Abu Dhabi, a F1 faz o teste de pós-temporada na terça, dia oito, em Yas Marina.",
+      "legenda": "Depois do GP de Abu Dhabi, a F1 faz o teste de pós-temporada na terça, dia 8, em Yas Marina."
+    },
+    {
+      "kicker": "Volta surpresa",
+      "bigText": "Drugovich",
+      "label": "Cadillac · carro de jovens pilotos",
+      "source": "fonte: Cadillac via AutoRacing1 · UOL",
+      "falado": "Felipe Drugovich, campeão da Fórmula 2 em 2022, vai guiar o carro de jovens pilotos da Cadillac.",
+      "legenda": "Felipe Drugovich, campeão da Fórmula 2 em 2022, vai guiar o carro de jovens pilotos da Cadillac."
+    },
+    {
+      "kicker": "Pneus de 2027",
+      "bigText": "Câmara",
+      "label": "Haas · teste de pneus da Pirelli",
+      "source": "fonte: Haas via ge · 02/12/2026",
+      "falado": "Rafael Câmara, de vinte e um anos, faz pela Haas o teste dos pneus da Pirelli para 2027.",
+      "legenda": "Rafael Câmara, de 21 anos, faz pela Haas o teste dos pneus da Pirelli para 2027."
+    },
+    {
+      "kicker": "E tem mais",
+      "bigText": "Bortoleto",
+      "label": "também na pista, pela Audi",
+      "source": "fonte: UOL · 03/12/2026",
+      "falado": "E Gabriel Bortoleto também anda, pela Audi. Já Max Verstappen está fora do teste.",
+      "legenda": "E Gabriel Bortoleto também anda, pela Audi. Já Max Verstappen está fora do teste."
+    },
+    {
+      "kicker": "Horário de Brasília",
+      "bigText": "2h às 11h",
+      "label": "9h às 18h no horário local",
+      "source": "fonte: AutoRacing1 · conta de fuso",
+      "falado": "O teste vai das nove às dezoito no horário local. Em Brasília, das duas às onze da manhã.",
+      "legenda": "O teste vai das 9h às 18h no horário local. Em Brasília, das 2h às 11h da manhã."
+    }
+  ],
+  "outro": {
+    "titulo": "QUEM VAI\nMELHOR?",
+    "pill": "Comenta aí",
+    "falado": "Qual brasileiro vai melhor? Comenta aí.",
+    "legenda": "Qual brasileiro vai melhor? Comenta aí."
+  }
+}
