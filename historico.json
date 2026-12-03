@@ -258,5 +258,45 @@
     "post_id": "6b0fffe9ea64aeeb7a257c35",
     "agendado": "2026-12-02T20:00:00-03:00",
     "arquivo": "videos/gta/2026-12-02-dmca-ports-pc.mp4"
+  },
+  {
+    "data": "2026-12-03",
+    "perfil": "fin",
+    "tema": "Produção industrial (PIM-PF/IBGE) recua 0,2% em outubro/2026 frente a setembro; perda de 4,5% desde maio; -2,8% vs out/2025; +0,1% no ano; -0,1% em 12 meses",
+    "fontes": [
+      "IBGE Agência de Notícias via API de notícias (03/12/2026)",
+      "Poder360 (03/12/2026)"
+    ],
+    "hashtags": "#reels #viral #financas #economia #investimentos",
+    "post_id": "6b115ed7a852863982b27949",
+    "agendado": "2026-12-03T12:00:00-03:00",
+    "arquivo": "videos/fin/2026-12-03-producao-industrial-outubro.mp4"
+  },
+  {
+    "data": "2026-12-03",
+    "perfil": "f1",
+    "tema": "3 brasileiros no teste pós-temporada de Abu Dhabi (8/12): Drugovich (Cadillac, carro de jovens; campeão F2 2022), Câmara (Haas, pneus Pirelli 2027), Bortoleto (Audi); Verstappen fora; 9h-18h local = 2h-11h Brasília",
+    "fontes": [
+      "UOL Pole Position (03/12)",
+      "ge (02/12)",
+      "AutoRacing1 (03/12)"
+    ],
+    "hashtags": "#reels #viral #f1 #racing #motorsport",
+    "post_id": "6b114db30a5253c3b97c0b2b",
+    "agendado": "2026-12-03T19:00:00-03:00",
+    "arquivo": "videos/f1/2026-12-03-brasileiros-teste-abu-dhabi.mp4"
+  },
+  {
+    "data": "2026-12-03",
+    "perfil": "gta",
+    "tema": "Circana (semana até 21/11): GTA 6 é o jogo físico mais vendido de 2026 nos EUA e maior estreia física (unidades e dólares) desde Zelda TotK (2023), mesmo com caixa só com código; Take-Two: 32,5 mi cópias no 1º dia",
+    "fontes": [
+      "Mat Piscatella/Circana no Bluesky via GameSpot (02/12)",
+      "TradingView/Stocktwits (02/12)"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "post_id": "6b114db30a5253c3b97c0b65",
+    "agendado": "2026-12-03T20:00:00-03:00",
+    "arquivo": "videos/gta/2026-12-03-gta6-n1-fisico-eua.mp4"
   }
 ]
