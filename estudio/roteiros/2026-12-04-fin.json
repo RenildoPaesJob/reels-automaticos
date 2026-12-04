@@ -1,0 +1,63 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "FIIs x CDI · desde 2010",
+    "big": "8,4%",
+    "sub": "ao ano no IFIX, com proventos",
+    "ask": "Sabia?",
+    "source": "fonte: Nexa Finance via Seu Dinheiro · 27/11/2026",
+    "falado": "Pare tudo: os FIIs pagam todo mês, mas perderam do CDI.",
+    "legenda": "Pare tudo: os FIIs pagam todo mês, mas perderam do CDI."
+  },
+  "cenas": [
+    {
+      "kicker": "Dez/2010 a nov/2026",
+      "bigText": "8,4 x 9,9",
+      "label": "% ao ano: IFIX x CDI, com proventos",
+      "source": "fonte: Nexa Finance via Seu Dinheiro · 27/11/2026",
+      "falado": "Um estudo da Nexa Finance mostra que, desde dezembro de dois mil e dez, o IFIX rendeu oito vírgula quatro por cento ao ano, já com os proventos. O CDI, nove vírgula nove.",
+      "legenda": "Um estudo da Nexa Finance mostra que, desde dezembro de 2010, o IFIX rendeu 8,4% ao ano, já com os proventos. O CDI, 9,9%."
+    },
+    {
+      "kicker": "R$ 10 mil em 16 anos",
+      "bigText": "36 x 45 mil",
+      "label": "IFIX ~R$ 36,1 mil · CDI ~R$ 44,9 mil",
+      "stamp": "CONTA ILUSTRATIVA",
+      "source": "conta própria com as taxas anualizadas do estudo",
+      "falado": "Na conta com essas taxas, dez mil reais virariam uns trinta e seis mil no IFIX e uns quarenta e cinco mil no CDI. É o efeito dos juros compostos.",
+      "legenda": "Na conta com essas taxas, R$ 10 mil virariam uns R$ 36 mil no IFIX e uns R$ 45 mil no CDI. É o efeito dos juros compostos."
+    },
+    {
+      "kicker": "Juros e cotas",
+      "bigText": "-2,27%",
+      "label": "IFIX/mês a cada +1 p.p. no juro de 5 anos",
+      "source": "fonte: Nexa Finance · média desde 2011",
+      "falado": "O motivo principal são os juros. Desde dois mil e onze, cada ponto a mais no juro futuro de cinco anos veio com queda média de dois vírgula dois sete por cento no IFIX no mês.",
+      "legenda": "O motivo principal são os juros. Desde 2011, cada ponto a mais no juro futuro de 5 anos veio com queda média de 2,27% no IFIX no mês."
+    },
+    {
+      "kicker": "Desconto na bolsa",
+      "bigText": "0,82",
+      "label": "P/VP médio dos FIIs em 9/11/2026",
+      "source": "fonte: Nexa Finance via Seu Dinheiro",
+      "falado": "Em nove de novembro, os fundos eram negociados, em média, a zero vírgula oito dois do patrimônio. Um desconto de uns dezoito por cento.",
+      "legenda": "Em 9 de novembro, os fundos eram negociados, em média, a 0,82 do patrimônio. Um desconto de uns 18%."
+    },
+    {
+      "kicker": "Renda que oscila",
+      "bigText": "47%",
+      "label": "dos casos: dividendo mudou mais de 10%",
+      "stamp": "DIVIDENDO NÃO É GARANTIDO",
+      "source": "fonte: Nexa Finance · comparações anuais 2018-2025",
+      "falado": "E a renda varia: entre dois mil e dezoito e dois mil e vinte e cinco, em quarenta e sete por cento das comparações, o dividendo anual mudou mais de dez por cento.",
+      "legenda": "E a renda varia: entre 2018 e 2025, em 47% das comparações, o dividendo anual mudou mais de 10%."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem investe em FII",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e manda pra quem investe em FII.",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e manda pra quem investe em FII."
+  }
+}

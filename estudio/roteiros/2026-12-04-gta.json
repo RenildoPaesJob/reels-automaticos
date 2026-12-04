@@ -1,0 +1,53 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "GTA 6 · bastidores",
+    "big": "3",
+    "sub": "protagonistas no plano inicial",
+    "ask": "Sabia?",
+    "source": "fonte: Rob Nelson à Slant Magazine · 02/12/2026",
+    "falado": "Pare tudo: GTA 6 quase teve três protagonistas.",
+    "legenda": "Pare tudo: GTA 6 quase teve 3 protagonistas."
+  },
+  "cenas": [
+    {
+      "kicker": "A ideia inicial",
+      "bigText": "3",
+      "label": "vidas ligadas, mas separadas",
+      "source": "fonte: Slant Magazine · 02/12/2026",
+      "falado": "Rob Nelson, que comandou GTA 6 na Rockstar, contou à Slant Magazine que a equipe começou pensando em três protagonistas de novo.",
+      "legenda": "Rob Nelson, que comandou GTA 6 na Rockstar, contou à Slant Magazine que a equipe começou pensando em 3 protagonistas de novo."
+    },
+    {
+      "kicker": "Depois",
+      "bigText": "Só 1",
+      "label": "voltar a um protagonista só?",
+      "source": "fonte: Slant Magazine · 02/12/2026",
+      "falado": "Depois, a ideia virou: e se a gente voltasse a ter um protagonista só?",
+      "legenda": "Depois, a ideia virou: e se a gente voltasse a ter um protagonista só?"
+    },
+    {
+      "kicker": "O momento a-ha",
+      "bigText": "Um casal",
+      "label": "Jason e Lucia: uma história de amor",
+      "source": "fonte: Slant Magazine · 02/12/2026",
+      "falado": "Até chegar no casal, Jason e Lucia. Nelson chama isso de momento a-ha: dava para fazer uma história de amor num GTA.",
+      "legenda": "Até chegar no casal, Jason e Lucia. Nelson chama isso de momento a-ha: dava para fazer uma história de amor num GTA."
+    },
+    {
+      "kicker": "O que não foi dito",
+      "bigText": "Só ideia",
+      "label": "ele não diz que a versão com 3 foi feita",
+      "stamp": "ROCKSTAR NÃO CONFIRMOU CORTE",
+      "source": "fonte: Make Tech Easier · 04/12/2026",
+      "falado": "Atenção: ele descreve só uma ideia inicial. Não diz que a versão com três personagens chegou a ser feita ou cortada.",
+      "legenda": "Atenção: ele descreve só uma ideia inicial. Não diz que a versão com 3 personagens chegou a ser feita ou cortada."
+    }
+  ],
+  "outro": {
+    "titulo": "1, 2 OU 3?",
+    "pill": "Comenta aí",
+    "falado": "Você preferia um, dois ou três protagonistas? Comenta aí.",
+    "legenda": "Você preferia 1, 2 ou 3 protagonistas? Comenta aí."
+  }
+}

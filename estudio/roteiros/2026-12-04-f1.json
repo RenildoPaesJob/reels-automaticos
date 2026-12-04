@@ -1,0 +1,60 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Abu Dhabi · Treino 1",
+    "big": "1:26.381",
+    "sub": "Verstappen no topo",
+    "ask": "Viu?",
+    "source": "fonte: F1 · ESPN · 04/12/2026",
+    "falado": "Pare tudo: Verstappen abriu Abu Dhabi na frente de todo mundo.",
+    "legenda": "Pare tudo: Verstappen abriu Abu Dhabi na frente de todo mundo."
+  },
+  "cenas": [
+    {
+      "kicker": "Do início ao fim",
+      "bigText": "1:26.381",
+      "label": "Verstappen, com pneu médio",
+      "source": "fonte: ESPN · 04/12/2026",
+      "falado": "No primeiro treino livre do GP de Abu Dhabi, Max Verstappen liderou do início ao fim, com um minuto, vinte e seis segundos e trezentos e oitenta e um.",
+      "legenda": "No 1º treino livre do GP de Abu Dhabi, Max Verstappen liderou do início ao fim, com 1min26s381."
+    },
+    {
+      "kicker": "Ferrari atrás",
+      "bigText": "+0,254s",
+      "label": "Leclerc 2º · Hamilton 3º (+0,292s)",
+      "source": "fonte: F1 · 04/12/2026",
+      "falado": "As Ferraris vieram logo atrás: Leclerc a dois décimos e meio, Hamilton em terceiro. Os dois reclamaram de problema nas reduções de marcha.",
+      "legenda": "As Ferraris vieram logo atrás: Leclerc a 0,254s, Hamilton em 3º. Os dois reclamaram de problema nas reduções de marcha."
+    },
+    {
+      "kicker": "Campeão em 6º",
+      "bigText": "6º",
+      "label": "Antonelli · Piastri 4º · Norris 8º",
+      "source": "fonte: ESPN · 04/12/2026",
+      "falado": "O campeão Antonelli foi sexto. Piastri ficou em quarto e Norris em oitavo.",
+      "legenda": "O campeão Antonelli foi 6º. Piastri ficou em 4º e Norris em 8º."
+    },
+    {
+      "kicker": "Brasileiros",
+      "bigText": "13º e 18º",
+      "label": "Bortoleto 13º · Câmara 18º",
+      "source": "fonte: ESPN · F1 · 04/12/2026",
+      "falado": "Bortoleto terminou em décimo terceiro. Rafael Câmara, atrasado por um vazamento de fluido na Haas, foi décimo oitavo.",
+      "legenda": "Bortoleto terminou em 13º. Rafael Câmara, atrasado por um vazamento de fluido na Haas, foi 18º."
+    },
+    {
+      "kicker": "Horário de Brasília",
+      "bigText": "Sáb 11h",
+      "label": "classificação · corrida dom 10h",
+      "source": "fonte: ge · Terra · 04/12/2026",
+      "falado": "A classificação é no sábado, às onze da manhã de Brasília. A corrida, no domingo, às dez.",
+      "legenda": "A classificação é no sábado, às 11h de Brasília. A corrida, no domingo, às 10h."
+    }
+  ],
+  "outro": {
+    "titulo": "QUEM FAZ\nA POLE?",
+    "pill": "Comenta aí",
+    "falado": "Quem faz a pole em Abu Dhabi? Comenta aí.",
+    "legenda": "Quem faz a pole em Abu Dhabi? Comenta aí."
+  }
+}
