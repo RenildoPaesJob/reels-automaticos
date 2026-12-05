@@ -337,5 +337,29 @@
     "post_id": "6b12a34d1aff23c60e68cfb3",
     "agendado": "2026-12-04T20:00:00-03:00",
     "arquivo": "videos/gta/2026-12-04-gta6-tres-protagonistas.mp4"
+  },
+  {
+    "data": "2026-12-05",
+    "perfil": "fin",
+    "tema": "Ibovespa -3,56% na semana até 4/12 (170.284,48 pts) após +6,13% na anterior; conta: 2 semanas = +2,35% (não +2,57%, % se multiplica); recuperar -3,56% exige +3,69%; dólar R$ 5,708 (5ª alta seguida); próxima semana Super-Quarta Copom+Fed e IPCA de novembro",
+    "fontes": [
+      "InfoMoney (04/12/2026)"
+    ],
+    "hashtags": "#reels #viral #financas #investimentos #dinheiro",
+    "post_id": "6b13f2b61a3bc28f858ede69",
+    "agendado": "2026-12-05T12:00:00-03:00",
+    "arquivo": "videos/fin/2026-12-05-bolsa-porcentagem.mp4"
+  },
+  {
+    "data": "2026-12-05",
+    "perfil": "gta",
+    "tema": "Estimativa Sensor Tower (não oficial), 8-18/11 x 19-29/11: outros jogos -38% DAU no PS5 e -25% no Xbox; Call of Duty -56% PS5; GTA 6 média 27,6 mi jogadores/dia PS5 e 7,9 mi Xbox; Fortnite 6,9 mi PS5; ~36 h por jogador em 11 dias no PS5 (42 h Xbox)",
+    "fontes": [
+      "Sensor Tower via GamesIndustry.biz (04/12/2026)"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "post_id": "6b13f3b17e80376477fecd14",
+    "agendado": "2026-12-05T20:00:00-03:00",
+    "arquivo": "videos/gta/2026-12-05-gta6-efeito-outros-jogos.mp4"
   }
 ]
