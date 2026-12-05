@@ -1,0 +1,56 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Estimativa não oficial",
+    "big": "-56%",
+    "sub": "jogadores/dia de Call of Duty no PS5",
+    "ask": "Sabia?",
+    "source": "estimativa Sensor Tower via GamesIndustry.biz · 04/12/2026",
+    "falado": "Pare tudo: GTA 6 esvaziou o Call of Duty, diz uma estimativa.",
+    "legenda": "Pare tudo: GTA 6 esvaziou o Call of Duty, diz uma estimativa."
+  },
+  "cenas": [
+    {
+      "kicker": "Outros jogos no PS5",
+      "bigText": "-38%",
+      "label": "jogadores diários (Xbox: -25%)",
+      "stamp": "ESTIMATIVA, NÃO OFICIAL",
+      "source": "Sensor Tower · 8-18/11 x 19-29/11",
+      "falado": "Segundo uma estimativa da Sensor Tower, depois do lançamento de GTA 6, os jogadores diários dos outros jogos caíram trinta e oito por cento no PlayStation e vinte e cinco no Xbox.",
+      "legenda": "Segundo uma estimativa da Sensor Tower, depois do lançamento de GTA 6, os jogadores diários dos outros jogos caíram 38% no PlayStation e 25% no Xbox."
+    },
+    {
+      "kicker": "GTA 6 por dia no PS5",
+      "bigText": "27,6 mi",
+      "label": "jogadores em média (Xbox: 7,9 mi)",
+      "stamp": "ESTIMATIVA, NÃO OFICIAL",
+      "source": "Sensor Tower · 19 a 29/11/2026",
+      "falado": "No PS5, GTA 6 teve em média vinte e sete vírgula seis milhões de jogadores por dia. No Xbox, sete vírgula nove milhões.",
+      "legenda": "No PS5, GTA 6 teve em média 27,6 milhões de jogadores por dia. No Xbox, 7,9 milhões."
+    },
+    {
+      "kicker": "Fortnite no PS5",
+      "bigText": "6,9 mi",
+      "label": "jogadores por dia no mesmo período",
+      "stamp": "ESTIMATIVA, NÃO OFICIAL",
+      "source": "Sensor Tower · 19 a 29/11/2026",
+      "falado": "Pra comparar: o Fortnite ficou em seis vírgula nove milhões por dia no PS5, no mesmo período.",
+      "legenda": "Pra comparar: o Fortnite ficou em 6,9 milhões por dia no PS5, no mesmo período."
+    },
+    {
+      "kicker": "Tempo de jogo",
+      "bigText": "36 h",
+      "label": "em 11 dias, no PS5 (Xbox: 42 h)",
+      "stamp": "ESTIMATIVA, NÃO OFICIAL",
+      "source": "Sensor Tower via GamesIndustry.biz",
+      "falado": "E em onze dias, cada jogador passou umas trinta e seis horas em GTA 6 no PS5. No Xbox, quarenta e duas.",
+      "legenda": "E em 11 dias, cada jogador passou umas 36 horas em GTA 6 no PS5. No Xbox, 42."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e conta: quantas horas você já jogou?",
+    "falado": "Segue o perfil e conta aqui: quantas horas você já jogou?",
+    "legenda": "Segue o perfil e conta aqui: quantas horas você já jogou?"
+  }
+}
