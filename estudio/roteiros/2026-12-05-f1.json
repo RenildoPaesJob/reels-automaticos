@@ -1,0 +1,60 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Abu Dhabi · classificação",
+    "big": "1ª POLE",
+    "sub": "da carreira de Isack Hadjar",
+    "ask": "Sabia?",
+    "source": "fonte: RacingNews365 / Motorsport Week · 05/12/2026",
+    "falado": "Pare tudo: Hadjar fez a primeira pole da carreira.",
+    "legenda": "Pare tudo: Hadjar fez a primeira pole da carreira."
+  },
+  "cenas": [
+    {
+      "kicker": "Hadjar x Verstappen",
+      "bigText": "0,208 s",
+      "label": "mais rápido que o companheiro (4º)",
+      "source": "fonte: Motorsport Week · 05/12/2026",
+      "falado": "Isack Hadjar, da Red Bull, cravou um minuto, vinte e três segundos e novecentos e cinquenta e seis milésimos. Dois décimos mais rápido que o companheiro Max Verstappen, que larga em quarto.",
+      "legenda": "Isack Hadjar, da Red Bull, cravou 1:23.956. Dois décimos mais rápido que o companheiro Max Verstappen, que larga em 4º."
+    },
+    {
+      "kicker": "Mercedes logo atrás",
+      "bigText": "2º e 3º",
+      "label": "Antonelli +0,117 · Russell +0,204",
+      "source": "fonte: Motorsport Week · 05/12/2026",
+      "falado": "A Mercedes vem logo atrás: o campeão Antonelli em segundo e Russell em terceiro.",
+      "legenda": "A Mercedes vem logo atrás: o campeão Antonelli em 2º e Russell em 3º."
+    },
+    {
+      "kicker": "Na história",
+      "bigText": "110º",
+      "label": "piloto diferente a fazer pole na F1",
+      "source": "fonte: RacingNews365 · 05/12/2026",
+      "falado": "Hadjar virou o centésimo décimo piloto diferente a fazer pole na Fórmula 1.",
+      "legenda": "Hadjar virou o 110º piloto diferente a fazer pole na Fórmula 1."
+    },
+    {
+      "kicker": "Yas Marina",
+      "bigText": "11",
+      "label": "vitórias seguidas de quem largou na pole",
+      "source": "fonte: GPFans · 05/12/2026",
+      "falado": "E a pole pesa: as últimas onze corridas em Abu Dhabi foram vencidas por quem largou na frente.",
+      "legenda": "E a pole pesa: as últimas 11 corridas em Abu Dhabi foram vencidas por quem largou na frente."
+    },
+    {
+      "kicker": "Brasileiros no grid",
+      "bigText": "16º e 18º",
+      "label": "Bortoleto (pane) · Câmara (volta anulada)",
+      "source": "fonte: RacingNews365 · 05/12/2026",
+      "falado": "Bortoleto larga em décimo sexto, depois de uma pane hidráulica no Q2. Rafael Câmara, em décimo oitavo, teve volta anulada por limite de pista. A corrida é domingo, às dez da manhã de Brasília.",
+      "legenda": "Bortoleto larga em 16º, depois de uma pane hidráulica no Q2. Rafael Câmara, em 18º, teve volta anulada por limite de pista. A corrida é domingo, às 10h de Brasília."
+    }
+  ],
+  "outro": {
+    "titulo": "QUEM VENCE?",
+    "pill": "Comenta seu palpite",
+    "falado": "E aí, quem vence a última corrida do ano? Comenta seu palpite.",
+    "legenda": "E aí, quem vence a última corrida do ano? Comenta seu palpite."
+  }
+}
