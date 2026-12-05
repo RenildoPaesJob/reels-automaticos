@@ -1,0 +1,63 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Ibovespa · semana até 4/12",
+    "big": "-3,56%",
+    "sub": "na semana, aos 170.284 pontos",
+    "ask": "Prejuízo?",
+    "source": "fonte: InfoMoney · 04/12/2026",
+    "falado": "Pare tudo: a bolsa caiu três vírgula cinco seis por cento e você ainda lucra?",
+    "legenda": "Pare tudo: a bolsa caiu 3,56% e você ainda lucra?"
+  },
+  "cenas": [
+    {
+      "kicker": "A semana anterior",
+      "bigText": "+6,13%",
+      "label": "alta do Ibovespa até 27/11",
+      "source": "fonte: InfoMoney · 04/12/2026",
+      "falado": "O Ibovespa fechou a semana em queda de três vírgula cinco seis por cento, aos cento e setenta mil pontos. Mas, na semana anterior, tinha subido seis vírgula um três.",
+      "legenda": "O Ibovespa fechou a semana em queda de 3,56%, aos 170 mil pontos. Mas, na semana anterior, tinha subido 6,13%."
+    },
+    {
+      "kicker": "As 2 semanas juntas",
+      "bigText": "+2,35%",
+      "label": "e não +2,57%: % não se soma",
+      "stamp": "CONTA ILUSTRATIVA",
+      "source": "conta própria: 1,0613 x 0,9644 = 1,0235",
+      "falado": "Quem ficou as duas semanas no índice acumulou mais dois vírgula três cinco por cento. Não é seis menos três e meio: porcentagem se multiplica, não se soma.",
+      "legenda": "Quem ficou as duas semanas no índice acumulou +2,35%. Não é 6 menos 3,5: porcentagem se multiplica, não se soma."
+    },
+    {
+      "kicker": "Pra zerar a queda",
+      "bigText": "+3,69%",
+      "label": "de alta para voltar ao ponto de antes",
+      "stamp": "CONTA ILUSTRATIVA",
+      "source": "conta própria: 1 / 0,9644 = 1,0369",
+      "falado": "E o contrário também vale: para recuperar uma queda de três vírgula cinco seis, o índice precisa subir três vírgula seis nove por cento. A volta é sempre maior.",
+      "legenda": "E o contrário também vale: para recuperar uma queda de 3,56%, o índice precisa subir 3,69%. A volta é sempre maior."
+    },
+    {
+      "kicker": "Dólar comercial",
+      "bigText": "R$ 5,708",
+      "label": "5ª alta seguida na sexta (+0,40%)",
+      "source": "fonte: InfoMoney · 04/12/2026",
+      "falado": "O dólar subiu pela quinta vez seguida e fechou a sexta em cinco reais e setenta, com o mercado de olho no ajuste das contas públicas.",
+      "legenda": "O dólar subiu pela 5ª vez seguida e fechou a sexta em R$ 5,70, com o mercado de olho no ajuste das contas públicas."
+    },
+    {
+      "kicker": "Próxima semana",
+      "bigText": "Copom + Fed",
+      "label": "Super-Quarta: juros no Brasil e nos EUA",
+      "source": "fonte: InfoMoney · agenda da semana",
+      "falado": "E a próxima semana tem Super-Quarta: as últimas decisões de juros do ano, do Copom e do Fed. Além do IPCA de novembro, na sexta.",
+      "legenda": "E a próxima semana tem Super-Quarta: as últimas decisões de juros do ano, do Copom e do Fed. Além do IPCA de novembro, na sexta."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem acha que % se soma",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e manda pra quem acha que porcentagem se soma.",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e manda pra quem acha que porcentagem se soma."
+  }
+}
