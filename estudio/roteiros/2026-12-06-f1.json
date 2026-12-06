@@ -1,0 +1,60 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "GP de Abu Dhabi · final",
+    "big": "+1,672 s",
+    "sub": "Verstappen à frente de Piastri",
+    "ask": "Viu?",
+    "source": "fonte: RacingNews365 / The Race · 06/12/2026",
+    "falado": "Pare tudo: Verstappen virou o jogo na penúltima volta.",
+    "legenda": "Pare tudo: Verstappen virou o jogo na penúltima volta."
+  },
+  "cenas": [
+    {
+      "kicker": "Vencedor da corrida",
+      "bigText": "VER",
+      "label": "ultrapassou Piastri na penúltima volta",
+      "source": "fonte: The Race / The Guardian · 06/12/2026",
+      "falado": "Max Verstappen venceu a última corrida de dois mil e vinte e seis, em Abu Dhabi. Ele passou Oscar Piastri na penúltima volta, depois de remontar no fim com pneus macios.",
+      "legenda": "Max Verstappen venceu a última corrida de 2026, em Abu Dhabi. Ele passou Oscar Piastri na penúltima volta, depois de remontar no fim com pneus macios."
+    },
+    {
+      "kicker": "O pódio",
+      "bigText": "+2,315 s",
+      "label": "Antonelli 3º; Piastri 2º a +1,672 s",
+      "source": "fonte: RacingNews365 · resultado 06/12/2026",
+      "falado": "Piastri terminou em segundo, a um vírgula seis segundo. O campeão Kimi Antonelli fechou o pódio, a dois vírgula três segundos.",
+      "legenda": "Piastri terminou em 2º, a 1,6 segundo. O campeão Kimi Antonelli fechou o pódio, a 2,3 segundos."
+    },
+    {
+      "kicker": "Pole de sábado",
+      "bigText": "8º",
+      "label": "Hadjar largou na frente e caiu para 8º",
+      "source": "fonte: The Guardian · top 10 · 06/12/2026",
+      "falado": "Já o pole position, Isack Hadjar, não segurou: terminou em oitavo.",
+      "legenda": "Já o pole position, Isack Hadjar, não segurou: terminou em 8º."
+    },
+    {
+      "kicker": "Campeonato final",
+      "bigText": "442 pts",
+      "label": "Antonelli campeão; Verstappen vice (341)",
+      "source": "fonte: The Guardian · classificação 06/12/2026",
+      "falado": "No fim da temporada, Antonelli é o campeão, com quatrocentos e quarenta e dois pontos. Verstappen é o vice, com trezentos e quarenta e um.",
+      "legenda": "No fim da temporada, Antonelli é o campeão, com 442 pontos. Verstappen é o vice, com 341."
+    },
+    {
+      "kicker": "Despedida no rádio",
+      "bigText": "Fim",
+      "label": "último GP com o engenheiro Lambiase",
+      "source": "fonte: The Guardian · 06/12/2026",
+      "falado": "E foi a última corrida de Verstappen com o engenheiro Gianpiero Lambiase, que vai para a McLaren. No rádio: obrigado por todos esses anos.",
+      "legenda": "E foi a última corrida de Verstappen com o engenheiro Gianpiero Lambiase, que vai para a McLaren. No rádio: obrigado por todos esses anos."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e conta: melhor corrida do ano?",
+    "falado": "Segue o perfil e conta aqui: foi a melhor corrida do ano?",
+    "legenda": "Segue o perfil e conta aqui: foi a melhor corrida do ano?"
+  }
+}
