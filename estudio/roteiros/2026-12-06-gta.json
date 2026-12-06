@@ -1,0 +1,53 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Aviso da Take-Two",
+    "big": "PC?",
+    "sub": "uma frase num pedido de remoção",
+    "ask": "Vem aí?",
+    "source": "fonte: aviso DMCA no GitHub · 03/12/2026",
+    "falado": "Pare tudo: a Take-Two entregou o GTA 6 de PC?",
+    "legenda": "Pare tudo: a Take-Two entregou o GTA 6 de PC?"
+  },
+  "cenas": [
+    {
+      "kicker": "O que aconteceu",
+      "bigText": "16",
+      "label": "repositórios derrubados num só aviso",
+      "source": "fonte: github.com/github/dmca · 03/12/2026",
+      "falado": "No dia três, a Take-Two mandou o GitHub derrubar um projeto que tentava rodar GTA 6 no PC a partir dos arquivos de console vazados. Foram dezesseis repositórios.",
+      "legenda": "No dia 3, a Take-Two mandou o GitHub derrubar um projeto que tentava rodar GTA 6 no PC a partir dos arquivos de console vazados. Foram 16 repositórios."
+    },
+    {
+      "kicker": "A frase do aviso",
+      "bigText": "\"antes\"",
+      "label": "do lançamento comercial da Take-Two",
+      "stamp": "SEM ANÚNCIO OFICIAL",
+      "source": "aviso DMCA Take-Two · github.com/github/dmca",
+      "falado": "O detalhe: o texto diz que fizeram uma versão de PC não autorizada antes do lançamento comercial da Take-Two. Sites de games leram isso como sinal de um PC oficial. Mas não há anúncio.",
+      "legenda": "O detalhe: o texto diz que fizeram uma versão de PC não autorizada antes do lançamento comercial da Take-Two. Sites de games leram isso como sinal de um PC oficial. Mas não há anúncio."
+    },
+    {
+      "kicker": "GTA 5: console → PC",
+      "bigText": "19 meses",
+      "label": "set/2013 no console, abr/2015 no PC",
+      "source": "datas de lançamento · Rockstar / Gamereactor",
+      "falado": "E o histórico? O GTA cinco chegou ao PC uns dezenove meses depois do console.",
+      "legenda": "E o histórico? O GTA 5 chegou ao PC uns 19 meses depois do console."
+    },
+    {
+      "kicker": "RDR 2: console → PC",
+      "bigText": "~12 meses",
+      "label": "out/2018 no console, 5/11/2019 no PC",
+      "source": "fonte: Rockstar Newswire (04/10/2019)",
+      "falado": "Já o Red Dead Redemption dois levou cerca de um ano. Sem data oficial, qualquer previsão pro GTA 6 é chute.",
+      "legenda": "Já o Red Dead Redemption 2 levou cerca de 1 ano. Sem data oficial, qualquer previsão pro GTA 6 é chute."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e conta: você esperaria a versão de PC?",
+    "falado": "Segue o perfil e conta aqui: você esperaria a versão de PC?",
+    "legenda": "Segue o perfil e conta aqui: você esperaria a versão de PC?"
+  }
+}

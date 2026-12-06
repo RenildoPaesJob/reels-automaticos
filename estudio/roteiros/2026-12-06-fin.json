@@ -1,0 +1,56 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Copom decide nesta semana",
+    "big": "13,75%",
+    "sub": "Selic hoje, ao ano",
+    "ask": "Real?",
+    "source": "fonte: Banco Central (série 432) via Safra · 30/11/2026",
+    "falado": "Pare tudo: seu juro real é bem menor que treze vírgula setenta e cinco por cento.",
+    "legenda": "Pare tudo: seu juro real é bem menor que 13,75%."
+  },
+  "cenas": [
+    {
+      "kicker": "Selic, a taxa básica",
+      "bigText": "13,75%",
+      "label": "ao ano, mantida em 4/11 pelo Copom",
+      "source": "fonte: Banco Central via Safra · 30/11/2026",
+      "falado": "A Selic, a taxa básica de juros, está em treze vírgula setenta e cinco por cento ao ano. O Copom manteve esse nível na reunião de quatro de novembro.",
+      "legenda": "A Selic, a taxa básica de juros, está em 13,75% ao ano. O Copom manteve esse nível na reunião de 4 de novembro."
+    },
+    {
+      "kicker": "Inflação esperada 2026",
+      "bigText": "5,17%",
+      "label": "IPCA no Focus (teto da meta: 4,5%)",
+      "stamp": "PROJEÇÃO DO MERCADO",
+      "source": "fonte: Boletim Focus/BC · 30/11/2026",
+      "falado": "Só que os preços também sobem. O mercado projeta inflação de cinco vírgula um sete por cento em dois mil e vinte e seis, acima do teto da meta, de quatro e meio.",
+      "legenda": "Só que os preços também sobem. O mercado projeta inflação de 5,17% em 2026, acima do teto da meta, de 4,5%."
+    },
+    {
+      "kicker": "O que sobra: juro real",
+      "bigText": "≈ 8,16%",
+      "label": "não é 13,75 - 5,17: a conta é dividir",
+      "stamp": "CONTA ILUSTRATIVA",
+      "source": "conta própria: 1,1375 / 1,0517 = 1,0816",
+      "falado": "O ganho de verdade, acima da inflação, é o juro real. Com esses números, fica perto de oito vírgula um seis por cento. E a conta certa é dividir, não subtrair.",
+      "legenda": "O ganho de verdade, acima da inflação, é o juro real. Com esses números, fica perto de 8,16%. E a conta certa é dividir, não subtrair."
+    },
+    {
+      "kicker": "Copom: 8 e 9/12",
+      "bigText": "Selic?",
+      "label": "Focus espera 13,75% no fim de 2026",
+      "stamp": "EXPECTATIVA, NÃO DECISÃO",
+      "source": "fonte: Estadão / Boletim Focus · 30/11/2026",
+      "falado": "E nesta semana tem a última reunião do Copom no ano, nos dias oito e nove. O mercado espera que a Selic termine dois mil e vinte e seis em treze vírgula setenta e cinco.",
+      "legenda": "E nesta semana tem a última reunião do Copom no ano, nos dias 8 e 9. O mercado espera que a Selic termine 2026 em 13,75%."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem só olha a Selic",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e manda pra quem só olha a Selic.",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e manda pra quem só olha a Selic."
+  }
+}
