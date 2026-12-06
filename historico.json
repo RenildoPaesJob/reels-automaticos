@@ -375,5 +375,32 @@
     "post_id": "6b142e51d6128a66acb8c21d",
     "agendado": "2026-12-05T19:00:00-03:00",
     "arquivo": "videos/f1/2026-12-05-abu-dhabi-pole-hadjar.mp4"
+  },
+  {
+    "data": "2026-12-06",
+    "perfil": "fin",
+    "tema": "Juro real antes do Copom de 8-9/12: Selic 13,75% (mantida em 4/11) x IPCA 2026 projetado 5,17% no Focus (teto 4,5%); juro real ~8,16% (conta ilustrativa 1,1375/1,0517, dividir e não subtrair); Focus espera Selic 13,75% no fim de 2026",
+    "fontes": [
+      "Boletim Focus/BC via O Especialista Safra (30/11/2026)",
+      "Estadão (30/11/2026, data do Copom)"
+    ],
+    "hashtags": "#reels #viral #financas #economia #investimentos",
+    "post_id": "6b1543098f3fff7d72e661fc",
+    "agendado": "2026-12-06T12:00:00-03:00",
+    "arquivo": "videos/fin/2026-12-06-juro-real-copom.mp4"
+  },
+  {
+    "data": "2026-12-06",
+    "perfil": "gta",
+    "tema": "Aviso DMCA da Take-Two (03/12) contra projeto VIctory-RDNA/Copperframe (16 repositórios) fala em PC não autorizado 'prior to Take-Two's commercial release'; sites leem como pista de PC oficial, sem anúncio; GTA 5 levou ~19 meses ao PC, RDR2 ~12 meses",
+    "fontes": [
+      "github.com/github/dmca 2026-12-03-take-two-2.md",
+      "Gamereactor (05/12/2026)",
+      "Rockstar Newswire (04/10/2019)"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "post_id": "6b15430ab4760ec00e70bd10",
+    "agendado": "2026-12-06T20:00:00-03:00",
+    "arquivo": "videos/gta/2026-12-06-gta6-pc-aviso-take-two.mp4"
   }
 ]
