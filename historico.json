@@ -416,5 +416,46 @@
     "post_id": "6b15825d9b3fd5a6bb2bc2d0",
     "agendado": "2026-12-06T19:00:00-03:00",
     "arquivo": "videos/f1/2026-12-06-abu-dhabi-verstappen-vence.mp4"
+  },
+  {
+    "data": "2026-12-07",
+    "perfil": "fin",
+    "tema": "Reajuste do aluguel: IGP-M 6,26% em 12 meses até nov (FGV) x IVAR 4,68% em 12 meses (aluguéis residenciais de fato, nov); conta ilustrativa R$ 2.000 -> +R$ 31,60/mês (~R$ 380/ano); IGP-DI de nov divulgado em 7/12: +1,70% no mês, 6,80% em 12 meses",
+    "fontes": [
+      "FGV IBRE - IGP-M nov/2026 (27/11/2026)",
+      "FGV IBRE - IVAR nov/2026 (07/12/2026)",
+      "FGV IBRE - IGP-DI nov/2026 (07/12/2026)"
+    ],
+    "hashtags": "#reels #viral #financas #educacaofinanceira #aluguel",
+    "post_id": "6b1699a084562ca6f2ee7461",
+    "agendado": "2026-12-07T12:00:00-03:00",
+    "arquivo": "videos/fin/2026-12-07-indices-aluguel.mp4"
+  },
+  {
+    "data": "2026-12-07",
+    "perfil": "f1",
+    "tema": "Punição de 5 s a Norris pós-GP de Abu Dhabi (volta 57/58, saiu da pista na disputa com Russell): cai de 4º para 5º, McLaren perde 2 pts; construtores final Red Bull 3ª 485 x McLaren 4ª 484; ~US$ 10 mi em prêmios (estimativa Sky); McLaren tem 96 h para pedir Right of Review",
+    "fontes": [
+      "Sky Sports (06/12/2026)",
+      "decisão dos comissários FIA citada pela Sky Sports"
+    ],
+    "hashtags": "#reels #viral #f1 #redbull #mclaren",
+    "post_id": "6b1699a11f6a627beb7a658f",
+    "agendado": "2026-12-07T19:00:00-03:00",
+    "arquivo": "videos/f1/2026-12-07-punicao-norris-construtores.mp4"
+  },
+  {
+    "data": "2026-12-07",
+    "perfil": "gta",
+    "tema": "Só ~1 em 10 jogadores rastreados terminou o capítulo 4 de GTA 6 (penúltimo de 5): PSNProfiles 10,01% de 141.824 (PS5), TrueAchievements 8% de 32.384 (Xbox) em 3/12; era 1,26% em 25/11 (~8x); amostras não oficiais",
+    "fontes": [
+      "Rockstar Report (03/12/2026)",
+      "Forbes (05/12/2026)",
+      "GGRecon via Rockstar Report (25/11/2026)"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "post_id": "6b1699a23564661f4522823d",
+    "agendado": "2026-12-07T20:00:00-03:00",
+    "arquivo": "videos/gta/2026-12-07-capitulo-4.mp4"
   }
 ]
