@@ -1,0 +1,54 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Dados de troféus",
+    "big": "1 em 10",
+    "sub": "terminou o capítulo 4",
+    "ask": "E você?",
+    "source": "fonte: Rockstar Report (PSNProfiles + TrueAchievements) · 03/12/2026",
+    "falado": "Pare tudo: só um em cada dez jogadores passou do capítulo quatro.",
+    "legenda": "Pare tudo: só 1 em cada 10 jogadores passou do capítulo 4."
+  },
+  "cenas": [
+    {
+      "kicker": "No PS5",
+      "bigText": "10,01%",
+      "label": "de 141.824 jogadores rastreados",
+      "stamp": "AMOSTRA, NÃO OFICIAL",
+      "source": "fonte: PSNProfiles via Rockstar Report · 03/12/2026",
+      "falado": "No PS5, o site PSNProfiles viu que só dez por cento dos cento e quarenta e um mil jogadores que ele acompanha ganharam o troféu do fim do capítulo quatro.",
+      "legenda": "No PS5, o site PSNProfiles viu que só 10% dos 141 mil jogadores que ele acompanha ganharam o troféu do fim do capítulo 4."
+    },
+    {
+      "kicker": "No Xbox",
+      "bigText": "8%",
+      "label": "de 32.384 jogadores rastreados",
+      "stamp": "AMOSTRA, NÃO OFICIAL",
+      "source": "fonte: TrueAchievements via Rockstar Report · 03/12/2026",
+      "falado": "No Xbox, o TrueAchievements registrou oito por cento, numa amostra de trinta e dois mil jogadores.",
+      "legenda": "No Xbox, o TrueAchievements registrou 8%, numa amostra de 32 mil jogadores."
+    },
+    {
+      "kicker": "Ritmo no PSNProfiles",
+      "bigText": "~8x",
+      "label": "1,26% em 25/11 → 10,01% em 3/12",
+      "source": "fonte: GGRecon e Rockstar Report",
+      "falado": "Mas o ritmo está acelerando: no dia vinte e cinco de novembro eram só um vírgula dois seis por cento. Oito dias depois, quase oito vezes mais.",
+      "legenda": "Mas o ritmo está acelerando: no dia 25 de novembro eram só 1,26%. Oito dias depois, quase 8 vezes mais."
+    },
+    {
+      "kicker": "Capítulo 4 de 5",
+      "bigText": "Penúltimo",
+      "label": "o jogo saiu em 19/11 no PS5 e Xbox",
+      "source": "fonte: Forbes / Rockstar Report · dez/2026",
+      "falado": "E o capítulo quatro é o penúltimo dos cinco. Ou seja: a maioria dos jogadores rastreados ainda não chegou perto do fim da história.",
+      "legenda": "E o capítulo 4 é o penúltimo dos 5. Ou seja: a maioria dos jogadores rastreados ainda não chegou perto do fim da história."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e conta: em que capítulo você está?",
+    "falado": "Segue o perfil e conta aqui: em que capítulo você está?",
+    "legenda": "Segue o perfil e conta aqui: em que capítulo você está?"
+  }
+}

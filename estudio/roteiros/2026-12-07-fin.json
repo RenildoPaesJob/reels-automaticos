@@ -1,0 +1,54 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Reajuste do aluguel",
+    "big": "6,26%",
+    "sub": "IGP-M em 12 meses",
+    "ask": "E o seu?",
+    "source": "fonte: FGV IBRE · IGP-M de novembro · 27/11/2026",
+    "falado": "Pare tudo: aluguel pelo IGP-M pode subir seis vírgula dois seis por cento.",
+    "legenda": "Pare tudo: aluguel pelo IGP-M pode subir 6,26%."
+  },
+  "cenas": [
+    {
+      "kicker": "IGP-M, da FGV",
+      "bigText": "6,26%",
+      "label": "alta em 12 meses até novembro",
+      "source": "fonte: FGV IBRE · 27/11/2026",
+      "falado": "O IGP-M, índice usado em muitos contratos de aluguel, acumula alta de seis vírgula dois seis por cento em doze meses até novembro.",
+      "legenda": "O IGP-M, índice usado em muitos contratos de aluguel, acumula alta de 6,26% em 12 meses até novembro."
+    },
+    {
+      "kicker": "IVAR: aluguéis de fato",
+      "bigText": "4,68%",
+      "label": "alta dos aluguéis em 12 meses (nov)",
+      "source": "fonte: FGV IBRE (IVAR) · 07/12/2026",
+      "falado": "Só que o IVAR, também da FGV, que mede quanto os aluguéis residenciais variaram de verdade, subiu bem menos: quatro vírgula seis oito por cento.",
+      "legenda": "Só que o IVAR, também da FGV, que mede quanto os aluguéis residenciais variaram de verdade, subiu bem menos: 4,68%."
+    },
+    {
+      "kicker": "Aluguel de R$ 2.000",
+      "bigText": "+R$ 31,60",
+      "label": "a mais por mês: IGP-M x IVAR",
+      "stamp": "CONTA ILUSTRATIVA",
+      "source": "conta própria: 2.000 x 1,0626 e 2.000 x 1,0468",
+      "falado": "Num aluguel de dois mil reais, reajustar pelo IGP-M dá trinta e um reais e sessenta a mais por mês do que pela alta do IVAR. Quase trezentos e oitenta reais num ano.",
+      "legenda": "Num aluguel de R$ 2.000, reajustar pelo IGP-M dá R$ 31,60 a mais por mês do que pela alta do IVAR. Quase R$ 380 num ano."
+    },
+    {
+      "kicker": "Saiu hoje: IGP-DI",
+      "bigText": "6,80%",
+      "label": "em 12 meses; só em novembro, +1,70%",
+      "source": "fonte: FGV IBRE · 07/12/2026",
+      "falado": "E o IGP-DI, divulgado hoje, subiu um vírgula sete por cento só em novembro e seis vírgula oito em doze meses. Por isso vale conferir o índice do seu contrato e negociar.",
+      "legenda": "E o IGP-DI, divulgado hoje, subiu 1,7% só em novembro e 6,8% em 12 meses. Por isso vale conferir o índice do seu contrato e negociar."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e confere o índice do seu contrato",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e confere o índice do seu contrato.",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e confere o índice do seu contrato."
+  }
+}

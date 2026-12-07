@@ -1,0 +1,61 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Punição após a corrida",
+    "big": "1 ponto",
+    "sub": "separou Red Bull e McLaren",
+    "ask": "Justo?",
+    "source": "fonte: Sky Sports · 06/12/2026",
+    "falado": "Pare tudo: a McLaren perdeu o terceiro lugar depois da corrida.",
+    "legenda": "Pare tudo: a McLaren perdeu o 3º lugar depois da corrida."
+  },
+  "cenas": [
+    {
+      "kicker": "Volta 57 de 58",
+      "bigText": "+5 s",
+      "label": "Norris saiu da pista e levou vantagem",
+      "source": "fonte: comissários FIA via Sky Sports · 06/12/2026",
+      "falado": "Na volta cinquenta e sete de cinquenta e oito, Russell passou Norris por dentro. Norris saiu da pista, voltou na frente e não devolveu a posição. Os comissários deram cinco segundos.",
+      "legenda": "Na volta 57 de 58, Russell passou Norris por dentro. Norris saiu da pista, voltou na frente e não devolveu a posição. Os comissários deram 5 segundos."
+    },
+    {
+      "kicker": "Resultado revisado",
+      "bigText": "4º → 5º",
+      "label": "Norris cai e a McLaren perde 2 pontos",
+      "source": "fonte: Sky Sports · 06/12/2026",
+      "falado": "Com a punição, Norris caiu de quarto para quinto, e a McLaren perdeu dois pontos.",
+      "legenda": "Com a punição, Norris caiu de 4º para 5º, e a McLaren perdeu 2 pontos."
+    },
+    {
+      "kicker": "Construtores 2026",
+      "bigText": "485 x 484",
+      "label": "Red Bull em 3º, McLaren em 4º",
+      "source": "fonte: Sky Sports · classificação final · 06/12/2026",
+      "falado": "Resultado: a Red Bull termina o campeonato em terceiro, com quatrocentos e oitenta e cinco pontos. A McLaren fica em quarto, com quatrocentos e oitenta e quatro. Um ponto.",
+      "legenda": "Resultado: a Red Bull termina o campeonato em 3º, com 485 pontos. A McLaren fica em 4º, com 484. Um ponto."
+    },
+    {
+      "kicker": "Quanto vale o 3º lugar",
+      "bigText": "~US$ 10 mi",
+      "label": "a mais em prêmios, segundo a Sky",
+      "stamp": "ESTIMATIVA, NÃO OFICIAL",
+      "source": "fonte: Sky Sports (estimativa) · 06/12/2026",
+      "falado": "Segundo a Sky Sports, a diferença entre terceiro e quarto vale cerca de dez milhões de dólares em premiação. É uma estimativa, não número oficial.",
+      "legenda": "Segundo a Sky Sports, a diferença entre 3º e 4º vale cerca de US$ 10 milhões em premiação. É uma estimativa, não número oficial."
+    },
+    {
+      "kicker": "Ainda pode mudar?",
+      "bigText": "96 h",
+      "label": "prazo da McLaren para pedir revisão",
+      "source": "fonte: Sky Sports · 06/12/2026",
+      "falado": "E a McLaren diz que discorda. Ela tem noventa e seis horas, até quinta, para decidir se pede revisão.",
+      "legenda": "E a McLaren diz que discorda. Ela tem 96 horas, até quinta, para decidir se pede revisão."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e conta: a punição foi justa?",
+    "falado": "Segue o perfil e conta aqui: a punição foi justa?",
+    "legenda": "Segue o perfil e conta aqui: a punição foi justa?"
+  }
+}
