@@ -1,0 +1,53 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Reino Unido, novembro",
+    "big": "+14,3%",
+    "sub": "gasto com conteúdo digital",
+    "ask": "Exagero?",
+    "source": "fonte: Barclays via The Guardian · 08/12/2026",
+    "falado": "Pare tudo: GTA 6 mexeu até na economia britânica.",
+    "legenda": "Pare tudo: GTA 6 mexeu até na economia britânica."
+  },
+  "cenas": [
+    {
+      "kicker": "Gasto no cartão",
+      "bigText": "+2,6%",
+      "label": "em nov/26 vs nov/25, maior desde abr/25",
+      "source": "fonte: Barclays via The Guardian · 08/12/2026",
+      "falado": "Segundo o banco Barclays, os gastos com cartão no Reino Unido subiram dois vírgula seis por cento em novembro, na comparação com um ano antes. O maior ritmo desde abril de dois mil e vinte e cinco.",
+      "legenda": "Segundo o banco Barclays, os gastos com cartão no Reino Unido subiram 2,6% em novembro, na comparação com um ano antes. O maior ritmo desde abril de 2025."
+    },
+    {
+      "kicker": "Conteúdo digital",
+      "bigText": "+14,3%",
+      "label": "maior alta desde março de 2021",
+      "source": "fonte: Barclays via The Guardian · 08/12/2026",
+      "falado": "O destaque foi conteúdo digital e assinaturas: mais catorze vírgula três por cento, a maior alta desde março de dois mil e vinte e um. O banco cita GTA 6 e o novembro mais frio em uma década.",
+      "legenda": "O destaque foi conteúdo digital e assinaturas: +14,3%, a maior alta desde março de 2021. O banco cita GTA 6 e o novembro mais frio em uma década."
+    },
+    {
+      "kicker": "Folga pra jogar",
+      "bigText": "5%",
+      "label": "tiraram folga do trabalho ou estudo",
+      "stamp": "PESQUISA, 2.000 ADULTOS",
+      "source": "fonte: pesquisa encomendada pelo Barclays · The Guardian · 08/12/2026",
+      "falado": "Numa pesquisa encomendada pelo banco com dois mil adultos, cinco por cento disseram que tiraram folga do trabalho ou dos estudos para jogar. E quase um em cada dez planejava comprar o jogo.",
+      "legenda": "Numa pesquisa encomendada pelo banco com 2.000 adultos, 5% disseram que tiraram folga do trabalho ou dos estudos para jogar. E quase 1 em cada 10 planejava comprar o jogo."
+    },
+    {
+      "kicker": "Escala do Barclays",
+      "bigText": "2 de 5",
+      "label": "transações de cartão do Reino Unido",
+      "source": "fonte: The Guardian · 08/12/2026",
+      "falado": "E não é amostra pequena: o Barclays processa cerca de duas em cada cinco transações de cartão de crédito e débito do país.",
+      "legenda": "E não é amostra pequena: o Barclays processa cerca de 2 em cada 5 transações de cartão de crédito e débito do país."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e conta: você tirou folga pra jogar?",
+    "falado": "Segue o perfil e conta aqui: você tirou folga pra jogar?",
+    "legenda": "Segue o perfil e conta aqui: você tirou folga pra jogar?"
+  }
+}
