@@ -457,5 +457,29 @@
     "post_id": "6b1699a23564661f4522823d",
     "agendado": "2026-12-07T20:00:00-03:00",
     "arquivo": "videos/gta/2026-12-07-capitulo-4.mp4"
+  },
+  {
+    "data": "2026-12-08",
+    "perfil": "fin",
+    "tema": "IFIX -1,99% na semana até 4/12 (3.591 pts) após +5,1% na anterior; tijolo -2,20%, papel/recebíveis -1,07%, multiestratégia/FOFs -2,8%; motivos (XP): juros futuros em alta, incerteza fiscal e realização após data-base de rendimentos",
+    "fontes": [
+      "https://conteudos.xpi.com.br/fundos-imobiliarios/relatorios/fiis-na-semana-ifix-em-queda-de-2-e-mudancas-regulatorias-no-radar/"
+    ],
+    "hashtags": "#reels #viral #financas #investimentos #economia",
+    "post_id": "6b17e53b8d4c04cb21f0723b",
+    "agendado": "2026-12-08T12:00:00-03:00",
+    "arquivo": "videos/fin/2026-12-08-ifix-semana-tijolo-papel.mp4"
+  },
+  {
+    "data": "2026-12-08",
+    "perfil": "gta",
+    "tema": "Barclays: gasto com cartão no Reino Unido +2,6% em nov/26 a/a (maior desde abr/25); conteúdo digital e assinaturas +14,3% (maior desde mar/21), banco cita GTA 6 e novembro mais frio em 10 anos; pesquisa 2.000 adultos: 5% tiraram folga para jogar, ~1 em 10 planejava comprar; Barclays processa ~2/5 das transações",
+    "fontes": [
+      "https://www.theguardian.com/business/2026/dec/08/grand-theft-auto-vi-uk-card-spending-november-barclays-transactions"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "post_id": "6b17e6b007c0aaa851da72cc",
+    "agendado": "2026-12-08T20:00:00-03:00",
+    "arquivo": "videos/gta/2026-12-08-gta6-gastos-reino-unido.mp4"
   }
 ]
