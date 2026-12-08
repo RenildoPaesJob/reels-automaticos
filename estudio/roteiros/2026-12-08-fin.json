@@ -1,0 +1,53 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "IFIX na semana",
+    "big": "-1,99%",
+    "sub": "semana até 04/12",
+    "ask": "Sentiu aí?",
+    "source": "fonte: XP Investimentos · FIIs na Semana · 07/12/2026",
+    "falado": "Pare tudo: seus fundos imobiliários caíram quase dois por cento na semana.",
+    "legenda": "Pare tudo: seus FIIs caíram quase 2% na semana."
+  },
+  "cenas": [
+    {
+      "kicker": "IFIX, índice dos FIIs",
+      "bigText": "3.591 pts",
+      "label": "queda de 1,99% na semana até 04/12",
+      "source": "fonte: XP Investimentos · FIIs na Semana · 07/12/2026",
+      "falado": "O IFIX, índice dos fundos imobiliários, fechou a semana em três mil quinhentos e noventa e um pontos, queda de um vírgula nove nove por cento. Na semana anterior, tinha subido cinco vírgula um.",
+      "legenda": "O IFIX, índice dos fundos imobiliários, fechou a semana em 3.591 pontos, queda de 1,99%. Na semana anterior, tinha subido 5,1%."
+    },
+    {
+      "kicker": "Tijolo x papel",
+      "bigText": "-2,20%",
+      "label": "tijolo; papel (recebíveis) caiu 1,07%",
+      "source": "fonte: XP Investimentos · 07/12/2026",
+      "falado": "Mas a queda não foi igual: fundos de tijolo, que têm imóveis, caíram dois vírgula dois por cento. Os de papel, que têm títulos de crédito, caíram só um vírgula zero sete.",
+      "legenda": "Mas a queda não foi igual: fundos de tijolo, que têm imóveis, caíram 2,2%. Os de papel, que têm títulos de crédito, caíram só 1,07%."
+    },
+    {
+      "kicker": "Fundos de fundos",
+      "bigText": "-2,8%",
+      "label": "multiestratégia e FOFs, a maior queda",
+      "source": "fonte: XP Investimentos · 07/12/2026",
+      "falado": "A maior queda foi dos fundos de fundos e multiestratégia: menos dois vírgula oito por cento. Segundo a XP, são historicamente mais sensíveis às condições de mercado.",
+      "legenda": "A maior queda foi dos fundos de fundos e multiestratégia: -2,8%. Segundo a XP, são historicamente mais sensíveis às condições de mercado."
+    },
+    {
+      "kicker": "Os 3 motivos",
+      "bigText": "Juros",
+      "label": "futuros em alta, dúvida fiscal e realização",
+      "source": "fonte: XP Investimentos · 07/12/2026",
+      "falado": "Os motivos apontados: alta dos juros futuros, incerteza sobre as contas públicas e a realização de lucros comum depois da data de pagamento de rendimentos, na virada do mês. Fundo imobiliário é muito sensível a juros.",
+      "legenda": "Os motivos apontados: alta dos juros futuros, incerteza sobre as contas públicas e a realização de lucros comum depois da data de pagamento de rendimentos, na virada do mês. FII é muito sensível a juros."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e entende o que mexe nos FIIs",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e entende o que mexe nos seus fundos.",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e entende o que mexe nos seus fundos."
+  }
+}
