@@ -1,0 +1,53 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Teste de Abu Dhabi",
+    "big": "20 voltas",
+    "sub": "Hamilton, o menor total do dia",
+    "ask": "E a Ferrari?",
+    "source": "fonte: Grande Prêmio e Crash.net · 08/12/2026",
+    "falado": "Pare tudo: Hamilton deu só vinte voltas no último teste do ano.",
+    "legenda": "Pare tudo: Hamilton deu só 20 voltas no último teste do ano."
+  },
+  "cenas": [
+    {
+      "kicker": "Mais rápido do dia",
+      "bigText": "1:24.870",
+      "label": "Hadjar (Red Bull), único abaixo de 1:25",
+      "source": "fonte: Grande Prêmio e Crash.net · 08/12/2026",
+      "falado": "O mais rápido do teste pós-temporada em Abu Dhabi foi Isack Hadjar, da Red Bull: um minuto, vinte e quatro, oitocentos e setenta. O único abaixo de um e vinte e cinco.",
+      "legenda": "O mais rápido do teste pós-temporada em Abu Dhabi foi Isack Hadjar, da Red Bull: 1:24.870. O único abaixo de 1:25."
+    },
+    {
+      "kicker": "Ferrari com problemas",
+      "bigText": "20 voltas",
+      "label": "Hamilton, último na tabela (27º)",
+      "source": "fonte: Grande Prêmio · 08/12/2026",
+      "falado": "Já a Ferrari teve um dia difícil: o carro de Leclerc parou e precisou trocar o motor, segundo a imprensa italiana. Depois, com Hamilton, parou de novo. Ele fez só vinte voltas, o menor total entre os vinte e sete pilotos.",
+      "legenda": "Já a Ferrari teve um dia difícil: o carro de Leclerc parou e precisou trocar o motor, segundo a imprensa italiana. Depois, com Hamilton, parou de novo. Ele fez só 20 voltas, o menor total entre os 27 pilotos."
+    },
+    {
+      "kicker": "Brasileiros",
+      "bigText": "8º",
+      "label": "Câmara; Bortoleto 15º, Drugovich 25º",
+      "source": "fonte: Grande Prêmio e Crash.net · 08/12/2026",
+      "falado": "Entre os brasileiros, Rafael Câmara foi o melhor: oitavo com a Haas, mesmo com problema de manhã. Bortoleto ficou em décimo quinto com a Audi, e Drugovich em vigésimo quinto com a Cadillac.",
+      "legenda": "Entre os brasileiros, Rafael Câmara foi o melhor: 8º com a Haas, mesmo com problema de manhã. Bortoleto ficou em 15º com a Audi, e Drugovich em 25º com a Cadillac."
+    },
+    {
+      "kicker": "Cuidado com a tabela",
+      "bigText": "2027",
+      "label": "pneus de 2027 x 2026, cargas diferentes",
+      "stamp": "TESTE NÃO É CORRIDA",
+      "source": "fonte: Grande Prêmio · 08/12/2026",
+      "falado": "Mas atenção: uns testavam pneus de dois mil e vinte e sete, outros usavam os de dois mil e vinte e seis, com combustível e programas diferentes. A tabela não mostra quem é mais rápido de verdade.",
+      "legenda": "Mas atenção: uns testavam pneus de 2027, outros usavam os de 2026, com combustível e programas diferentes. A tabela não mostra quem é mais rápido de verdade."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "a F1 volta em fevereiro, no Bahrein",
+    "falado": "Segue o perfil: a pré-temporada volta de vinte e quatro a vinte e sete de fevereiro, no Bahrein.",
+    "legenda": "Segue o perfil: a pré-temporada volta de 24 a 27 de fevereiro, no Bahrein."
+  }
+}
