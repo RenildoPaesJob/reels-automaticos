@@ -1,0 +1,53 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Novidade de 08/12",
+    "big": "SEM CONSOLE",
+    "sub": "GTA 6 direto na smart TV",
+    "ask": "Você jogaria?",
+    "source": "fonte: Xbox Wire · 08/12/2026",
+    "falado": "Você jogaria GTA 6 sem console?",
+    "legenda": "Você jogaria GTA 6 sem console?"
+  },
+  "cenas": [
+    {
+      "kicker": "Xbox Cloud Gaming",
+      "bigText": "SÓ A TV",
+      "label": "TVs Samsung, sem download do jogo",
+      "source": "fonte: Xbox Wire · 08/12/2026",
+      "falado": "Desde oito de dezembro, dá pra jogar GTA 6 numa smart TV da Samsung pelo Xbox Cloud Gaming. Sem console e sem baixar o jogo: só a TV, um controle e internet rápida.",
+      "legenda": "Desde 8 de dezembro, dá pra jogar GTA 6 numa smart TV da Samsung pelo Xbox Cloud Gaming. Sem console e sem baixar o jogo: só a TV, um controle e internet rápida."
+    },
+    {
+      "kicker": "TVs compatíveis",
+      "bigText": "2021+",
+      "label": "modelos Samsung selecionados",
+      "source": "fonte: Xbox Wire · 08/12/2026",
+      "falado": "Funciona em modelos selecionados da Samsung lançados de dois mil e vinte e um em diante. A Microsoft recomenda internet de vinte megas ou mais, de preferência no cabo ou no wi-fi de cinco gigahertz.",
+      "legenda": "Funciona em modelos selecionados da Samsung lançados de 2021 em diante. A Microsoft recomenda internet de 20 Mbps ou mais, de preferência no cabo ou no Wi-Fi de 5 GHz."
+    },
+    {
+      "kicker": "Jeitos de jogar",
+      "bigText": "3",
+      "label": "Game Pass, horas avulsas ou com anúncios",
+      "stamp": "O JOGO É COMPRADO À PARTE",
+      "source": "fonte: Xbox Wire · 08/12/2026",
+      "falado": "São três jeitos de fazer o streaming: com o tempo de nuvem do Game Pass, comprando horas avulsas, ou de graça com anúncios. Mas atenção: o jogo em si é comprado à parte. Quem já tem no Xbox não paga de novo.",
+      "legenda": "São 3 jeitos de fazer o streaming: com o tempo de nuvem do Game Pass, comprando horas avulsas, ou de graça com anúncios. Mas atenção: o jogo em si é comprado à parte. Quem já tem no Xbox não paga de novo."
+    },
+    {
+      "kicker": "The Game Awards",
+      "bigText": "8",
+      "label": "indicações, premiação nesta quinta",
+      "source": "fonte: Variety · 08/12/2026",
+      "falado": "E tem mais: GTA 6 concorre em oito categorias no The Game Awards desta quinta, incluindo jogo do ano. Disponibilidade da nuvem pode variar por país.",
+      "legenda": "E tem mais: GTA 6 concorre em 8 categorias no The Game Awards desta quinta, incluindo jogo do ano. Disponibilidade da nuvem pode variar por país."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e conta: console ou nuvem?",
+    "falado": "Segue o perfil e conta aqui: você prefere console ou nuvem?",
+    "legenda": "Segue o perfil e conta aqui: você prefere console ou nuvem?"
+  }
+}
