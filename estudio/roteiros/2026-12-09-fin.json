@@ -1,0 +1,69 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Dia de Copom",
+    "big": "R$ 10 mil",
+    "sub": "rendem quanto em 12 meses?",
+    "ask": "Chuta um valor",
+    "source": "projeção Investidor10 · 08/12/2026",
+    "falado": "Você está perdendo dinheiro na poupança? Veja quanto rendem dez mil reais em um ano.",
+    "legenda": "Você está perdendo dinheiro na poupança? Veja quanto rendem R$ 10 mil em um ano."
+  },
+  "cenas": [
+    {
+      "kicker": "Selic hoje",
+      "to": 13.75,
+      "decimals": 2,
+      "suffix": "%",
+      "label": "ao ano; mercado espera manutenção",
+      "source": "fonte: Folha de S.Paulo · 09/12/2026",
+      "falado": "A Selic está em treze vírgula setenta e cinco por cento ao ano, e o mercado espera que o Copom mantenha a taxa na decisão desta quarta, no fim da tarde.",
+      "legenda": "A Selic está em 13,75% ao ano, e o mercado espera que o Copom mantenha a taxa na decisão desta quarta, no fim da tarde."
+    },
+    {
+      "kicker": "Poupança",
+      "to": 10827,
+      "prefix": "R$ ",
+      "label": "em 12 meses, partindo de R$ 10 mil",
+      "stamp": "PROJEÇÃO, NÃO É GARANTIA",
+      "source": "fonte: Investidor10 · 08/12/2026",
+      "falado": "Pela projeção do site Investidor10, dez mil reais na poupança virariam cerca de dez mil oitocentos e vinte e sete reais em doze meses.",
+      "legenda": "Pela projeção do site Investidor10, R$ 10 mil na poupança virariam cerca de R$ 10.827 em 12 meses."
+    },
+    {
+      "kicker": "Tesouro Selic 2031",
+      "to": 11147,
+      "prefix": "R$ ",
+      "label": "CDB a 105% do CDI: R$ 11.180",
+      "stamp": "PROJEÇÃO, NÃO É GARANTIA",
+      "source": "fonte: Investidor10 · 08/12/2026",
+      "falado": "No Tesouro Selic dois mil e trinta e um, cerca de onze mil cento e quarenta e sete reais. Num CDB a cento e cinco por cento do CDI, uns onze mil cento e oitenta.",
+      "legenda": "No Tesouro Selic 2031, cerca de R$ 11.147. Num CDB a 105% do CDI, uns R$ 11.180."
+    },
+    {
+      "kicker": "LCI ou LCA a 94% do CDI",
+      "to": 11293,
+      "prefix": "R$ ",
+      "label": "isentas de IR para pessoa física",
+      "stamp": "PROJEÇÃO, NÃO É GARANTIA",
+      "source": "fonte: Investidor10 · 08/12/2026",
+      "falado": "E numa LCI ou LCA a noventa e quatro por cento do CDI, que não pagam imposto de renda para pessoa física, cerca de onze mil duzentos e noventa e três reais.",
+      "legenda": "E numa LCI ou LCA a 94% do CDI, que não pagam IR para pessoa física, cerca de R$ 11.293."
+    },
+    {
+      "kicker": "Diferença no ano",
+      "bigText": "R$ 466",
+      "label": "entre a LCI/LCA e a poupança",
+      "source": "conta: 11.292,50 − 10.827,00 · Investidor10",
+      "falado": "A diferença entre a poupança e a LCI chega a uns quatrocentos e sessenta e seis reais no ano. Mas compare também prazo, liquidez e garantia antes de escolher.",
+      "legenda": "A diferença entre a poupança e a LCI chega a uns R$ 466 no ano. Mas compare também prazo, liquidez e garantia antes de escolher."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "pra comparar antes de aplicar",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva pra comparar antes de aplicar.",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva pra comparar antes de aplicar."
+  }
+}
