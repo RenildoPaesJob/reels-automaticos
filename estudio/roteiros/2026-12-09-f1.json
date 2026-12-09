@@ -1,0 +1,61 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Pós-temporada",
+    "big": "NORRIS",
+    "sub": "McLaren pede revisão da punição",
+    "ask": "Foi justo?",
+    "source": "fonte: Sky Sports · 09/12/2026",
+    "falado": "A McLaren não aceitou perder pra Red Bull. E você?",
+    "legenda": "A McLaren não aceitou perder pra Red Bull. E você?"
+  },
+  "cenas": [
+    {
+      "kicker": "Pedido de revisão",
+      "bigText": "ARTIGO 14",
+      "label": "pedido confirmado na terça (8/12)",
+      "source": "fonte: comunicado da McLaren via Sky Sports · 09/12/2026",
+      "falado": "Na terça, a McLaren confirmou um pedido de revisão, pelo artigo catorze do código esportivo da FIA, contra a punição de cinco segundos dada a Norris em Abu Dhabi.",
+      "legenda": "Na terça, a McLaren confirmou um pedido de revisão, pelo artigo 14 do código esportivo da FIA, contra a punição de 5 segundos dada a Norris em Abu Dhabi."
+    },
+    {
+      "kicker": "Construtores 2026",
+      "bigText": "1 ponto",
+      "label": "Red Bull 3ª, McLaren 4ª",
+      "source": "fonte: Sky Sports · 09/12/2026",
+      "falado": "A punição tirou dois pontos da McLaren, que terminou o campeonato de construtores um ponto atrás da Red Bull, em quarto.",
+      "legenda": "A punição tirou 2 pontos da McLaren, que terminou o campeonato de construtores 1 ponto atrás da Red Bull, em 4º."
+    },
+    {
+      "kicker": "Entre 3º e 4º",
+      "bigText": "US$ 10 mi",
+      "label": "de diferença em premiação",
+      "stamp": "ESTIMATIVA, NÃO OFICIAL",
+      "source": "fonte: estimativa Sky Sports · 09/12/2026",
+      "falado": "E não é só orgulho: estima-se que a diferença de premiação entre terceiro e quarto fique na casa dos dez milhões de dólares.",
+      "legenda": "E não é só orgulho: estima-se que a diferença de premiação entre 3º e 4º fique na casa dos US$ 10 milhões."
+    },
+    {
+      "kicker": "O que precisa mostrar",
+      "bigText": "PROVA NOVA",
+      "label": "elemento novo, relevante e significativo",
+      "source": "fonte: Código Esportivo FIA via Sky Sports · 09/12/2026",
+      "falado": "Pra revisão andar, a equipe precisa apresentar um elemento novo, relevante e significativo, que os comissários não tinham na hora. A McLaren não disse qual é.",
+      "legenda": "Pra revisão andar, a equipe precisa apresentar um elemento novo, relevante e significativo, que os comissários não tinham na hora. A McLaren não disse qual é."
+    },
+    {
+      "kicker": "Prêmios da FIA",
+      "bigText": "SÁBADO",
+      "label": "cerimônia em Xangai; audiência sem data",
+      "source": "fonte: Sky Sports · 09/12/2026",
+      "falado": "A cerimônia de premiação da FIA é neste sábado, em Xangai. A audiência ainda vai ser marcada, e são duas etapas: primeiro, os comissários decidem se a prova nova vale.",
+      "legenda": "A cerimônia de premiação da FIA é neste sábado, em Xangai. A audiência ainda vai ser marcada, e são 2 etapas: primeiro, os comissários decidem se a prova nova vale."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e vota: punição justa ou não?",
+    "falado": "Segue o perfil e vota aqui: a punição foi justa ou não?",
+    "legenda": "Segue o perfil e vota aqui: a punição foi justa ou não?"
+  }
+}
