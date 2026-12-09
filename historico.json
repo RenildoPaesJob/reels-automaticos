@@ -494,5 +494,43 @@
     "post_id": "6b1814f5ab139e14435c031d",
     "agendado": "2026-12-08T19:00:00-03:00",
     "arquivo": "videos/f1/2026-12-08-teste-abu-dhabi-hadjar-hamilton.mp4"
+  },
+  {
+    "data": "2026-12-09",
+    "perfil": "fin",
+    "tema": "Dia de Copom (Selic 13,75%, mercado espera manutenção): quanto rendem R$ 10 mil em 12 meses (projeção Investidor10): poupança R$ 10.827, Tesouro Selic 2031 R$ 11.146,75, CDB 105% CDI R$ 11.179,75, LCI/LCA 94% CDI R$ 11.292,50 (isenta de IR PF); diferença LCI x poupança ~R$ 466",
+    "fontes": [
+      "Investidor10 (08/12/2026)",
+      "Folha de S.Paulo (09/12/2026)"
+    ],
+    "hashtags": "#reels #viral #financas #dinheiro #investimentos",
+    "post_id": "6b1939209ed241940f4f9c3d",
+    "agendado": "2026-12-09T12:00:00-03:00",
+    "arquivo": "videos/fin/2026-12-09-quanto-rendem-10-mil.mp4"
+  },
+  {
+    "data": "2026-12-09",
+    "perfil": "gta",
+    "tema": "GTA 6 jogável sem console em smart TVs Samsung (2021+) via Xbox Cloud Gaming desde 8/12: sem download, 20 Mbps recomendados, 3 formas (Game Pass, horas avulsas, grátis com anúncios), jogo comprado à parte, quem já tem no Xbox não paga de novo; disponibilidade varia por país; 8 indicações no The Game Awards de 10/12",
+    "fontes": [
+      "Xbox Wire (08/12/2026)",
+      "Variety (08/12/2026)"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "post_id": "6b193d1d3f34dee2e8978572",
+    "agendado": "2026-12-09T20:00:00-03:00",
+    "arquivo": "videos/gta/2026-12-09-gta6-nuvem-tv-samsung.mp4"
+  },
+  {
+    "data": "2026-12-09",
+    "perfil": "f1",
+    "tema": "McLaren pede revisão (artigo 14 do Código Esportivo FIA) da punição de 5 s a Norris em Abu Dhabi, confirmada em 8/12; McLaren terminou 1 ponto atrás da Red Bull (4ª); ~US$ 10 mi entre 3º e 4º (estimativa Sky); precisa de elemento novo, relevante e significativo; audiência em 2 etapas sem data; premiação FIA sábado em Xangai",
+    "fontes": [
+      "Sky Sports (09/12/2026)"
+    ],
+    "hashtags": "#reels #viral #f1 #racing #mclaren",
+    "post_id": "6b193f269de5f0b09599565d",
+    "agendado": "2026-12-09T19:00:00-03:00",
+    "arquivo": "videos/f1/2026-12-09-mclaren-pede-revisao.mp4"
   }
 ]
