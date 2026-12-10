@@ -532,5 +532,45 @@
     "post_id": "6b193f269de5f0b09599565d",
     "agendado": "2026-12-09T19:00:00-03:00",
     "arquivo": "videos/f1/2026-12-09-mclaren-pede-revisao.mp4"
+  },
+  {
+    "data": "2026-12-10",
+    "perfil": "fin",
+    "tema": "Copom de 9/12 mantém Selic em 13,75% por unanimidade (2ª manutenção seguida), após pico de 15% e 5 cortes; Focus projeta IPCA 2026 5,18% (teto 4,5%); juro alto = crédito caro, pós-fixado rende mais; XP projeta cortes a partir de jun/2027 e Selic 12,50% no fim de 2027 (projeção)",
+    "fontes": [
+      "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+      "https://www.cnnbrasil.com.br/economia/money/macroeconomia/copom-9-12-2026/",
+      "https://investnews.com.br/investimentos/copom-mantem-selic-em-1375-ao-ano/"
+    ],
+    "hashtags": "#reels #viral #financas #economia #investimentos",
+    "post_id": "6b1a893ee894d1ceb36e9e41",
+    "agendado": "2026-12-10T12:00:00-03:00",
+    "arquivo": "videos/fin/2026-12-10-selic-mantida-copom-dez.mp4"
+  },
+  {
+    "data": "2026-12-10",
+    "perfil": "f1",
+    "tema": "Horários oficiais da F1 2027 convertidos para Brasília: 24 GPs, sprints sobem de 6 para 10; Bahrein 14/3 12h; Austrália 2h, Japão 3h, China 4h, Las Vegas 1h de domingo; 6 GPs europeus às 10h; São Paulo 7/11 14h com sprint às 11h do sábado",
+    "fontes": [
+      "https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+      "https://www.autoracing1.com/pl/512597/formula-1-news-f1-confirms-2027-race-start-times-as-sprints-rise-from-6-to-10/"
+    ],
+    "hashtags": "#reels #viral #f1 #racing #motorsport",
+    "post_id": "6b1a8ade188e09a40a21c696",
+    "agendado": "2026-12-10T19:00:00-03:00",
+    "arquivo": "videos/f1/2026-12-10-horarios-2027-brasilia.mp4"
+  },
+  {
+    "data": "2026-12-10",
+    "perfil": "gta",
+    "tema": "Relato do Kotaku (fontes anônimas, 9/12): modo online de GTA 6 só no verão americano de 2027 ou depois, plano de ~6 meses após lançamento, talvez beta; Rockstar nunca anunciou; GTA Online saiu 14 dias após GTA 5; multiplayer 32+ jogadores em documentos judiciais",
+    "fontes": [
+      "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "https://www.gamereactor.eu/gta-6-online-summer-2027-rumor/"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "post_id": "6b1a8d1b08f0356dba3f3148",
+    "agendado": "2026-12-10T20:00:00-03:00",
+    "arquivo": "videos/gta/2026-12-10-gta6-online-2027-relato.mp4"
   }
 ]
