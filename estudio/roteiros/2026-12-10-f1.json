@@ -1,0 +1,60 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Calendário 2027",
+    "big": "10 SPRINTS",
+    "sub": "e os horários em Brasília",
+    "ask": "Vai acordar cedo?",
+    "source": "fonte: formula1.com · 09/12/2026",
+    "falado": "Você vai perder quatro corridas da F1 dormindo em dois mil e vinte e sete?",
+    "legenda": "Você vai perder 4 corridas da F1 dormindo em 2027?"
+  },
+  "cenas": [
+    {
+      "kicker": "Sprints em 2027",
+      "to": 10,
+      "label": "eram 6 em 2026; 24 GPs no total",
+      "source": "fonte: formula1.com · 09/12/2026",
+      "falado": "A F1 confirmou os horários das vinte e quatro corridas de dois mil e vinte e sete. E as sprints sobem de seis para dez fins de semana.",
+      "legenda": "A F1 confirmou os horários das 24 corridas de 2027. E as sprints sobem de 6 para 10 fins de semana."
+    },
+    {
+      "kicker": "Abertura: Bahrein, 14/3",
+      "bigText": "12h",
+      "label": "largada no horário de Brasília",
+      "source": "conta: 18h local (UTC+3) → Brasília (UTC−3) · formula1.com",
+      "falado": "A temporada abre no Bahrein, em catorze de março, com largada às dezoito horas locais. Meio-dia em Brasília.",
+      "legenda": "A temporada abre no Bahrein, em 14 de março, com largada às 18h locais. Meio-dia em Brasília."
+    },
+    {
+      "kicker": "Austrália, Japão, China",
+      "bigText": "2h·3h·4h",
+      "label": "madrugada; Las Vegas: 1h de domingo",
+      "source": "conta: horário local F1 (UTC+10/+9/+8/−8) → Brasília",
+      "falado": "Agora o sofrimento: Austrália às duas da manhã, Japão às três, China às quatro, e Las Vegas à uma da manhã de domingo, no horário de Brasília.",
+      "legenda": "Agora o sofrimento: Austrália às 2h da manhã, Japão às 3h, China às 4h, e Las Vegas à 1h de domingo, no horário de Brasília."
+    },
+    {
+      "kicker": "Mônaco, Spa, Monza…",
+      "bigText": "10h",
+      "label": "6 GPs europeus às 15h locais",
+      "source": "conta: 15h local (UTC+2) → Brasília · formula1.com",
+      "falado": "Na Europa fica tranquilo: Mônaco, Áustria, Bélgica, Hungria, Itália e Espanha largam às dez da manhã de Brasília.",
+      "legenda": "Na Europa fica tranquilo: Mônaco, Áustria, Bélgica, Hungria, Itália e Espanha largam às 10h de Brasília."
+    },
+    {
+      "kicker": "GP de São Paulo, 7/11",
+      "bigText": "14h",
+      "label": "e tem sprint: 11h do sábado",
+      "source": "fonte: formula1.com · 09/12/2026",
+      "falado": "E o GP de São Paulo, em sete de novembro, larga às catorze horas. Interlagos também tem sprint, às onze da manhã do sábado.",
+      "legenda": "E o GP de São Paulo, em 7 de novembro, larga às 14h. Interlagos também tem sprint, às 11h do sábado."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e marca quem vai acordar às 3h",
+    "falado": "Salva esse vídeo e marca aquele amigo que vai acordar às três da manhã.",
+    "legenda": "Salva esse vídeo e marca aquele amigo que vai acordar às 3h da manhã."
+  }
+}
