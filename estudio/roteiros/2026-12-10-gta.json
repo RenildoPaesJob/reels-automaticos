@@ -1,0 +1,62 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Modo online",
+    "big": "GTA 6 ONLINE",
+    "sub": "quando chega, segundo fontes",
+    "ask": "Vai esperar?",
+    "source": "fonte: Kotaku · 09/12/2026",
+    "falado": "Você vai esperar seis meses pelo GTA seis Online? Veja o que vazou.",
+    "legenda": "Você vai esperar 6 meses pelo GTA 6 Online? Veja o que vazou."
+  },
+  "cenas": [
+    {
+      "kicker": "Relato do Kotaku",
+      "bigText": "MEIO/2027",
+      "label": "verão nos EUA, ou até depois",
+      "stamp": "RELATO, NÃO OFICIAL",
+      "source": "fonte: Kotaku (várias fontes anônimas) · 09/12/2026",
+      "falado": "Segundo várias fontes ouvidas pelo site Kotaku, o modo online de GTA 6 deve chegar só no verão americano de dois mil e vinte e sete, lá pelo meio do ano, ou até depois.",
+      "legenda": "Segundo várias fontes ouvidas pelo site Kotaku, o modo online de GTA 6 deve chegar só no verão americano de 2027, lá pelo meio do ano, ou até depois."
+    },
+    {
+      "kicker": "Rockstar",
+      "bigText": "SEM ANÚNCIO",
+      "label": "o modo online nunca foi confirmado",
+      "source": "fonte: Gamereactor · 10/12/2026",
+      "falado": "Importante: a Rockstar nunca anunciou oficialmente um modo online para GTA 6. Até o nome GTA 6 Online é apelido dos fãs.",
+      "legenda": "Importante: a Rockstar nunca anunciou oficialmente um modo online para GTA 6. Até o nome GTA 6 Online é apelido dos fãs."
+    },
+    {
+      "kicker": "O plano original",
+      "bigText": "~6 MESES",
+      "label": "após o lançamento, talvez em beta",
+      "stamp": "RELATO, NÃO OFICIAL",
+      "source": "fonte: Kotaku · 09/12/2026",
+      "falado": "A ideia seria lançar uns seis meses depois do jogo, que saiu em dezenove de novembro, talvez como beta, igual ao Red Dead Online.",
+      "legenda": "A ideia seria lançar uns 6 meses depois do jogo, que saiu em 19 de novembro, talvez como beta, igual ao Red Dead Online."
+    },
+    {
+      "kicker": "Comparação",
+      "bigText": "14 DIAS",
+      "label": "foi o intervalo de GTA 5 pro Online",
+      "source": "fonte: Gamereactor · 10/12/2026",
+      "falado": "Bem diferente de antes: o GTA Online saiu catorze dias depois de GTA 5, em dois mil e treze. E o beta do Red Dead Online, cerca de um mês depois do jogo.",
+      "legenda": "Bem diferente de antes: o GTA Online saiu 14 dias depois de GTA 5, em 2013. E o beta do Red Dead Online, cerca de 1 mês depois do jogo."
+    },
+    {
+      "kicker": "Por que sem pressa",
+      "bigText": "32+",
+      "label": "jogadores, segundo documentos judiciais",
+      "source": "fonte: Kotaku · 09/12/2026",
+      "falado": "Documentos de um processo já mostraram um multiplayer para pelo menos trinta e dois jogadores. E, segundo uma fonte, a Rockstar não tem pressa: o modo história já dá muito o que fazer.",
+      "legenda": "Documentos de um processo já mostraram um multiplayer para pelo menos 32 jogadores. E, segundo uma fonte, a Rockstar não tem pressa: o modo história já dá muito o que fazer."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: espera ou desiste?",
+    "falado": "Segue o perfil e comenta: você espera o online ou já desistiu?",
+    "legenda": "Segue o perfil e comenta: você espera o online ou já desistiu?"
+  }
+}
