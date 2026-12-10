@@ -1,0 +1,67 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Copom de 9/12",
+    "big": "13,75%",
+    "sub": "Selic parada de novo",
+    "ask": "E agora?",
+    "source": "fonte: Agência Brasil · 09/12/2026",
+    "falado": "Pare de esperar juros baixos: veja a projeção pra dois mil e vinte e sete.",
+    "legenda": "Pare de esperar juros baixos: veja a projeção pra 2027."
+  },
+  "cenas": [
+    {
+      "kicker": "Decisão unânime",
+      "to": 13.75,
+      "decimals": 2,
+      "suffix": "%",
+      "label": "ao ano, 2ª manutenção seguida",
+      "source": "fonte: Copom via Agência Brasil · 09/12/2026",
+      "falado": "Na quarta, o Copom manteve a Selic em treze vírgula setenta e cinco por cento ao ano, por unanimidade. É a segunda reunião seguida sem mudança.",
+      "legenda": "Na quarta, o Copom manteve a Selic em 13,75% ao ano, por unanimidade. É a segunda reunião seguida sem mudança."
+    },
+    {
+      "kicker": "De onde veio",
+      "bigText": "5 CORTES",
+      "label": "de 15% até 13,75%, e depois a pausa",
+      "source": "fonte: Agência Brasil · 09/12/2026",
+      "falado": "A Selic chegou a quinze por cento, o maior nível em quase vinte anos. Depois vieram cinco cortes até treze vírgula setenta e cinco, e aí o Banco Central parou.",
+      "legenda": "A Selic chegou a 15%, o maior nível em quase 20 anos. Depois vieram 5 cortes até 13,75%, e aí o Banco Central parou."
+    },
+    {
+      "kicker": "Por que parou",
+      "to": 5.18,
+      "decimals": 2,
+      "suffix": "%",
+      "label": "IPCA 2026 esperado; teto da meta 4,5%",
+      "stamp": "PROJEÇÃO DO MERCADO",
+      "source": "fonte: Boletim Focus via Agência Brasil · 09/12/2026",
+      "falado": "O motivo é a inflação: o mercado projeta o IPCA de dois mil e vinte e seis em cinco vírgula dezoito por cento, acima do teto da meta, que é quatro e meio.",
+      "legenda": "O motivo é a inflação: o mercado projeta o IPCA de 2026 em 5,18%, acima do teto da meta, que é 4,5%."
+    },
+    {
+      "kicker": "Na prática",
+      "bigText": "JURO ALTO",
+      "label": "crédito caro; pós-fixado rende mais",
+      "source": "fonte: Agência Brasil · 09/12/2026",
+      "falado": "Na prática, juro alto deixa empréstimo e financiamento mais caros. Por outro lado, aplicações atreladas à Selic e ao CDI seguem rendendo mais.",
+      "legenda": "Na prática, juro alto deixa empréstimo e financiamento mais caros. Por outro lado, aplicações atreladas à Selic e ao CDI seguem rendendo mais."
+    },
+    {
+      "kicker": "Quando volta a cair?",
+      "bigText": "JUN/2027",
+      "label": "XP vê Selic em 12,50% no fim de 2027",
+      "stamp": "PROJEÇÃO, NÃO É GARANTIA",
+      "source": "fonte: projeção XP via InvestNews · 09/12/2026",
+      "falado": "Quando volta a cair? A XP projeta cortes a partir de junho de dois mil e vinte e sete, com a Selic em doze e meio por cento no fim do ano. É projeção, não garantia.",
+      "legenda": "Quando volta a cair? A XP projeta cortes a partir de junho de 2027, com a Selic em 12,5% no fim do ano. É projeção, não garantia."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "pra entender a próxima decisão",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva pra entender a próxima decisão do Copom.",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva pra entender a próxima decisão do Copom."
+  }
+}
