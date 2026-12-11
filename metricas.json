@@ -1,0 +1,733 @@
+{
+  "6b0a0257bcb7af3dc4b29c75": {
+    "perfil": "f1",
+    "publicado": "2026-11-27T18:52:10.000Z",
+    "duracao_s": null,
+    "metricas": {
+      "views": 68,
+      "reach": 53,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 9.17,
+      "totalTimeWatched": 9.02,
+      "engagementRate": 3.77
+    },
+    "metricas_em": "2026-12-11T08:23:31.170Z"
+  },
+  "6b0a028826154843a3211464": {
+    "perfil": "fin",
+    "publicado": "2026-11-27T19:07:21.000Z",
+    "duracao_s": null,
+    "metricas": {
+      "views": 2,
+      "reach": 1,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 4.5,
+      "totalTimeWatched": 0.52,
+      "engagementRate": 200
+    },
+    "metricas_em": "2026-12-11T08:24:14.031Z"
+  },
+  "6b0a0fbc41454797ead119ff": {
+    "perfil": "fin",
+    "publicado": "2026-11-28T00:01:08.348Z",
+    "duracao_s": 45.067,
+    "metricas": {
+      "views": 0,
+      "reach": 0,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 7.61,
+      "totalTimeWatched": 0.51,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:24:14.031Z"
+  },
+  "6b0a0fbc41454797ead11a53": {
+    "perfil": "gta",
+    "publicado": "2026-11-28T00:01:40.625Z",
+    "duracao_s": 34.433,
+    "metricas": {
+      "views": 79,
+      "reach": 67,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 3.81,
+      "totalTimeWatched": 4.83,
+      "engagementRate": 2.99
+    },
+    "metricas_em": "2026-12-11T08:25:44.570Z"
+  },
+  "6b0abb0f669c22f85dea936d": {
+    "perfil": "fin",
+    "publicado": "2026-11-28T15:01:52.743Z",
+    "duracao_s": 41.433,
+    "metricas": {
+      "views": 0,
+      "reach": 0,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 1.51,
+      "totalTimeWatched": 0.05,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:24:14.031Z"
+  },
+  "6b0abb10039273f88fc5c7d4": {
+    "perfil": "f1",
+    "publicado": "2026-11-28T22:01:17.522Z",
+    "duracao_s": 44.833,
+    "metricas": {
+      "views": 146,
+      "reach": 131,
+      "reactions": 6,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
+      "averageTimeWatched": 5.73,
+      "totalTimeWatched": 12.99,
+      "engagementRate": 6.11
+    },
+    "metricas_em": "2026-12-11T08:23:31.170Z"
+  },
+  "6b0abb10039273f88fc5c80c": {
+    "perfil": "gta",
+    "publicado": "2026-11-28T23:01:35.413Z",
+    "duracao_s": 32.867,
+    "metricas": {
+      "views": 128,
+      "reach": 113,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 4.72,
+      "totalTimeWatched": 9.13,
+      "engagementRate": 2.65
+    },
+    "metricas_em": "2026-12-11T08:25:44.570Z"
+  },
+  "6b0c09306bb6589bea6cd525": {
+    "perfil": "fin",
+    "publicado": "2026-11-29T15:01:54.692Z",
+    "duracao_s": 43.467,
+    "metricas": {
+      "views": 0,
+      "reach": 0,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 4.96,
+      "totalTimeWatched": 0.25,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:24:14.031Z"
+  },
+  "6b0c7137fdca5b4894f271d5": {
+    "perfil": "f1",
+    "publicado": "2026-11-29T22:03:10.438Z",
+    "duracao_s": 45.667,
+    "metricas": {
+      "views": 91,
+      "reach": 86,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 5.62,
+      "totalTimeWatched": 8.33,
+      "engagementRate": 2.33
+    },
+    "metricas_em": "2026-12-11T08:23:31.170Z"
+  },
+  "6b0c0a2ab0c89c1e602279e7": {
+    "perfil": "gta",
+    "publicado": "2026-11-29T23:01:22.982Z",
+    "duracao_s": 35.767,
+    "metricas": {
+      "views": 111,
+      "reach": 102,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 3.01,
+      "totalTimeWatched": 5.36,
+      "engagementRate": 1.96
+    },
+    "metricas_em": "2026-12-11T08:25:44.569Z"
+  },
+  "6b0d5bd35eb6485c3ebf0f37": {
+    "perfil": "fin",
+    "publicado": "2026-11-30T15:03:01.159Z",
+    "duracao_s": 39.167,
+    "metricas": {
+      "views": 0,
+      "reach": 0,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 2.44,
+      "totalTimeWatched": 0.12,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:24:14.031Z"
+  },
+  "6b0d5bd49a5a795287ab9dbd": {
+    "perfil": "f1",
+    "publicado": "2026-11-30T22:03:37.267Z",
+    "duracao_s": 46.867,
+    "metricas": {
+      "views": 24,
+      "reach": 23,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 6.31,
+      "totalTimeWatched": 2.63,
+      "engagementRate": 8.7
+    },
+    "metricas_em": "2026-12-11T08:23:31.170Z"
+  },
+  "6b0d5bd5188215d5dd4e4486": {
+    "perfil": "gta",
+    "publicado": "2026-11-30T23:01:49.288Z",
+    "duracao_s": 41.133,
+    "metricas": {
+      "views": 126,
+      "reach": 108,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 13.08,
+      "totalTimeWatched": 25.08,
+      "engagementRate": 2.78
+    },
+    "metricas_em": "2026-12-11T08:25:44.569Z"
+  },
+  "6b0eae4b1aaeadf702caf027": {
+    "perfil": "fin",
+    "publicado": "2026-12-01T15:02:49.648Z",
+    "duracao_s": 49.933,
+    "metricas": {
+      "views": 0,
+      "reach": 0,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 3.87,
+      "totalTimeWatched": 0.06,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:24:14.031Z"
+  },
+  "6b0eae4c73104974df448a7c": {
+    "perfil": "f1",
+    "publicado": "2026-12-01T22:03:09.563Z",
+    "duracao_s": 47.7,
+    "metricas": {
+      "views": 26,
+      "reach": 25,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
+      "averageTimeWatched": 8.78,
+      "totalTimeWatched": 3.95,
+      "engagementRate": 12
+    },
+    "metricas_em": "2026-12-11T08:23:31.170Z"
+  },
+  "6b0eae5c3e0f4d909940329a": {
+    "perfil": "gta",
+    "publicado": "2026-12-01T23:03:02.432Z",
+    "duracao_s": 37.667,
+    "metricas": {
+      "views": 104,
+      "reach": 103,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 3.37,
+      "totalTimeWatched": 5.96,
+      "engagementRate": 1.94
+    },
+    "metricas_em": "2026-12-11T08:25:44.569Z"
+  },
+  "6b100be5a025ae277b94108c": {
+    "perfil": "fin",
+    "publicado": "2026-12-02T15:02:17.079Z",
+    "duracao_s": 47.2,
+    "metricas": {
+      "views": 1,
+      "reach": 1,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 1.9,
+      "totalTimeWatched": 0.06,
+      "engagementRate": 200
+    },
+    "metricas_em": "2026-12-11T08:24:14.031Z"
+  },
+  "6b0ffd3de555b876c8c86918": {
+    "perfil": "f1",
+    "publicado": "2026-12-02T22:03:36.283Z",
+    "duracao_s": 50.433,
+    "metricas": {
+      "views": 20,
+      "reach": 18,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 4.15,
+      "totalTimeWatched": 1.31,
+      "engagementRate": 11.11
+    },
+    "metricas_em": "2026-12-11T08:23:31.170Z"
+  },
+  "6b0fffe9ea64aeeb7a257c35": {
+    "perfil": "gta",
+    "publicado": "2026-12-02T23:03:18.952Z",
+    "duracao_s": 44.9,
+    "metricas": {
+      "views": 115,
+      "reach": 104,
+      "reactions": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 8.59,
+      "totalTimeWatched": 15.03,
+      "engagementRate": 3.85
+    },
+    "metricas_em": "2026-12-11T08:25:44.569Z"
+  },
+  "6b115ed7a852863982b27949": {
+    "perfil": "fin",
+    "publicado": "2026-12-03T15:32:44.303Z",
+    "duracao_s": 49.4,
+    "metricas": {
+      "views": 0,
+      "reach": 0,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 3.49,
+      "totalTimeWatched": 0.12,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:24:14.031Z"
+  },
+  "6b114db30a5253c3b97c0b2b": {
+    "perfil": "f1",
+    "publicado": "2026-12-03T22:02:33.504Z",
+    "duracao_s": 43.8,
+    "metricas": {
+      "views": 33,
+      "reach": 26,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 5.72,
+      "totalTimeWatched": 2.95,
+      "engagementRate": 11.54
+    },
+    "metricas_em": "2026-12-11T08:23:31.170Z"
+  },
+  "6b114db30a5253c3b97c0b65": {
+    "perfil": "gta",
+    "publicado": "2026-12-03T23:02:15.812Z",
+    "duracao_s": 39.6,
+    "metricas": {
+      "views": 0,
+      "reach": 0,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 4.42,
+      "totalTimeWatched": 0.15,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:25:44.569Z"
+  },
+  "6b12a34b1aff23c60e68cf34": {
+    "perfil": "fin",
+    "publicado": "2026-12-04T15:03:12.007Z",
+    "duracao_s": 64.167,
+    "metricas": {
+      "views": 44,
+      "reach": 38,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 7.01,
+      "totalTimeWatched": 4.56,
+      "engagementRate": 5.26
+    },
+    "metricas_em": "2026-12-11T08:24:14.031Z"
+  },
+  "6b12a34ca62369c6f2d6ea8a": {
+    "perfil": "f1",
+    "publicado": "2026-12-04T22:06:02.419Z",
+    "duracao_s": 47.5,
+    "metricas": {
+      "views": 0,
+      "reach": 0,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 45.54,
+      "totalTimeWatched": 0.76,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:23:31.169Z"
+  },
+  "6b12a34d1aff23c60e68cfb3": {
+    "perfil": "gta",
+    "publicado": "2026-12-04T23:02:22.872Z",
+    "duracao_s": 39.1,
+    "metricas": {
+      "views": 137,
+      "reach": 120,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 10.25,
+      "totalTimeWatched": 20.67,
+      "engagementRate": 2.5
+    },
+    "metricas_em": "2026-12-11T08:25:44.569Z"
+  },
+  "6b13f2b61a3bc28f858ede69": {
+    "perfil": "fin",
+    "publicado": "2026-12-05T15:02:05.815Z",
+    "duracao_s": 61.467,
+    "metricas": {
+      "views": 15,
+      "reach": 13,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 9.97,
+      "totalTimeWatched": 2.16,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:24:14.031Z"
+  },
+  "6b142e51d6128a66acb8c21d": {
+    "perfil": "f1",
+    "publicado": "2026-12-05T22:02:15.238Z",
+    "duracao_s": 52.433,
+    "metricas": {
+      "views": 0,
+      "reach": 0,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 53.12,
+      "totalTimeWatched": 0.89,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:23:31.169Z"
+  },
+  "6b13f3b17e80376477fecd14": {
+    "perfil": "gta",
+    "publicado": "2026-12-05T23:03:17.750Z",
+    "duracao_s": 46.733,
+    "metricas": {
+      "views": 47,
+      "reach": 42,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 4.47,
+      "totalTimeWatched": 3.35,
+      "engagementRate": 4.76
+    },
+    "metricas_em": "2026-12-11T08:25:44.569Z"
+  },
+  "6b1543098f3fff7d72e661fc": {
+    "perfil": "fin",
+    "publicado": "2026-12-06T15:02:20.040Z",
+    "duracao_s": 53.033,
+    "metricas": {
+      "views": 110,
+      "reach": 92,
+      "reactions": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 6.26,
+      "totalTimeWatched": 10.86,
+      "engagementRate": 4.35
+    },
+    "metricas_em": "2026-12-11T08:24:14.031Z"
+  },
+  "6b15825d9b3fd5a6bb2bc2d0": {
+    "perfil": "f1",
+    "publicado": "2026-12-06T22:01:17.423Z",
+    "duracao_s": 52.333,
+    "metricas": {
+      "views": 0,
+      "reach": 0,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 0,
+      "totalTimeWatched": 0,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:23:31.169Z"
+  },
+  "6b15430ab4760ec00e70bd10": {
+    "perfil": "gta",
+    "publicado": "2026-12-06T23:02:27.764Z",
+    "duracao_s": 46.467,
+    "metricas": {
+      "views": 124,
+      "reach": 111,
+      "reactions": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 8.01,
+      "totalTimeWatched": 15.35,
+      "engagementRate": 3.6
+    },
+    "metricas_em": "2026-12-11T08:25:44.569Z"
+  },
+  "6b1699a084562ca6f2ee7461": {
+    "perfil": "fin",
+    "publicado": "2026-12-07T15:03:47.491Z",
+    "duracao_s": 52.7,
+    "metricas": {
+      "views": 4,
+      "reach": 3,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 4.15,
+      "totalTimeWatched": 0.28,
+      "engagementRate": 66.67
+    },
+    "metricas_em": "2026-12-11T08:24:14.031Z"
+  },
+  "6b1699a11f6a627beb7a658f": {
+    "perfil": "f1",
+    "publicado": "2026-12-07T22:03:03.309Z",
+    "duracao_s": 55.333,
+    "metricas": {
+      "views": 8,
+      "reach": 6,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 2.49,
+      "totalTimeWatched": 0.25,
+      "engagementRate": 33.33
+    },
+    "metricas_em": "2026-12-11T08:23:31.169Z"
+  },
+  "6b1699a23564661f4522823d": {
+    "perfil": "gta",
+    "publicado": "2026-12-07T23:03:47.292Z",
+    "duracao_s": 45.367,
+    "metricas": {
+      "views": 28,
+      "reach": 25,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 10.2,
+      "totalTimeWatched": 4.25,
+      "engagementRate": 8
+    },
+    "metricas_em": "2026-12-11T08:25:44.569Z"
+  },
+  "6b17e53b8d4c04cb21f0723b": {
+    "perfil": "fin",
+    "publicado": "2026-12-08T15:04:15.759Z",
+    "duracao_s": 59.567,
+    "metricas": {
+      "views": 0,
+      "reach": 0,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 1.04,
+      "totalTimeWatched": 0.03,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:24:14.030Z"
+  },
+  "6b1814f5ab139e14435c031d": {
+    "perfil": "f1",
+    "publicado": "2026-12-08T22:03:45.744Z",
+    "duracao_s": 59.967,
+    "metricas": {
+      "views": 21,
+      "reach": 16,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 14.54,
+      "totalTimeWatched": 4.85,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:23:31.169Z"
+  },
+  "6b17e6b007c0aaa851da72cc": {
+    "perfil": "gta",
+    "publicado": "2026-12-08T23:03:13.781Z",
+    "duracao_s": 55.267,
+    "metricas": {
+      "views": 0,
+      "reach": 0,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 3.09,
+      "totalTimeWatched": 0.05,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:25:44.569Z"
+  },
+  "6b1939209ed241940f4f9c3d": {
+    "perfil": "fin",
+    "publicado": "2026-12-09T15:04:01.670Z",
+    "duracao_s": 64.633,
+    "metricas": {
+      "views": 0,
+      "reach": 0,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 1.03,
+      "totalTimeWatched": 0.02,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:24:14.030Z"
+  },
+  "6b193f269de5f0b09599565d": {
+    "perfil": "f1",
+    "publicado": "2026-12-09T22:02:33.758Z",
+    "duracao_s": 58.267,
+    "metricas": {
+      "views": 20,
+      "reach": 20,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 2.47,
+      "totalTimeWatched": 0.78,
+      "engagementRate": 0
+    },
+    "metricas_em": "2026-12-11T08:23:31.169Z"
+  },
+  "6b193d1d3f34dee2e8978572": {
+    "perfil": "gta",
+    "publicado": "2026-12-09T23:04:40.769Z",
+    "duracao_s": 57.167,
+    "metricas": {
+      "views": 59,
+      "reach": 49,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 4.55,
+      "totalTimeWatched": 4.24,
+      "engagementRate": 6.12
+    },
+    "metricas_em": "2026-12-11T08:25:44.569Z"
+  },
+  "6b1a893ee894d1ceb36e9e41": {
+    "perfil": "fin",
+    "publicado": "2026-12-10T15:04:27.520Z",
+    "duracao_s": 62.433,
+    "metricas": {
+      "views": 2,
+      "reach": 1,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 0.7,
+      "totalTimeWatched": 0.04,
+      "engagementRate": 200
+    },
+    "metricas_em": "2026-12-11T08:24:14.030Z"
+  },
+  "6b1a8ade188e09a40a21c696": {
+    "perfil": "f1",
+    "publicado": "2026-12-10T22:03:53.534Z",
+    "duracao_s": 52.0,
+    "metricas": {
+      "views": 41,
+      "reach": 35,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 1,
+      "saves": 0,
+      "averageTimeWatched": 8.07,
+      "totalTimeWatched": 4.98,
+      "engagementRate": 8.57
+    },
+    "metricas_em": "2026-12-11T08:23:31.169Z"
+  },
+  "6b1a8d1b08f0356dba3f3148": {
+    "perfil": "gta",
+    "publicado": "2026-12-10T23:04:01.440Z",
+    "duracao_s": 61.0,
+    "metricas": {
+      "views": 52,
+      "reach": 48,
+      "reactions": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "averageTimeWatched": 7.42,
+      "totalTimeWatched": 5.94,
+      "engagementRate": 6.25
+    },
+    "metricas_em": "2026-12-11T08:25:44.569Z"
+  }
+}

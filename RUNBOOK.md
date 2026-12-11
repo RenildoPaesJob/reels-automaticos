@@ -44,6 +44,27 @@ Os IDs dos canais mudam quando o usuário reconecta: **sempre** pegue com `list_
 ## Passo a passo
 
 1. `bash estudio/setup.sh`
+1b. **Leia o desempenho dos posts anteriores (antes de escolher os temas).**
+   - Buffer `list_posts`: `organizationId`, `status: ["sent"]`, `includeMetrics: true`, `first: 50`,
+     `sort: [{field: "dueAt", direction: "desc"}]`. A resposta é grande e a ferramenta costuma salvá-la num
+     arquivo (o caminho vem na mensagem); se ela vier na conversa, grave o JSON num arquivo do scratchpad.
+   - Rode, da raiz: `python3 estudio/pipeline/metricas.py <arquivo> --canal <id_fin>=fin --canal <id_f1>=f1 --canal <id_gta>=gta`
+     (IDs do `list_channels` do dia). Isso atualiza `metricas.json` e imprime, por perfil, médias de views, alcance,
+     tempo médio assistido, **retenção** (tempo médio ÷ duração), salvamentos, compartilhamentos, comentários e curtidas,
+     além dos 2 melhores e 2 piores posts (com gancho, tema e hashtags). Posts com menos de 24 h ficam de fora.
+   - Use o resumo assim, **sem nunca abrir mão das regras de fatos verificados**:
+     - **Tema:** entre os temas atuais e verificáveis do dia, prefira o *tipo* que foi melhor (ex.: atualização/correção
+       de jogo, dinheiro em jogo na F1, conta prática no bolso) e evite o tipo que foi pior.
+     - **Gancho:** imite a estrutura dos ganchos dos melhores posts; evite a dos piores. A nota do hookscore continua valendo.
+     - **Duração:** se a retenção média do perfil estiver abaixo de 25%, faça o vídeo mais curto (3 cenas, falas curtas,
+       alvo de 30–40 s) e ponha o número mais forte no gancho e na 1ª cena.
+     - **Hashtags:** nas vagas livres, entre as candidatas de maior volume e ligadas ao tema, desempate pela que apareceu
+       nos posts de maior alcance.
+     - **CTA:** se um tipo de pergunta gerou comentários, repita o formato.
+   - Linhas marcadas com ⚠ (views 0 com tempo assistido > 0) são dado inconsistente do Buffer: não tire conclusão delas.
+     Com amostra pequena (poucas views), trate tudo como tendência, não como regra.
+   - Registre no `historico.json` de cada post do dia o campo `aprendizado`: uma frase dizendo o que das métricas
+     orientou a escolha (ou "sem dados suficientes").
 2. Para cada perfil, escolha o tema do dia (pesquisando com o Firecrawl, regra 8): algo **recente** (últimos dias) e com dados concretos.
    - F1: resultados, classificação, recordes, calendário, estatísticas. (Use o calendário: véspera de GP = prévia; pós-GP = resumo.)
    - Finanças: Selic/Copom, IPCA, IFIX, dividendos, Ibovespa, Tesouro, contas práticas (ex.: quanto investir para X por mês).
@@ -60,13 +81,13 @@ Os IDs dos canais mudam quando o usuário reconecta: **sempre** pegue com `list_
    sobreposto ou saindo da tela = ajuste o roteiro (encurte) e gere de novo. Apague o `.contato.jpg` depois.
 6. Legenda do post: 1ª linha forte (aparece antes do "mais"), 2–4 frases com os fatos, 1 pergunta/CTA,
    as hashtags da regra 5. Passe por `python3 estudio/skills-ptbr/caption_ptbr.py`.
-7. `git add` o MP4 + roteiro + `historico.json` atualizado, commit e `git push origin main`.
+7. `git add` o MP4 + roteiro + `historico.json` e `metricas.json` atualizados, commit e `git push origin main`.
 8. Agende no Buffer com `create_post`: vídeo em
    `https://raw.githubusercontent.com/RenildoPaesJob/reels-automaticos/main/videos/<perfil>/<arquivo>.mp4`,
    `mode: customScheduled`, `dueAt` no horário da tabela (fuso -03:00, sempre no futuro; se já passou, próximo horário cheio).
 9. Confira com `get_post` que não há `error` e que o vídeo foi lido (duração aparece).
-10. Atualize `historico.json` (data, perfil, tema, fontes, post_id) e envie um resumo final ao usuário
-    com os 3 temas, as fontes e os horários.
+10. Atualize `historico.json` (data, perfil, tema, fontes, post_id, aprendizado) e envie um resumo final ao usuário
+    com os 3 temas, as fontes, os horários e, por perfil, 1 linha do que as métricas mostraram e o que mudou por causa delas.
 
 ## Se algo falhar
 
