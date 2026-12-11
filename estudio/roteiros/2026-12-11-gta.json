@@ -1,0 +1,60 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "The Game Awards 2026",
+    "big": "JOGO DO ANO",
+    "sub": "8 prêmios em 9 indicações",
+    "ask": "Mereceu?",
+    "source": "fonte: Variety · 10/12/2026",
+    "falado": "Você sabia que GTA seis perdeu só um prêmio?",
+    "legenda": "Você sabia que GTA 6 perdeu só 1 prêmio?"
+  },
+  "cenas": [
+    {
+      "kicker": "Noite de quinta",
+      "to": 8,
+      "label": "troféus em 9 indicações",
+      "source": "fonte: Variety · 10/12/2026",
+      "falado": "Na quinta, no The Game Awards, GTA seis levou oito troféus em nove indicações, incluindo Jogo do Ano e o voto popular.",
+      "legenda": "Na quinta, no The Game Awards, GTA 6 levou 8 troféus em 9 indicações, incluindo Jogo do Ano e o voto popular."
+    },
+    {
+      "kicker": "A única derrota",
+      "bigText": "ARTE",
+      "label": "direção de arte ficou com Zelda",
+      "source": "fonte: Polygon · 10/12/2026",
+      "falado": "A única derrota foi em direção de arte, que ficou com The Legend of Zelda: Ocarina of Time.",
+      "legenda": "A única derrota foi em direção de arte, que ficou com The Legend of Zelda: Ocarina of Time."
+    },
+    {
+      "kicker": "Recorde histórico",
+      "to": 10,
+      "label": "prêmios na carreira; o recorde era 9",
+      "source": "fonte: Variety · 10/12/2026",
+      "falado": "Somando os prêmios de jogo mais aguardado de dois mil e vinte e quatro e dois mil e vinte e cinco, são dez. É o jogo mais premiado da história do evento, passando os nove de Clair Obscur.",
+      "legenda": "Somando os prêmios de jogo mais aguardado de 2024 e 2025, são 10. É o jogo mais premiado da história do evento, passando os 9 de Clair Obscur."
+    },
+    {
+      "kicker": "Primeira vez",
+      "bigText": "1º GOTY",
+      "label": "da Rockstar; RDR2 perdeu em 2018",
+      "source": "fonte: Variety · 10/12/2026",
+      "falado": "E é o primeiro Jogo do Ano da Rockstar. Red Dead Redemption dois chegou perto em dois mil e dezoito, mas perdeu para God of War.",
+      "legenda": "E é o primeiro Jogo do Ano da Rockstar. Red Dead Redemption 2 chegou perto em 2018, mas perdeu para God of War."
+    },
+    {
+      "kicker": "Melhor atuação",
+      "bigText": "LUCIA",
+      "label": "Manni L. Perez levou o prêmio",
+      "source": "fonte: Variety · 10/12/2026",
+      "falado": "Manni Perez, que vive a Lucia, ganhou melhor atuação e foi aplaudida de pé.",
+      "legenda": "Manni Perez, que vive a Lucia, ganhou melhor atuação e foi aplaudida de pé."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: mereceu?",
+    "falado": "Segue o perfil e comenta: GTA seis mereceu o Jogo do Ano?",
+    "legenda": "Segue o perfil e comenta: GTA 6 mereceu o Jogo do Ano?"
+  }
+}
