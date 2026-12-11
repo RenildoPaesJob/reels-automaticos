@@ -1,0 +1,61 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Motores de 2030",
+    "big": "V8 DE VOLTA",
+    "sub": "aprovado pela FIA",
+    "ask": "Gostou?",
+    "source": "fonte: FIA via formula1.com · 11/12/2026",
+    "falado": "Pare tudo: a FIA aprovou o V8 pra dois mil e trinta.",
+    "legenda": "Pare tudo: a FIA aprovou o V8 pra 2030."
+  },
+  "cenas": [
+    {
+      "kicker": "Aprovado em 10/12",
+      "bigText": "V8 TURBO",
+      "label": "2,1 litros, combustível sustentável",
+      "source": "fonte: FIA via formula1.com · 11/12/2026",
+      "falado": "O Conselho Mundial da FIA aprovou a base das regras de motor de dois mil e trinta: um V8 turbo de dois vírgula um litros, com combustível sustentável.",
+      "legenda": "O Conselho Mundial da FIA aprovou a base das regras de motor de 2030: um V8 turbo de 2,1 litros, com combustível sustentável."
+    },
+    {
+      "kicker": "Parte elétrica",
+      "bigText": "100+100 kW",
+      "label": "elétrico + Modo Ultrapassagem",
+      "source": "fonte: FIA via formula1.com · 11/12/2026",
+      "falado": "A parte elétrica cai para cerca de cem quilowatts, com um Modo Ultrapassagem que libera mais cem quilowatts.",
+      "legenda": "A parte elétrica cai para cerca de 100 kW, com um Modo Ultrapassagem que libera mais 100 kW."
+    },
+    {
+      "kicker": "Peso mínimo",
+      "to": 150,
+      "suffix": " kg",
+      "label": "massa mínima da unidade de potência",
+      "source": "fonte: FIA via formula1.com · 11/12/2026",
+      "falado": "A unidade de potência terá massa mínima de cento e cinquenta quilos. A meta da FIA é ter carros mais leves, rápidos e ágeis, com o piloto de volta ao centro.",
+      "legenda": "A unidade de potência terá massa mínima de 150 kg. A meta da FIA é ter carros mais leves, rápidos e ágeis, com o piloto de volta ao centro."
+    },
+    {
+      "kicker": "Um ano antes",
+      "bigText": "2030",
+      "label": "as regras atuais iam até o fim de 2030",
+      "source": "fonte: Motorsport.com · 10/12/2026",
+      "falado": "E chega um ano antes do previsto: as regras atuais iam até o fim de dois mil e trinta. Equipes e fabricantes já tinham aprovado por unanimidade em novembro.",
+      "legenda": "E chega um ano antes do previsto: as regras atuais iam até o fim de 2030. Equipes e fabricantes já tinham aprovado por unanimidade em novembro."
+    },
+    {
+      "kicker": "Próximo passo",
+      "bigText": "JUN/2027",
+      "label": "regras detalhadas do motor vão à FIA",
+      "source": "fonte: FIA via formula1.com · 11/12/2026",
+      "falado": "Agora falta o detalhe: as regras completas do motor vão ao Conselho em junho de dois mil e vinte e sete, e as do chassi ficam prontas até o fim de dois mil e vinte e sete.",
+      "legenda": "Agora falta o detalhe: as regras completas do motor vão ao Conselho em junho de 2027, e as do chassi ficam prontas até o fim de 2027."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: V8 ou híbrido?",
+    "falado": "Segue o perfil e comenta: você prefere o V8 ou o híbrido atual?",
+    "legenda": "Segue o perfil e comenta: você prefere o V8 ou o híbrido atual?"
+  }
+}
