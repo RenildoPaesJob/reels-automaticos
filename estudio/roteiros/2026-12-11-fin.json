@@ -1,0 +1,66 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "IPCA de novembro",
+    "big": "0,36%",
+    "sub": "inflação acelerou no mês",
+    "ask": "Sentiu no bolso?",
+    "source": "fonte: IBGE · 11/12/2026",
+    "falado": "Pare tudo: a inflação acelerou e o tomate subiu cento e setenta e dois por cento.",
+    "legenda": "Pare tudo: a inflação acelerou e o tomate subiu 172%."
+  },
+  "cenas": [
+    {
+      "kicker": "Inflação oficial",
+      "to": 0.36,
+      "decimals": 2,
+      "suffix": "%",
+      "label": "em novembro; em outubro foi 0,14%",
+      "source": "fonte: IPCA/IBGE · 11/12/2026",
+      "falado": "O IBGE divulgou hoje: o IPCA de novembro foi de zero vírgula trinta e seis por cento, contra zero vírgula catorze em outubro.",
+      "legenda": "O IBGE divulgou hoje: o IPCA de novembro foi de 0,36%, contra 0,14% em outubro."
+    },
+    {
+      "kicker": "Em 12 meses",
+      "to": 4.82,
+      "decimals": 2,
+      "suffix": "%",
+      "label": "acima do teto da meta, que é 4,5%",
+      "source": "fonte: IPCA/IBGE · 11/12/2026; meta CMN 3% ± 1,5 p.p.",
+      "falado": "Em doze meses, a inflação está em quatro vírgula oitenta e dois por cento, acima do teto da meta, que é quatro e meio.",
+      "legenda": "Em 12 meses, a inflação está em 4,82%, acima do teto da meta, que é 4,5%."
+    },
+    {
+      "kicker": "O vilão do mês",
+      "bigText": "+172%",
+      "label": "tomate em 2026; +43,36% só em novembro",
+      "source": "fonte: IPCA/IBGE · 11/12/2026",
+      "falado": "O vilão foi a comida: alimentação e bebidas subiu um vírgula setenta por cento, a maior alta desde abril de dois mil e vinte e dois. O tomate subiu quarenta e três por cento no mês e já acumula cento e setenta e dois por cento no ano.",
+      "legenda": "O vilão foi a comida: alimentação e bebidas subiu 1,70%, a maior alta desde abril de 2022. O tomate subiu 43% no mês e já acumula 172% no ano."
+    },
+    {
+      "kicker": "O que caiu",
+      "bigText": "-9,57%",
+      "label": "passagem aérea; gasolina caiu 0,65%",
+      "source": "fonte: IPCA/IBGE · 11/12/2026",
+      "falado": "Do outro lado, a passagem aérea caiu nove vírgula cinquenta e sete por cento, e a gasolina, zero vírgula sessenta e cinco.",
+      "legenda": "Do outro lado, a passagem aérea caiu 9,57%, e a gasolina, 0,65%."
+    },
+    {
+      "kicker": "Na prática",
+      "bigText": "R$ 104,82",
+      "label": "custa hoje o que custava R$ 100",
+      "stamp": "CONTA ILUSTRATIVA",
+      "source": "conta: R$ 100 × 1,0482 (IPCA 12 meses, IBGE)",
+      "falado": "Na prática: na média do IPCA, o que custava cem reais há um ano hoje custa cento e quatro e oitenta e dois. Dinheiro que rende menos que isso perde poder de compra.",
+      "legenda": "Na prática: na média do IPCA, o que custava R$ 100 há um ano hoje custa R$ 104,82. Dinheiro que rende menos que isso perde poder de compra."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e confere de novo em janeiro",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva: o próximo IPCA sai em doze de janeiro.",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva: o próximo IPCA sai em 12 de janeiro."
+  }
+}
