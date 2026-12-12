@@ -1,0 +1,44 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Atualização de 8/12",
+    "big": "CORRIGIDO",
+    "sub": "3 missões que travavam o progresso",
+    "ask": "Travou aí?",
+    "source": "fonte: Rockstar Games Support · 08/12/2026",
+    "falado": "Pare tudo: sua missão no GTA seis travou? Saiu correção.",
+    "legenda": "Pare tudo: sua missão no GTA 6 travou? Saiu correção."
+  },
+  "cenas": [
+    {
+      "kicker": "Missões consertadas",
+      "bigText": "3 MISSÕES",
+      "label": "Fully Catered, Power Play, Cartel Heist",
+      "source": "fonte: notas oficiais Rockstar · 08/12/2026",
+      "falado": "A atualização de oito de dezembro corrige Fully Catered, que aparecia duas vezes e travava no fim, Power Play, onde não dava pra fotografar os itens, e The Cartel Heist, que sumia com as bolsas de explosivos.",
+      "legenda": "A atualização de 8 de dezembro corrige Fully Catered, que aparecia 2 vezes e travava no fim, Power Play, onde não dava pra fotografar os itens, e The Cartel Heist, que sumia com as bolsas de explosivos."
+    },
+    {
+      "kicker": "E mais",
+      "bigText": "AUTOSAVE",
+      "label": "melhorado; fim do personagem invisível",
+      "source": "fonte: notas oficiais Rockstar · 08/12/2026",
+      "falado": "Também melhora o salvamento automático, corrige personagens invisíveis, quem ficava preso na Joey's Mod Shop e o nível de procurado aplicado errado.",
+      "legenda": "Também melhora o salvamento automático, corrige personagens invisíveis, quem ficava preso na Joey's Mod Shop e o nível de procurado aplicado errado."
+    },
+    {
+      "kicker": "Ritmo da Rockstar",
+      "bigText": "8 DIAS",
+      "label": "entre as correções de 30/11 e 8/12",
+      "source": "fonte: notas oficiais Rockstar · 08/12/2026",
+      "falado": "É a segunda leva de correções em oito dias: a anterior saiu em trinta de novembro. Vale atualizar o PS cinco ou o Xbox.",
+      "legenda": "É a 2ª leva de correções em 8 dias: a anterior saiu em 30 de novembro. Vale atualizar o PS5 ou o Xbox."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: qual bug te pegou?",
+    "falado": "Segue o perfil e comenta: qual bug te pegou?",
+    "legenda": "Segue o perfil e comenta: qual bug te pegou?"
+  }
+}

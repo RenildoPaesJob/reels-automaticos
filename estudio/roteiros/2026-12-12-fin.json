@@ -1,0 +1,46 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Ibovespa · semana até 11/12",
+    "big": "-3%",
+    "sub": "na semana, aos 165.174 pontos",
+    "ask": "E agora?",
+    "source": "fonte: Suno Notícias · 11/12/2026",
+    "falado": "Pare tudo: a bolsa já perdeu mais de treze mil pontos em dezembro.",
+    "legenda": "Pare tudo: a bolsa já perdeu mais de 13 mil pontos em dezembro."
+  },
+  "cenas": [
+    {
+      "kicker": "Semana na bolsa",
+      "bigText": "165.174",
+      "label": "pontos; eram 170.284 na sexta anterior",
+      "source": "fonte: Suno (11/12) e InfoMoney (04/12/2026)",
+      "falado": "O Ibovespa fechou a sexta aos cento e sessenta e cinco mil pontos, três por cento abaixo da semana anterior, com fiscal e atividade fraca no radar.",
+      "legenda": "O Ibovespa fechou a sexta aos 165 mil pontos, 3% abaixo da semana anterior, com fiscal e atividade fraca no radar."
+    },
+    {
+      "kicker": "Petróleo derrete",
+      "bigText": "-6%",
+      "label": "Brent no dia, a US$ 84,77; Petrobras -3,94%",
+      "source": "fonte: Broadcast via InvesTalk BB · 11/12/2026",
+      "falado": "Na sexta, o petróleo Brent caiu seis por cento, e as ações preferenciais da Petrobras recuaram três vírgula nove quatro, puxando o índice.",
+      "legenda": "Na sexta, o petróleo Brent caiu 6%, e as ações preferenciais da Petrobras recuaram 3,94%, puxando o índice."
+    },
+    {
+      "kicker": "Pra zerar a queda",
+      "bigText": "+3,09%",
+      "label": "de alta para voltar aos 170.284 pontos",
+      "stamp": "CONTA ILUSTRATIVA",
+      "source": "conta própria: 170.284,48 / 165.174,38 = 1,0309",
+      "falado": "E a lição: pra apagar uma queda de três por cento, o índice precisa subir três vírgula zero nove. A volta é sempre maior que a queda.",
+      "legenda": "E a lição: pra apagar uma queda de 3%, o índice precisa subir 3,09%. A volta é sempre maior que a queda."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e comenta: você sabia dessa conta?",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e comenta: você sabia dessa conta?",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e comenta: você sabia dessa conta?"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Decisão da FIA",
+    "big": "REJEITADO",
+    "sub": "pedido da McLaren contra punição a Norris",
+    "ask": "Justo?",
+    "source": "fonte: formula1.com · 12/12/2026",
+    "falado": "Pare tudo: a McLaren perdeu o terceiro lugar de vez.",
+    "legenda": "Pare tudo: a McLaren perdeu o 3º lugar de vez."
+  },
+  "cenas": [
+    {
+      "kicker": "O vídeo 360°",
+      "bigText": "2 de 4",
+      "label": "requisitos cumpridos pela prova nova",
+      "source": "fonte: formula1.com · 12/12/2026",
+      "falado": "Neste sábado, os comissários rejeitaram a revisão. O vídeo trezentos e sessenta do carro de Norris era novo e relevante, mas já estava disponível e não foi considerado significativo. Precisava cumprir os quatro.",
+      "legenda": "Neste sábado, os comissários rejeitaram a revisão. O vídeo 360° do carro de Norris era novo e relevante, mas já estava disponível e não foi considerado significativo. Precisava cumprir os 4."
+    },
+    {
+      "kicker": "Construtores 2026",
+      "bigText": "485 x 484",
+      "label": "Red Bull 3ª, McLaren 4ª",
+      "source": "fonte: classificação oficial formula1.com · 12/12/2026",
+      "falado": "Com a punição de cinco segundos mantida, a Red Bull fica em terceiro com quatrocentos e oitenta e cinco pontos, e a McLaren em quarto, com quatrocentos e oitenta e quatro.",
+      "legenda": "Com a punição de 5 segundos mantida, a Red Bull fica em 3º com 485 pontos, e a McLaren em 4º, com 484."
+    },
+    {
+      "kicker": "Entre 3º e 4º",
+      "bigText": "US$ 10 mi",
+      "label": "de diferença em premiação",
+      "stamp": "ESTIMATIVA, NÃO OFICIAL",
+      "source": "fonte: estimativa Sky Sports (09/12) e GPblog (11/12/2026)",
+      "falado": "E esse um ponto pesa: estima-se que a diferença de premiação entre terceiro e quarto fique na casa dos dez milhões de dólares.",
+      "legenda": "E esse 1 ponto pesa: estima-se que a diferença de premiação entre 3º e 4º fique na casa dos US$ 10 milhões."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: decisão justa?",
+    "falado": "Segue o perfil e comenta: a decisão foi justa?",
+    "legenda": "Segue o perfil e comenta: a decisão foi justa?"
+  }
+}
