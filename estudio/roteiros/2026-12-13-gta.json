@@ -1,0 +1,44 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Rockstar · 11/12",
+    "big": "51 FAIXAS",
+    "sub": "trilha original de GTA 6, composta pelo Justice",
+    "ask": "Já ouviu?",
+    "source": "fonte: Rockstar Newswire · 11/12/2026",
+    "falado": "Pare tudo: saiu a trilha oficial de GTA 6.",
+    "legenda": "Pare tudo: saiu a trilha oficial de GTA 6."
+  },
+  "cenas": [
+    {
+      "kicker": "Original Score",
+      "bigText": "51",
+      "label": "faixas, compostas pela dupla Justice",
+      "source": "fonte: Rockstar Newswire · 11/12/2026",
+      "falado": "A Rockstar lançou nesta sexta o álbum da trilha original de GTA 6, composta pelo Justice, com cinquenta e uma faixas, já nos aplicativos de música.",
+      "legenda": "A Rockstar lançou nesta sexta o álbum da trilha original de GTA 6, composta pelo Justice, com 51 faixas, já nos aplicativos de música."
+    },
+    {
+      "kicker": "Participações",
+      "bigText": "The Weeknd",
+      "label": "em My Only Vice, do capítulo final",
+      "source": "fonte: Rockstar Newswire · 11/12/2026",
+      "falado": "Tem participações de peso: The Weeknd na faixa do capítulo final, Michael McDonald na música dos créditos de abertura e Tame Impala e SZA em Flower in a Hurricane.",
+      "legenda": "Tem participações de peso: The Weeknd na faixa do capítulo final, Michael McDonald na música dos créditos de abertura e Tame Impala e SZA em Flower in a Hurricane."
+    },
+    {
+      "kicker": "Pra colecionar",
+      "bigText": "VINIL",
+      "label": "e CD à venda; vinil especial em janeiro",
+      "source": "fonte: Rockstar Newswire · 11/12/2026",
+      "falado": "Também saiu em CD e vinil, e uma edição limitada em vinil transparente triplo chega em janeiro, já em pré-venda.",
+      "legenda": "Também saiu em CD e vinil, e uma edição limitada em vinil transparente triplo chega em janeiro, já em pré-venda."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: qual a melhor música do jogo?",
+    "falado": "Segue o perfil e comenta: qual a melhor música do jogo?",
+    "legenda": "Segue o perfil e comenta: qual a melhor música do jogo?"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Fim da isenção · PL 6.155",
+    "big": "IR 5%",
+    "sub": "em LCI, LCA, CRI, CRA e LIG novas",
+    "ask": "E os FIIs?",
+    "source": "fonte: XP Research e InfoMoney · 11/12/2026",
+    "falado": "Pare tudo: LCI e LCA novas vão pagar imposto de renda.",
+    "legenda": "Pare tudo: LCI e LCA novas vão pagar imposto de renda."
+  },
+  "cenas": [
+    {
+      "kicker": "A partir de 2027",
+      "bigText": "R$ 50",
+      "label": "de IR a cada R$ 1.000 de rendimento",
+      "source": "fonte: XP Research (11/12/2026) · conta: 5% x R$ 1.000",
+      "falado": "O Congresso aprovou e o projeto vai à sanção: títulos emitidos a partir de primeiro de janeiro de dois mil e vinte e sete pagam cinco por cento de imposto na fonte. Em mil reais de rendimento, são cinquenta de imposto.",
+      "legenda": "O Congresso aprovou e o projeto vai à sanção: títulos emitidos a partir de 1º/1/2027 pagam 5% de IR na fonte. Em R$ 1.000 de rendimento, são R$ 50 de imposto."
+    },
+    {
+      "kicker": "Quem já tem",
+      "bigText": "31/12",
+      "label": "quem comprou até 2026 segue isento",
+      "source": "fonte: XP Research · 11/12/2026",
+      "falado": "Quem já tem pode ficar tranquilo: títulos emitidos e integralizados até trinta e um de dezembro de dois mil e vinte e seis seguem isentos até o vencimento.",
+      "legenda": "Quem já tem pode ficar tranquilo: títulos emitidos e integralizados até 31/12/2026 seguem isentos até o vencimento."
+    },
+    {
+      "kicker": "E os FIIs?",
+      "bigText": "ISENTO",
+      "label": "o rendimento que o FII paga a você",
+      "source": "fonte: XP Research e InfoMoney · 11/12/2026",
+      "falado": "Nos fundos imobiliários, o rendimento pago à pessoa física segue isento. Mas o fundo passa a pagar cinco por cento sobre o que ganhar com LCI e CRI novos.",
+      "legenda": "Nos fundos imobiliários, o rendimento pago à pessoa física segue isento. Mas o fundo passa a pagar 5% sobre o que ganhar com LCI e CRI novos."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e comenta: você tem LCI ou LCA?",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e comenta: você tem LCI ou LCA?",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e comenta: você tem LCI ou LCA?"
+  }
+}

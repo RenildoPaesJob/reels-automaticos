@@ -1,0 +1,44 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Gala da FIA · 12/12",
+    "big": "9 TÍTULOS",
+    "sub": "Toto Wolff iguala recorde de Frank Williams",
+    "ask": "Merecido?",
+    "source": "fonte: Sky Sports e GPblog · 12/12/2026",
+    "falado": "Pare tudo: Toto Wolff igualou um recorde de Frank Williams.",
+    "legenda": "Pare tudo: Toto Wolff igualou um recorde de Frank Williams."
+  },
+  "cenas": [
+    {
+      "kicker": "Construtores 2026",
+      "bigText": "9 em 13",
+      "label": "títulos da Mercedes; o 1º desde 2021",
+      "source": "fonte: Sky Sports · 12/12/2026",
+      "falado": "Na gala da FIA deste sábado, a Mercedes recebeu o troféu de construtores: é o nono título em treze temporadas, o primeiro desde dois mil e vinte e um.",
+      "legenda": "Na gala da FIA deste sábado, a Mercedes recebeu o troféu de construtores: é o 9º título em 13 temporadas, o 1º desde 2021."
+    },
+    {
+      "kicker": "Recorde de chefe",
+      "bigText": "9 x 9",
+      "label": "Wolff empata com Frank Williams",
+      "source": "fonte: Sky Sports e GPblog · 12/12/2026",
+      "falado": "Com isso, Toto Wolff chega a nove títulos de construtores como chefe de equipe e iguala o recorde histórico de Frank Williams.",
+      "legenda": "Com isso, Toto Wolff chega a 9 títulos de construtores como chefe de equipe e iguala o recorde histórico de Frank Williams."
+    },
+    {
+      "kicker": "O campeão",
+      "bigText": "10 vitórias",
+      "label": "e 18 pódios de Antonelli em 23 corridas",
+      "source": "fonte: Sky Sports · 12/12/2026",
+      "falado": "E Kimi Antonelli, de vinte anos, pegou o troféu de pilotos depois de dez vitórias e dezoito pódios em vinte e três corridas. Ele disse: isso é só o começo.",
+      "legenda": "E Kimi Antonelli, de 20 anos, pegou o troféu de pilotos depois de 10 vitórias e 18 pódios em 23 corridas. Ele disse: isso é só o começo."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: Wolff passa Williams em 2027?",
+    "falado": "Segue o perfil e comenta: Wolff passa Frank Williams em dois mil e vinte e sete?",
+    "legenda": "Segue o perfil e comenta: Wolff passa Frank Williams em 2027?"
+  }
+}
