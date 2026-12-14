@@ -1,0 +1,44 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "F1 Live Milan · fev/2027",
+    "big": "22 PILOTOS",
+    "sub": "e os 11 chefes de equipe no mesmo palco",
+    "ask": "Você iria?",
+    "source": "fonte: Formula 1 (corp.formula1.com) · 8/12/2026",
+    "falado": "Pare tudo: os vinte e dois pilotos vão estar no mesmo palco em Milão.",
+    "legenda": "Pare tudo: os 22 pilotos vão estar no mesmo palco em Milão."
+  },
+  "cenas": [
+    {
+      "kicker": "F1 The Show · Unipol Dome",
+      "bigText": "18/02",
+      "label": "noite única que abre a temporada 2027",
+      "source": "fonte: Formula 1 (corp.formula1.com) · 8/12/2026",
+      "falado": "No dia dezoito de fevereiro, a F1 faz o The Show em Milão: os vinte e dois pilotos e os onze chefes de equipe no palco, com as pinturas novas dos carros e música ao vivo.",
+      "legenda": "No dia 18 de fevereiro, a F1 faz o The Show em Milão: os 22 pilotos e os 11 chefes de equipe no palco, com as pinturas novas dos carros e música ao vivo."
+    },
+    {
+      "kicker": "Ingresso",
+      "bigText": "€ 50",
+      "label": "preço inicial; vendas abertas em 10/12",
+      "source": "fonte: Formula 1 (corp.formula1.com) · 8/12/2026",
+      "falado": "Os ingressos começaram a ser vendidos no dia dez de dezembro, a partir de cinquenta euros.",
+      "legenda": "Os ingressos começaram a ser vendidos no dia 10 de dezembro, a partir de 50 euros."
+    },
+    {
+      "kicker": "F1 FanFest · grátis",
+      "bigText": "18 a 20/02",
+      "label": "paddock recriado no Allianz MiCo",
+      "source": "fonte: Formula 1 (corp.formula1.com) · 8/12/2026",
+      "falado": "E tem parte de graça: de dezoito a vinte de fevereiro, o FanFest recria o clima do paddock, com equipes e pilotos. É a maior abertura de temporada da história da F1.",
+      "legenda": "E tem parte de graça: de 18 a 20 de fevereiro, o FanFest recria o clima do paddock, com equipes e pilotos. É a maior abertura de temporada da história da F1."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: você iria a Milão?",
+    "falado": "Segue o perfil e comenta: você iria a Milão ver o grid todo?",
+    "legenda": "Segue o perfil e comenta: você iria a Milão ver o grid todo?"
+  }
+}

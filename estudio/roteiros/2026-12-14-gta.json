@@ -1,0 +1,44 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Metacritic · 10/12",
+    "big": "99 → 98",
+    "sub": "GTA 6 perdeu um ponto na nota da crítica",
+    "ask": "Justo?",
+    "source": "fonte: Kotaku (11/12/2026) e Metacritic (14/12/2026)",
+    "falado": "Pare tudo: GTA 6 perdeu a nota noventa e nove.",
+    "legenda": "Pare tudo: GTA 6 perdeu a nota 99."
+  },
+  "cenas": [
+    {
+      "kicker": "O motivo",
+      "bigText": "1 de 160",
+      "label": "críticas no PS5 é mista: um 7 de 10",
+      "source": "fonte: Kotaku (11/12/2026) e Metacritic (14/12/2026)",
+      "falado": "No dia dez, a nota de GTA 6 no Metacritic caiu de noventa e nove para noventa e oito. Culpa de uma única crítica nota sete. Das cento e sessenta do PS5, é a única mista.",
+      "legenda": "No dia 10, a nota de GTA 6 no Metacritic caiu de 99 para 98. Culpa de uma única crítica nota 7. Das 160 do PS5, é a única mista."
+    },
+    {
+      "kicker": "Recorde fica com Zelda",
+      "bigText": "99",
+      "label": "de Ocarina of Time, agora acima de GTA 6",
+      "source": "fonte: Kotaku · 11/12/2026",
+      "falado": "Com isso, GTA 6 fica abaixo de Zelda Ocarina of Time, de Nintendo sessenta e quatro, que segue com noventa e nove.",
+      "legenda": "Com isso, GTA 6 fica abaixo de Zelda: Ocarina of Time, de Nintendo 64, que segue com 99."
+    },
+    {
+      "kicker": "E os jogadores?",
+      "bigText": "6,2",
+      "label": "nota de 133 mil usuários no PS5",
+      "source": "fonte: Metacritic · 14/12/2026",
+      "falado": "E tem o outro lado: a nota dos jogadores no PS5 é bem menor, seis vírgula dois, com mais de cento e trinta e três mil avaliações.",
+      "legenda": "E tem o outro lado: a nota dos jogadores no PS5 é bem menor, 6,2, com mais de 133 mil avaliações."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: que nota você dá?",
+    "falado": "Segue o perfil e comenta: que nota você dá pra GTA 6?",
+    "legenda": "Segue o perfil e comenta: que nota você dá pra GTA 6?"
+  }
+}

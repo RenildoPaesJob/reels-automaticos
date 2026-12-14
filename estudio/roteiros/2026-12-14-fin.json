@@ -1,0 +1,46 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "13º salário · 2ª parcela",
+    "big": "ATÉ 18/12",
+    "sub": "prazo para a 2ª parcela cair em 2026",
+    "ask": "Já caiu?",
+    "source": "fonte: Valor Econômico (9/12/2026) e Lei 4.749/1965",
+    "falado": "Pare tudo: seu décimo terceiro tem que cair até sexta, dia dezoito.",
+    "legenda": "Pare tudo: seu 13º tem que cair até sexta, dia 18."
+  },
+  "cenas": [
+    {
+      "kicker": "Por que dia 18?",
+      "bigText": "DOMINGO",
+      "label": "o prazo legal, 20/12, cai num domingo",
+      "source": "fonte: Valor Econômico (9/12/2026) e Lei 4.749/1965",
+      "falado": "A lei manda pagar a segunda parcela até vinte de dezembro. Como esse dia cai num domingo, o pagamento vem até sexta, dezoito.",
+      "legenda": "A lei manda pagar a 2ª parcela até 20 de dezembro. Como esse dia cai num domingo, o pagamento vem até sexta, 18."
+    },
+    {
+      "kicker": "13º bruto de R$ 5.000",
+      "bigText": "R$ 1.998",
+      "label": "2ª parcela líquida, com INSS de R$ 501",
+      "source": "fonte: Portal Contábeis (29/11/2026) e tabela INSS 2026 (gov.br)",
+      "stamp": "SIMULAÇÃO ILUSTRATIVA",
+      "falado": "Num décimo terceiro de cinco mil reais, a primeira parcela foi de dois mil e quinhentos. Na segunda sai o INSS do valor todo, quinhentos e um reais, e sobram mil novecentos e noventa e oito.",
+      "legenda": "Num 13º de R$ 5.000, a 1ª parcela foi de R$ 2.500. Na 2ª sai o INSS do valor todo, R$ 501,51, e sobram R$ 1.998,49."
+    },
+    {
+      "kicker": "E o Imposto de Renda?",
+      "bigText": "R$ 0",
+      "label": "de IR no 13º de até R$ 5 mil em 2026",
+      "source": "fonte: Portal Contábeis (29/11/2026) · Lei 15.270/2025",
+      "falado": "E o imposto de renda zera: com a nova lei, o décimo terceiro de até cinco mil reais não tem IR. Pela regra antiga, seriam cerca de trezentos e treze reais.",
+      "legenda": "E o IR zera: com a nova lei, o 13º de até R$ 5 mil não tem imposto. Pela regra antiga, seriam cerca de R$ 313."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e comenta: o seu 13º já caiu?",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e comenta: o seu décimo terceiro já caiu?",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e comenta: o seu 13º já caiu?"
+  }
+}
