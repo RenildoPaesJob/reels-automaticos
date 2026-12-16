@@ -1,0 +1,47 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Salário mínimo 2027",
+    "big": "R$ 1.743",
+    "sub": "é o valor calculado para janeiro",
+    "ask": "Dá pra viver?",
+    "source": "fonte: Exame e Metrópoles (11/12/2026)",
+    "falado": "Pare tudo: o salário mínimo deve ir a mil setecentos e quarenta e três reais.",
+    "legenda": "Pare tudo: o salário mínimo deve ir a R$ 1.743."
+  },
+  "cenas": [
+    {
+      "kicker": "A mais por mês",
+      "to": 122,
+      "prefix": "+R$ ",
+      "label": "sobre os R$ 1.621 de hoje (+7,53%)",
+      "source": "fonte: Exame e Metrópoles (11/12/2026)",
+      "stamp": "FALTA O DECRETO OFICIAL",
+      "falado": "São cento e vinte e dois reais a mais por mês. Mas atenção: falta o decreto oficial, esperado até o fim de dezembro.",
+      "legenda": "São R$ 122 a mais por mês. Mas atenção: falta o decreto oficial, esperado até o fim de dezembro."
+    },
+    {
+      "kicker": "De onde sai a conta",
+      "bigText": "4,89%",
+      "label": "de INPC, mais 2,5% de ganho real",
+      "source": "fonte: IBGE, via Exame (11/12/2026)",
+      "falado": "A conta junta a inflação de quatro vírgula oitenta e nove por cento com o crescimento do PIB de dois mil e vinte e cinco, de dois e meio. Esse é o ganho acima da inflação.",
+      "legenda": "A conta junta a inflação de 4,89% com o crescimento do PIB de 2025, de 2,5%. Esse é o ganho acima da inflação."
+    },
+    {
+      "kicker": "Quando cai na conta?",
+      "bigText": "FEVEREIRO",
+      "label": "em geral, no pagamento de janeiro",
+      "source": "fonte: Exame (11/12/2026)",
+      "falado": "Vale a partir de primeiro de janeiro, mas, em geral, o trabalhador só vê o aumento no pagamento de fevereiro. Aposentadorias no piso do INSS também sobem.",
+      "legenda": "Vale a partir de 1º de janeiro, mas, em geral, o trabalhador só vê o aumento no pagamento de fevereiro. Aposentadorias no piso do INSS também sobem."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e comenta: R$ 122 resolvem o quê?",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e comenta: cento e vinte e dois reais resolvem o quê no seu mês?",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e comenta: R$ 122 resolvem o quê no seu mês?"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "IA x GTA 6",
+    "big": "MESES?",
+    "sub": "é o que diz um executivo da Epic Games",
+    "ask": "Você acredita?",
+    "source": "fonte: PC Gamer e Polygon (15/12/2026)",
+    "falado": "Pare tudo: a IA faria um GTA 6 em meses?",
+    "legenda": "Pare tudo: a IA faria um GTA 6 em meses?"
+  },
+  "cenas": [
+    {
+      "kicker": "A frase que deu briga",
+      "bigText": "NADA",
+      "label": "em GTA estaria fora do alcance da IA",
+      "source": "fonte: PC Gamer (15/12/2026)",
+      "stamp": "É A OPINIÃO DELE",
+      "falado": "Daniel Vogel, diretor de operações da Epic, a dona do Fortnite, escreveu que nada em GTA está fora do alcance da IA.",
+      "legenda": "Daniel Vogel, diretor de operações da Epic, a dona do Fortnite, escreveu que nada em GTA está fora do alcance da IA."
+    },
+    {
+      "kicker": "E as pessoas?",
+      "bigText": "DIVERSÃO",
+      "label": "gente só para testar se é divertido",
+      "source": "fonte: PC Gamer (15/12/2026)",
+      "falado": "Para ele, muita gente só seria necessária para validar se o jogo é divertido. Os fãs caíram em cima.",
+      "legenda": "Para ele, muita gente só seria necessária para validar se o jogo é divertido. Os fãs caíram em cima."
+    },
+    {
+      "kicker": "O que diz a Take-Two",
+      "bigText": "“RISÍVEL”",
+      "label": "a ideia de um sucesso feito num botão",
+      "source": "fonte: Polygon (15/12) e Notebookcheck (31/8/2026)",
+      "falado": "Já o chefe da Take-Two, dona da Rockstar, disse este ano que é risível achar que alguém aperta um botão e cria um sucesso. E a Rockstar afirma que GTA 6 não usou IA generativa.",
+      "legenda": "Já o chefe da Take-Two, dona da Rockstar, disse este ano que é risível achar que alguém aperta um botão e cria um sucesso. E a Rockstar afirma que GTA 6 não usou IA generativa."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: jogaria um GTA feito por IA?",
+    "falado": "Segue o perfil e comenta: você jogaria um GTA feito por IA?",
+    "legenda": "Segue o perfil e comenta: você jogaria um GTA feito por IA?"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Ferrari · 14/12/2026",
+    "big": "SEM CHEFE",
+    "sub": "Vasseur pediu demissão",
+    "ask": "Quem assume?",
+    "source": "fonte: Ferrari (comunicado oficial, 14/12/2026)",
+    "falado": "Pare tudo: a Ferrari ficou sem chefe de equipe.",
+    "legenda": "Pare tudo: a Ferrari ficou sem chefe de equipe."
+  },
+  "cenas": [
+    {
+      "kicker": "Saída imediata",
+      "to": 4,
+      "suffix": " anos",
+      "label": "no comando; motivos pessoais, disse ele",
+      "source": "fonte: Ferrari (comunicado oficial, 14/12/2026)",
+      "falado": "Fred Vasseur pediu demissão depois de quatro anos, por motivos pessoais, com efeito imediato.",
+      "legenda": "Fred Vasseur pediu demissão depois de 4 anos, por motivos pessoais, com efeito imediato."
+    },
+    {
+      "kicker": "Quem manda agora?",
+      "bigText": "O CEO",
+      "label": "Benedetto Vigna assume como interino",
+      "source": "fonte: Ferrari (comunicado oficial, 14/12/2026)",
+      "falado": "Quem assume por enquanto é o presidente executivo da Ferrari, Benedetto Vigna. O novo chefe sai antes do início da temporada de dois mil e vinte e sete.",
+      "legenda": "Quem assume por enquanto é o CEO da Ferrari, Benedetto Vigna. O novo chefe sai antes do início da temporada de 2027."
+    },
+    {
+      "kicker": "O tamanho do problema",
+      "bigText": "2008",
+      "label": "ano do último título da Ferrari na F1",
+      "source": "fonte: Reuters (14/12/2026)",
+      "falado": "E a pressão é enorme: a Ferrari não ganha um título desde dois mil e oito. Este ano foi vice, cento e noventa e um pontos atrás da Mercedes.",
+      "legenda": "E a pressão é enorme: a Ferrari não ganha um título desde 2008. Este ano foi vice, 191 pontos atrás da Mercedes."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: quem deve assumir?",
+    "falado": "Segue o perfil e comenta: quem você colocaria no comando da Ferrari?",
+    "legenda": "Segue o perfil e comenta: quem você colocaria no comando da Ferrari?"
+  }
+}
