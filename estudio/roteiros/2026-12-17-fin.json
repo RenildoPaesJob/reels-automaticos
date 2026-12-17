@@ -1,0 +1,49 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Fundos imobiliários",
+    "big": "11,44%",
+    "sub": "em rendimentos, e mesmo assim prejuízo",
+    "ask": "Como pode?",
+    "source": "fonte: Elos Ayta, via Estadão (16/12/2026)",
+    "falado": "Pare tudo: fundos imobiliários pagaram onze por cento e ainda deram prejuízo.",
+    "legenda": "Pare tudo: fundos imobiliários pagaram 11,44% e ainda deram prejuízo."
+  },
+  "cenas": [
+    {
+      "kicker": "IFIX em 12 meses",
+      "to": -4.85,
+      "decimals": 2,
+      "suffix": "%",
+      "label": "já contando os rendimentos pagos",
+      "source": "fonte: Elos Ayta, via Estadão (16/12/2026) · até 14/12",
+      "falado": "O IFIX, índice dos fundos imobiliários, caiu quatro vírgula oitenta e cinco por cento em doze meses. E isso já conta os rendimentos pagos.",
+      "legenda": "O IFIX, índice dos fundos imobiliários, caiu 4,85% em 12 meses. E isso já conta os rendimentos pagos."
+    },
+    {
+      "kicker": "R$ 10 mil viraram",
+      "to": 9515,
+      "prefix": "R$ ",
+      "label": "renda caiu na conta, mas a cota caiu mais",
+      "stamp": "CONTA ILUSTRATIVA",
+      "source": "conta própria com dados Elos Ayta/Estadão",
+      "falado": "Na conta, dez mil reais viraram nove mil quinhentos e quinze. A renda caiu na conta, mas o preço das cotas caiu mais.",
+      "legenda": "Na conta, R$ 10 mil viraram R$ 9.515. A renda caiu na conta, mas o preço das cotas caiu mais."
+    },
+    {
+      "kicker": "A pegadinha do yield",
+      "bigText": "12,5%",
+      "label": "era 10%: a cota caiu, a renda não mudou",
+      "source": "exemplo: Elos Ayta, via Estadão",
+      "falado": "E tem pegadinha: se a cota cai de cem para oitenta reais e paga os mesmos dez, o rendimento sobe de dez para doze e meio por cento. Parece melhor, mas você perdeu patrimônio.",
+      "legenda": "E tem pegadinha: se a cota cai de R$ 100 para R$ 80 e paga os mesmos R$ 10, o rendimento sobe de 10% para 12,5%. Parece melhor, mas você perdeu patrimônio."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e comenta: renda ou valorização?",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e comenta: você olha a renda ou a valorização?",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e comenta: você olha a renda ou a valorização?"
+  }
+}

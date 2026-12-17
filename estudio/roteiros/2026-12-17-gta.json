@@ -1,0 +1,44 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "GTA 6 Online",
+    "big": "É FAKE",
+    "sub": "a data de março de 2027",
+    "ask": "Você caiu?",
+    "source": "fonte: Mobsters Daily e Nacionale (16/12/2026)",
+    "falado": "Pare tudo: essa data do GTA 6 Online é falsa.",
+    "legenda": "Pare tudo: essa data do GTA 6 Online é falsa."
+  },
+  "cenas": [
+    {
+      "kicker": "O documento viral",
+      "bigText": "FALSO",
+      "label": "imitava um comunicado da Rockstar",
+      "source": "fonte: Mobsters Daily (30/11/2026)",
+      "falado": "Um documento que imitava um comunicado da Rockstar viralizou dizendo que o modo online sai em março de dois mil e vinte e sete. A Rockstar nunca publicou isso.",
+      "legenda": "Um documento que imitava um comunicado da Rockstar viralizou dizendo que o modo online sai em março de 2027. A Rockstar nunca publicou isso."
+    },
+    {
+      "kicker": "O que sai em março",
+      "bigText": "UM ÁLBUM",
+      "label": "Vice City Dreamin’, só de música",
+      "source": "fonte: Rockstar Newswire (4/12/2026)",
+      "falado": "O que a Rockstar marcou para março é um álbum: Vice City Dreamin, com as músicas da rádio CircoLoco, de house e techno.",
+      "legenda": "O que a Rockstar marcou para março é um álbum: Vice City Dreamin’, com as músicas da rádio CircoLoco, de house e techno."
+    },
+    {
+      "kicker": "E a versão de PC?",
+      "bigText": "SEM DATA",
+      "label": "PC e online seguem sem data oficial",
+      "source": "fonte: Nacionale (16/12/2026)",
+      "falado": "E o PC? Também não tem data oficial. Só existem relatos de fontes anônimas. Se não está no site da Rockstar, desconfie.",
+      "legenda": "E o PC? Também não tem data oficial. Só existem relatos de fontes anônimas. Se não está no site da Rockstar, desconfie."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: online ou PC primeiro?",
+    "falado": "Segue o perfil e comenta: o que você quer primeiro, online ou PC?",
+    "legenda": "Segue o perfil e comenta: o que você quer primeiro, online ou PC?"
+  }
+}

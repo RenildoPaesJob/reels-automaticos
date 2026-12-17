@@ -1,0 +1,48 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "F1 · 12ª equipe",
+    "big": "CHINA?",
+    "sub": "FIA confirma conversas",
+    "ask": "Cabe mais uma?",
+    "source": "fonte: The Paper, via GPFans (14/12/2026)",
+    "falado": "Pare tudo: a F1 pode ganhar uma equipe chinesa.",
+    "legenda": "Pare tudo: a F1 pode ganhar uma equipe chinesa."
+  },
+  "cenas": [
+    {
+      "kicker": "O que disse a FIA",
+      "bigText": "12ª",
+      "label": "equipe: “tem que ser a escolha certa”",
+      "source": "fonte: The Paper, via GPFans (14/12/2026)",
+      "stamp": "NENHUMA VAGA ABERTA AINDA",
+      "falado": "O presidente da FIA disse que já existem negociações e que a Fórmula 1 precisa de uma equipe da China. Mas não abriu vaga nenhuma ainda.",
+      "legenda": "O presidente da FIA disse que já existem negociações e que a Fórmula 1 precisa de uma equipe da China. Mas não abriu vaga nenhuma ainda."
+    },
+    {
+      "kicker": "Quem procurou a FIA",
+      "bigText": "BYD e Geely",
+      "label": "a BYD prefere criar equipe própria",
+      "source": "fonte: CarNewsChina (12/12/2026)",
+      "falado": "Segundo ele, as montadoras BYD e Geely procuraram a entidade. E a BYD prefere montar a própria equipe em vez de comprar uma.",
+      "legenda": "Segundo ele, as montadoras BYD e Geely procuraram a entidade. E a BYD prefere montar a própria equipe em vez de comprar uma."
+    },
+    {
+      "kicker": "O preço da entrada",
+      "to": 450,
+      "prefix": "US$ ",
+      "suffix": " mi",
+      "label": "teria pago a GM pela vaga da Cadillac",
+      "stamp": "VALOR NÃO OFICIAL",
+      "source": "fonte: CarNewsChina (12/12/2026)",
+      "falado": "O problema é o preço: a GM teria pago quatrocentos e cinquenta milhões de dólares para a Cadillac entrar. E o chefe da F1 já disse, em dois mil e vinte e cinco, que não há mais espaço.",
+      "legenda": "O problema é o preço: a GM teria pago US$ 450 milhões para a Cadillac entrar. E o chefe da F1 já disse, em 2025, que não há mais espaço."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: 12 equipes, sim ou não?",
+    "falado": "Segue o perfil e comenta: doze equipes no grid, sim ou não?",
+    "legenda": "Segue o perfil e comenta: 12 equipes no grid, sim ou não?"
+  }
+}
