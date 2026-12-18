@@ -1,0 +1,53 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "PIB de 2027",
+    "big": "0,7%",
+    "sub": "era 1,4%: o BC cortou pela metade",
+    "ask": "E o seu bolso?",
+    "source": "fonte: Relatório de Política Monetária do BC (17/12/2026)",
+    "falado": "Pare tudo: o Banco Central cortou pela metade o PIB de dois mil e vinte e sete.",
+    "legenda": "Pare tudo: o Banco Central cortou pela metade o PIB de 2027."
+  },
+  "cenas": [
+    {
+      "kicker": "Inflação em 2026",
+      "to": 5.5,
+      "decimals": 1,
+      "suffix": "%",
+      "label": "projeção do BC; o teto da meta é 4,5%",
+      "stamp": "PROJEÇÃO, NÃO RESULTADO",
+      "source": "fonte: BC, via Agência Brasil (17/12/2026)",
+      "falado": "Ao mesmo tempo, o BC subiu a projeção de inflação: cinco e meio por cento em dois mil e vinte e seis e cinco vírgula um em vinte e sete. O teto da meta é quatro e meio.",
+      "legenda": "Ao mesmo tempo, o BC subiu a projeção de inflação: 5,5% em 2026 e 5,1% em 2027. O teto da meta é 4,5%."
+    },
+    {
+      "kicker": "Na conta do mercado",
+      "to": 527.5,
+      "decimals": 2,
+      "prefix": "R$ ",
+      "label": "R$ 500 corrigidos por 5,5% em 12 meses",
+      "stamp": "CONTA ILUSTRATIVA",
+      "source": "conta própria com a projeção do BC",
+      "falado": "Na prática, uma compra de quinhentos reais, corrigida por cinco e meio por cento, vai para quinhentos e vinte e sete e cinquenta.",
+      "legenda": "Na prática, uma compra de R$ 500, corrigida por 5,5%, vai para R$ 527,50."
+    },
+    {
+      "kicker": "Dívida das famílias",
+      "to": 50.1,
+      "decimals": 1,
+      "suffix": "%",
+      "label": "da renda: maior nível da série histórica",
+      "source": "fonte: BC, via Agência Brasil (17/12/2026) · dado de agosto",
+      "falado": "E o alerta: as dívidas das famílias já somam cinquenta vírgula um por cento da renda, o maior nível da série.",
+      "legenda": "E o alerta: as dívidas das famílias já somam 50,1% da renda, o maior nível da série."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e comenta: seus preços subiram?",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e comenta: os seus preços já subiram?",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e comenta: os seus preços já subiram?"
+  }
+}

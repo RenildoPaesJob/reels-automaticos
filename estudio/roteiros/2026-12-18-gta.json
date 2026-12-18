@@ -1,0 +1,44 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "GTA 6 · speedrun",
+    "big": "21h38",
+    "sub": "recorde mundial do jogo zerado",
+    "ask": "Você levou quanto?",
+    "source": "fonte: speedrun.com (run verificada em 17/12/2026)",
+    "falado": "Pare tudo: zeraram GTA 6 em menos de vinte e duas horas.",
+    "legenda": "Pare tudo: zeraram GTA 6 em menos de 22 horas."
+  },
+  "cenas": [
+    {
+      "kicker": "O tempo oficial",
+      "bigText": "21h38m06s",
+      "label": "do inglês EBen, no PS5, em 16/12",
+      "source": "fonte: speedrun.com · Any%",
+      "falado": "O tempo é vinte e uma horas, trinta e oito minutos e seis segundos. Feito pelo inglês EBen, no PlayStation 5, e é o primeiro lugar no ranking.",
+      "legenda": "O tempo é 21h38m06s. Feito pelo inglês EBen, no PlayStation 5, e é o 1º lugar no ranking."
+    },
+    {
+      "kicker": "O recorde anterior",
+      "bigText": "~25 h",
+      "label": "e sem pular nenhuma missão",
+      "source": "fonte: Insider Gaming (17/12/2026)",
+      "falado": "O recorde anterior girava em torno de vinte e cinco horas. E a regra dessa categoria não deixa pular missão nenhuma.",
+      "legenda": "O recorde anterior girava em torno de 25 horas. E a regra dessa categoria não deixa pular missão nenhuma."
+    },
+    {
+      "kicker": "Regra do ranking",
+      "bigText": "SÓ CONSOLE",
+      "label": "versões de PC não oficiais são recusadas",
+      "source": "fonte: speedrun.com/gtavi (aviso dos moderadores)",
+      "falado": "E tem mais: o ranking só aceita console. Versões de PC não oficiais são recusadas pelos moderadores.",
+      "legenda": "E tem mais: o ranking só aceita console. Versões de PC não oficiais são recusadas pelos moderadores."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: quantas horas você levou?",
+    "falado": "Segue o perfil e comenta: quantas horas você levou pra zerar?",
+    "legenda": "Segue o perfil e comenta: quantas horas você levou pra zerar?"
+  }
+}

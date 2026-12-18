@@ -1,0 +1,45 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Ferrari · SF-27",
+    "big": "17/02",
+    "sub": "o carro de 2027 já tem data",
+    "ask": "Anotou?",
+    "source": "fonte: Motorsport.com e Band (16-17/12/2026)",
+    "falado": "Pare tudo: a Ferrari já tem data pro carro de dois mil e vinte e sete.",
+    "legenda": "Pare tudo: a Ferrari já tem data pro carro de 2027."
+  },
+  "cenas": [
+    {
+      "kicker": "Primeiras voltas",
+      "to": 15,
+      "suffix": " km",
+      "label": "em Fiorano, com Hamilton e Leclerc",
+      "source": "fonte: Motorsport.com (16/12/2026)",
+      "falado": "O SF-27 é apresentado em Maranello no dia dezessete de fevereiro e já vai pra pista em Fiorano: quinze quilômetros, umas cinco voltas, divididas entre Hamilton e Leclerc.",
+      "legenda": "O SF-27 é apresentado em Maranello no dia 17 de fevereiro e já vai pra pista em Fiorano: 15 km, umas 5 voltas, divididas entre Hamilton e Leclerc."
+    },
+    {
+      "kicker": "Quem abre a fila",
+      "bigText": "8/02",
+      "label": "Williams mostra a pintura em Londres",
+      "source": "fonte: Formula1.com e Motorsport.com (12/2026)",
+      "falado": "Antes dela, a Williams mostra a pintura em Londres, no dia oito de fevereiro, exatamente cinquenta anos depois da fundação da equipe.",
+      "legenda": "Antes dela, a Williams mostra a pintura em Londres, no dia 8 de fevereiro, exatamente 50 anos depois da fundação da equipe."
+    },
+    {
+      "kicker": "Depois disso",
+      "bigText": "14/03",
+      "label": "1ª corrida no Bahrein; testes 24-27/02",
+      "source": "fonte: Band e PlanetF1 (12/2026)",
+      "falado": "No dia seguinte à Ferrari, as onze equipes se reúnem em Milão. Os testes são no Bahrein, de vinte e quatro a vinte e sete de fevereiro, e a primeira corrida é dia catorze de março.",
+      "legenda": "No dia seguinte à Ferrari, as 11 equipes se reúnem em Milão. Os testes são no Bahrein, de 24 a 27 de fevereiro, e a 1ª corrida é dia 14 de março."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: Ferrari briga pelo título?",
+    "falado": "Segue o perfil e comenta: a Ferrari briga pelo título em dois mil e vinte e sete? Sim ou não?",
+    "legenda": "Segue o perfil e comenta: a Ferrari briga pelo título em 2027? Sim ou não?"
+  }
+}
