@@ -1,0 +1,46 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Túnel de vento 2027",
+    "big": "70%",
+    "sub": "do tempo-base: a cota da campeã",
+    "ask": "Isso é justo?",
+    "source": "fonte: RacingNews365 (18/12/2026) · regra ATR da FIA",
+    "falado": "Pare tudo: a campeã Mercedes vai ter o menor tempo de túnel de vento em dois mil e vinte e sete.",
+    "legenda": "Pare tudo: a campeã Mercedes vai ter o menor tempo de túnel de vento em 2027."
+  },
+  "cenas": [
+    {
+      "kicker": "Mercedes, a campeã",
+      "to": 224,
+      "label": "testes no túnel por período (ATP)",
+      "source": "fonte: RacingNews365 (18/12/2026) · 1º semestre de 2027",
+      "falado": "A regra dá menos túnel para quem vai melhor. A Mercedes, campeã de construtores, fica com setenta por cento da base: duzentos e vinte e quatro testes por período.",
+      "legenda": "A regra dá menos túnel para quem vai melhor. A Mercedes, campeã de construtores, fica com 70% da base: 224 testes por período."
+    },
+    {
+      "kicker": "Aston e Cadillac",
+      "to": 368,
+      "label": "testes no túnel: 115% da base",
+      "source": "fonte: RacingNews365 (18/12/2026) · 1º semestre de 2027",
+      "falado": "Já Aston Martin e Cadillac, as últimas, ganham o máximo: cento e quinze por cento, ou trezentos e sessenta e oito testes.",
+      "legenda": "Já Aston Martin e Cadillac, as últimas, ganham o máximo: 115%, ou 368 testes."
+    },
+    {
+      "kicker": "A diferença",
+      "to": 64,
+      "prefix": "+",
+      "suffix": "%",
+      "label": "mais túnel do que a Mercedes",
+      "source": "conta própria: 368 ÷ 224 (dados RacingNews365)",
+      "falado": "Ou seja: sessenta e quatro por cento a mais de túnel do que a Mercedes. E a cota é revista no meio do ano, conforme o campeonato.",
+      "legenda": "Ou seja: 64% a mais de túnel do que a Mercedes. E a cota é revista no meio do ano, conforme o campeonato."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: é justo, sim ou não?",
+    "falado": "Segue o perfil e comenta: essa regra é justa, sim ou não?",
+    "legenda": "Segue o perfil e comenta: essa regra é justa, sim ou não?"
+  }
+}

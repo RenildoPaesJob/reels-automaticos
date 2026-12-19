@@ -1,0 +1,49 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "GTA 6 · vendas nos EUA",
+    "big": "Nº 1",
+    "sub": "maior estreia em receita da história",
+    "ask": "Você comprou?",
+    "source": "fonte: Circana, via Olhar Digital (18/12/2026)",
+    "falado": "Pare tudo: GTA 6 fez a maior estreia de um jogo na história dos Estados Unidos.",
+    "legenda": "Pare tudo: GTA 6 fez a maior estreia de um jogo na história dos EUA."
+  },
+  "cenas": [
+    {
+      "kicker": "Games nos EUA em nov.",
+      "to": 7.14,
+      "decimals": 2,
+      "prefix": "US$ ",
+      "suffix": " bi",
+      "label": "recorde p/ novembro; antes US$ 6,97 bi",
+      "source": "fonte: Circana, via Um Gamer (17/12/2026)",
+      "falado": "Em receita, segundo a Circana. E puxou o gasto com games nos Estados Unidos em novembro para sete vírgula catorze bilhões de dólares, recorde para o mês. O anterior era de dois mil e vinte.",
+      "legenda": "Em receita, segundo a Circana. E puxou o gasto com games nos EUA em novembro para US$ 7,14 bilhões, recorde para o mês. O anterior era de 2020."
+    },
+    {
+      "kicker": "Jogo digital de console",
+      "to": 386,
+      "prefix": "+",
+      "suffix": "%",
+      "label": "de receita em nov., contra nov. de 2025",
+      "source": "fonte: Circana, via Olhar Digital (18/12/2026)",
+      "falado": "Só os jogos digitais de console cresceram trezentos e oitenta e seis por cento em receita sobre novembro do ano passado.",
+      "legenda": "Só os jogos digitais de console cresceram 386% em receita sobre novembro do ano passado."
+    },
+    {
+      "kicker": "GTA 6 + Zelda",
+      "bigText": "> 93%",
+      "label": "da receita do top 10 de novembro",
+      "source": "fonte: Mat Piscatella (Circana), via Olhar Digital",
+      "falado": "E GTA 6, junto com o novo Zelda, ficou com mais de noventa e três por cento da receita dos dez jogos mais vendidos do mês.",
+      "legenda": "E GTA 6, junto com o novo Zelda, ficou com mais de 93% da receita dos 10 jogos mais vendidos do mês."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: comprou no lançamento?",
+    "falado": "Segue o perfil e comenta: você comprou no lançamento?",
+    "legenda": "Segue o perfil e comenta: você comprou no lançamento?"
+  }
+}

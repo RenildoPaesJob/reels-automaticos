@@ -1,0 +1,50 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Minha Casa, Minha Vida",
+    "big": "7,5%",
+    "sub": "novo juro da Faixa 3 (era 8,16%)",
+    "ask": "Sua faixa mudou?",
+    "source": "fonte: Conselho Curador do FGTS, via Agência Brasil (17/12/2026)",
+    "falado": "Pare tudo: o juro do Minha Casa, Minha Vida caiu.",
+    "legenda": "Pare tudo: o juro do Minha Casa, Minha Vida caiu."
+  },
+  "cenas": [
+    {
+      "kicker": "Faixa 3: na conta",
+      "to": 1320,
+      "prefix": "R$ ",
+      "label": "menos juro/ano em R$ 200 mil de saldo",
+      "stamp": "CONTA ILUSTRATIVA, SIMPLIFICADA",
+      "source": "conta própria: 8,16% x 7,5% sobre R$ 200 mil",
+      "falado": "Na Faixa 3, para renda de cinco mil a sete mil e seiscentos reais, o juro foi de oito vírgula dezesseis para sete e meio por cento ao ano. Num saldo de duzentos mil, é cerca de mil trezentos e vinte reais a menos de juro em um ano, numa conta simplificada.",
+      "legenda": "Na Faixa 3, para renda de R$ 5 mil a R$ 7,6 mil, o juro foi de 8,16% para 7,5% ao ano. Num saldo de R$ 200 mil, é cerca de R$ 1.320 a menos de juro em um ano, numa conta simplificada."
+    },
+    {
+      "kicker": "Classe Média",
+      "to": 9,
+      "suffix": "% a.a.",
+      "label": "era 10%; renda de até R$ 11,6 mil",
+      "source": "fonte: Conselho Curador do FGTS, via Agência Brasil (17/12/2026)",
+      "falado": "Na modalidade Classe Média, para renda de até onze mil e seiscentos reais, o juro caiu de dez para nove por cento ao ano.",
+      "legenda": "Na modalidade Classe Média, para renda de até R$ 11,6 mil, o juro caiu de 10% para 9% ao ano."
+    },
+    {
+      "kicker": "Faixas 1 e 2: teto",
+      "to": 290,
+      "prefix": "R$ ",
+      "suffix": " mil",
+      "label": "valor máximo do imóvel (era R$ 275 mil)",
+      "source": "fonte: Agência Brasil (17/12/2026) · grandes metrópoles",
+      "falado": "E nas Faixas 1 e 2, para renda de até cinco mil, o valor máximo do imóvel subiu, em média, sete por cento, e chega a duzentos e noventa mil reais nas grandes metrópoles.",
+      "legenda": "E nas Faixas 1 e 2, para renda de até R$ 5 mil, o valor máximo do imóvel subiu, em média, 7%, e chega a R$ 290 mil nas grandes metrópoles."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e comenta: qual é a sua faixa?",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e comenta: qual é a sua faixa?",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e comenta: qual é a sua faixa?"
+  }
+}
