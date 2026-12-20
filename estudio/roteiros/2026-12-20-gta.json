@@ -1,0 +1,47 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "GTA 6 · PC não oficial",
+    "big": "PC?",
+    "sub": "Take-Two mandou derrubar projeto",
+    "ask": "Você esperaria?",
+    "source": "fonte: aviso DMCA da Take-Two no GitHub (15/12/2026)",
+    "falado": "Pare tudo: a Take-Two mandou derrubar o GTA 6 de PC.",
+    "legenda": "Pare tudo: a Take-Two mandou derrubar o GTA 6 de PC."
+  },
+  "cenas": [
+    {
+      "kicker": "Aviso de 15/12",
+      "to": 1600,
+      "suffix": "+",
+      "label": "cópias (forks) de um projeto de PC",
+      "source": "fonte: aviso DMCA da Take-Two no GitHub (15/12/2026)",
+      "falado": "No dia quinze, a Take-Two pediu ao GitHub para derrubar um projeto que faz GTA 6 rodar no PC sem autorização, a partir de versões vazadas de console. E mais de mil e seiscentas cópias dele.",
+      "legenda": "No dia 15, a Take-Two pediu ao GitHub para derrubar um projeto que faz GTA 6 rodar no PC sem autorização, a partir de versões vazadas de console. E mais de 1.600 cópias dele."
+    },
+    {
+      "kicker": "GTA 5 no PC",
+      "to": 19,
+      "suffix": " meses",
+      "label": "depois do console; Red Dead 2: ~1 ano",
+      "source": "fonte: CNBC (19/12/2026)",
+      "falado": "A Rockstar já fez o PC esperar antes: GTA 5 chegou ao computador cerca de dezenove meses depois do console. Red Dead Redemption 2, cerca de um ano depois.",
+      "legenda": "A Rockstar já fez o PC esperar antes: GTA 5 chegou ao computador cerca de 19 meses depois do console. Red Dead Redemption 2, cerca de 1 ano depois."
+    },
+    {
+      "kicker": "GTA 6 oficial no PC",
+      "bigText": "2027?",
+      "label": "Rockstar ainda não anunciou data",
+      "stamp": "ESTIMATIVA, NÃO OFICIAL",
+      "source": "fonte: Doug Creutz (TD Cowen), via CNBC",
+      "falado": "Um analista do TD Cowen espera a versão oficial de PC em dois mil e vinte e sete. Mas é estimativa: a Rockstar ainda não anunciou data.",
+      "legenda": "Um analista do TD Cowen espera a versão oficial de PC em 2027. Mas é estimativa: a Rockstar ainda não anunciou data."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: você espera o PC?",
+    "falado": "Segue o perfil e comenta: você espera a versão de PC?",
+    "legenda": "Segue o perfil e comenta: você espera a versão de PC?"
+  }
+}

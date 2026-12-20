@@ -1,0 +1,47 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Festa em Ímola",
+    "big": "20 mil",
+    "sub": "fãs para ver o campeão Antonelli",
+    "ask": "Você iria?",
+    "source": "fonte: Lance! (19/12/2026)",
+    "falado": "Pare tudo: vinte mil pessoas foram a Ímola ver o campeão.",
+    "legenda": "Pare tudo: 20 mil pessoas foram a Ímola ver o campeão."
+  },
+  "cenas": [
+    {
+      "kicker": "Por Ayrton Senna",
+      "to": 12,
+      "suffix": " voltas",
+      "label": "duas saídas de 6, com a Mercedes W16",
+      "source": "fonte: Lance! (19/12/2026)",
+      "falado": "Neste sábado, Kimi Antonelli fez doze voltas em Ímola, em duas saídas de seis. Doze é o número que ele usa em homenagem a Ayrton Senna.",
+      "legenda": "Neste sábado, Kimi Antonelli fez 12 voltas em Ímola, em duas saídas de 6. 12 é o número que ele usa em homenagem a Ayrton Senna."
+    },
+    {
+      "kicker": "Na mesma pista",
+      "to": 32,
+      "suffix": " anos",
+      "label": "da morte de Senna: Tamburello, 1º/5/1994",
+      "source": "fonte: Lance! (19/12/2026) · conta: 2026 - 1994",
+      "falado": "Senna morreu nesse mesmo autódromo, na curva Tamburello, em primeiro de maio de mil novecentos e noventa e quatro. Faz trinta e dois anos.",
+      "legenda": "Senna morreu nesse mesmo autódromo, na curva Tamburello, em 1º de maio de 1994. Faz 32 anos."
+    },
+    {
+      "kicker": "Jejum da Itália",
+      "to": 73,
+      "suffix": " anos",
+      "label": "sem campeão italiano: desde Ascari, 1953",
+      "source": "fonte: Grande Prêmio e CBN (01/11/2026)",
+      "falado": "E a festa tinha motivo: Antonelli encerrou um jejum de setenta e três anos. O último italiano campeão tinha sido Alberto Ascari, em mil novecentos e cinquenta e três.",
+      "legenda": "E a festa tinha motivo: Antonelli encerrou um jejum de 73 anos. O último italiano campeão tinha sido Alberto Ascari, em 1953."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: você iria nessa festa?",
+    "falado": "Segue o perfil e comenta: você iria nessa festa?",
+    "legenda": "Segue o perfil e comenta: você iria nessa festa?"
+  }
+}

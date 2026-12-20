@@ -1,0 +1,50 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "IPVA 2027 em SP",
+    "big": "3%",
+    "sub": "de desconto pagando em janeiro",
+    "ask": "Vai pagar à vista?",
+    "source": "fonte: Sefaz-SP, Decreto 70.960/2026",
+    "falado": "Pare tudo: o IPVA dois mil e vinte e sete de São Paulo já tem data.",
+    "legenda": "Pare tudo: o IPVA 2027 de São Paulo já tem data."
+  },
+  "cenas": [
+    {
+      "kicker": "Carro de R$ 60 mil",
+      "to": 2400,
+      "prefix": "R$ ",
+      "label": "de IPVA: alíquota de 4% para carros",
+      "stamp": "CONTA ILUSTRATIVA",
+      "source": "conta própria: 4% x R$ 60 mil · alíquota: Sefaz-SP",
+      "falado": "Para carro de passeio, a alíquota é de quatro por cento do valor venal. Um carro de sessenta mil reais paga dois mil e quatrocentos reais de IPVA.",
+      "legenda": "Para carro de passeio, a alíquota é de 4% do valor venal. Um carro de R$ 60 mil paga R$ 2.400 de IPVA."
+    },
+    {
+      "kicker": "À vista em janeiro",
+      "to": 72,
+      "prefix": "R$ ",
+      "label": "a menos com 3%: paga R$ 2.328",
+      "stamp": "CONTA ILUSTRATIVA",
+      "source": "conta própria · prazo: dia 11 (final 1) a 22 (final 0)",
+      "falado": "Pagando tudo em janeiro, o desconto é de três por cento: setenta e dois reais a menos. O vencimento vai do dia onze, placa final um, ao dia vinte e dois, final zero.",
+      "legenda": "Pagando tudo em janeiro, o desconto é de 3%: R$ 72 a menos. O vencimento vai do dia 11, placa final 1, ao dia 22, final 0."
+    },
+    {
+      "kicker": "Parcelado",
+      "to": 5,
+      "suffix": "x",
+      "label": "de janeiro a maio, sem desconto",
+      "source": "fonte: Sefaz-SP (18/12/2026)",
+      "falado": "Ou dá para parcelar em até cinco vezes, de janeiro a maio, sem desconto. Atenção: atrasou uma parcela, o parcelamento é rompido, com multa e juros.",
+      "legenda": "Ou dá para parcelar em até 5 vezes, de janeiro a maio, sem desconto. Atenção: atrasou uma parcela, o parcelamento é rompido, com multa e juros."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e comenta o final da sua placa",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e comenta: qual é o final da sua placa?",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e comenta: qual é o final da sua placa?"
+  }
+}
