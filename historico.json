@@ -913,5 +913,48 @@
   "post_id": "6b26690526775268ff48ccb5",
   "video": "videos/gta/2026-12-19-gta6-maior-estreia-eua.mp4",
   "aprendizado": "Retenção média de 12%: 3 cenas curtas (39 s); os melhores posts eram números concretos com gancho 'Pare tudo' (1 em 10 no capítulo 4, aviso da Take-Two) e o pior era estimativa de terceiros: escolhido dado oficial de mercado (Circana) com recorde no gancho."
+ },
+ {
+  "data": "2026-12-20",
+  "perfil": "fin",
+  "tema": "IPVA 2027 em SP (Sefaz-SP, Decreto 70.960/2026; valores venais no DOE de 18/12): 3% de desconto à vista em janeiro, vencimentos de 11 (final 1) a 22 (final 0); fevereiro sem desconto; até 5 parcelas jan-mai sem desconto, atraso rompe o parcelamento com multa e juros; alíquota 4% carros; conta ilustrativa carro de R$ 60 mil = R$ 2.400, à vista R$ 2.328 (R$ 72 a menos)",
+  "fontes": [
+   "https://www.sfp.sp.gov.br/sefaz/noticias/calendarioipva",
+   "https://www.sfp.sp.gov.br/sefaz/noticias/tabela_de_valores_dos_veiculos_para_calculo_do_ipva_2027"
+  ],
+  "hashtags": "#reels #viral #financas #ipva #dinheiro",
+  "horario": "2026-12-20T12:00:00-03:00",
+  "post_id": "6b27b9cfcdca2b4c2a7ccb43",
+  "video": "videos/fin/2026-12-20-ipva-2027-sp.mp4",
+  "aprendizado": "Retenção média de 4% e os 5 últimos posts com 0-4 views: 3 cenas curtas (40 s); os 2 melhores eram impacto direto no bolso (juro real, IR em LCI) e os piores macro (PIB, IFIX), então escolhido imposto prático com conta no gancho e CTA de comentário. Volume de hashtags não consultado (provedor falhou); #dinheiro veio do post de maior alcance recente."
+ },
+ {
+  "data": "2026-12-20",
+  "perfil": "f1",
+  "tema": "Festa de Antonelli em Ímola (19/12): cerca de 20 mil fãs; 12 voltas com a Mercedes W16 em duas saídas de 6, número 12 em homenagem a Senna, que morreu no autódromo em 1º/5/1994 na Tamburello (32 anos); título encerra jejum de 73 anos sem campeão italiano (Ascari, 1953)",
+  "fontes": [
+   "https://www.lance.com.br/formula-1/em-imola-kimi-antonelli-reune-20-mil-fas-festeja-titulo-da-f1-e-homenageia-ayrton-senna.html",
+   "https://grandepremio.com/br/f1/campeao-do-mundo-antonelli-encerra-jejum-de-73-anos-da-italia-na-formula-1/",
+   "https://cbn.globo.com/esporte/noticia/2026/11/01/formula-1-antonelli-e-o-primeiro-italiano-a-ser-campeao-em-73-anos.ghtml"
+  ],
+  "hashtags": "#reels #viral #f1 #formula1 #ayrtonsenna",
+  "horario": "2026-12-20T19:00:00-03:00",
+  "post_id": "6b27b9daba690c34a13e4390",
+  "video": "videos/f1/2026-12-20-antonelli-festa-imola.mp4",
+  "aprendizado": "Retenção média de 12%: 3 cenas (38 s); os piores eram bastidor de equipe (saída de Vasseur, evento em Milão) e o melhor tinha gancho de pergunta próxima ao fã brasileiro, então escolhido tema com ligação ao Senna e CTA de pergunta. Volume de hashtags não consultado (provedor falhou)."
+ },
+ {
+  "data": "2026-12-20",
+  "perfil": "gta",
+  "tema": "Take-Two pede ao GitHub (aviso DMCA publicado em 15/12) a derrubada do projeto 'larp' de GTA 6 para PC não oficial, feito a partir de builds vazadas de console, e de mais de 1.600 forks; Rockstar sem data para PC; GTA 5 chegou ao PC ~19 meses após o console e RDR2 ~1 ano (CNBC/Niko Partners); Doug Creutz (TD Cowen) espera PC em 2027 (estimativa, não oficial)",
+  "fontes": [
+   "https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md",
+   "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+  ],
+  "hashtags": "#reels #viral #gta #gta6 #gamer",
+  "horario": "2026-12-20T20:00:00-03:00",
+  "post_id": "6b27b9db544619e160028234",
+  "video": "videos/gta/2026-12-20-gta6-pc-nao-oficial-dmca.mp4",
+  "aprendizado": "Retenção média de 13%: 3 cenas (42 s); um dos 2 melhores posts foi o aviso DMCA da Take-Two sobre PC ('a Take-Two entregou o GTA 6 de PC?'), então repetido o tipo com fato novo e documento oficial; estimativa de analista com selo."
  }
 ]
