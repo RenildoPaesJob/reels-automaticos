@@ -1,0 +1,48 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Regulamento F1 2027",
+    "big": "290 KM",
+    "sub": "a nova distância dos GPs",
+    "ask": "Gostou da mudança?",
+    "source": "fonte: FIA, regulamento esportivo 2027 (10/12/2026)",
+    "falado": "Você vai perder três voltas em Interlagos em dois mil e vinte e sete?",
+    "legenda": "Você vai perder 3 voltas em Interlagos em 2027?"
+  },
+  "cenas": [
+    {
+      "kicker": "Regra nova da FIA",
+      "to": 15,
+      "suffix": " km",
+      "label": "a menos por GP: de 305 para 290 km",
+      "source": "fonte: FIA, Seção B, art. B2.5.2 (10/12/2026)",
+      "falado": "A FIA baixou a distância dos GPs de dois mil e vinte e sete de trezentos e cinco para duzentos e noventa quilômetros. Mônaco fica com duzentos e sessenta.",
+      "legenda": "A FIA baixou a distância dos GPs de 2027 de 305 para 290 km. Mônaco fica com 260."
+    },
+    {
+      "kicker": "Em Interlagos",
+      "to": 68,
+      "suffix": " voltas",
+      "label": "no lugar de 71 voltas",
+      "stamp": "CONTA ILUSTRATIVA",
+      "source": "conta própria: regra da FIA e volta de 4,309 km (formula1.com)",
+      "falado": "Em Interlagos, isso daria sessenta e oito voltas, em vez de setenta e uma. É conta nossa: o número oficial sai antes do GP.",
+      "legenda": "Em Interlagos, isso daria 68 voltas, em vez de 71. É conta nossa: o número oficial sai antes do GP."
+    },
+    {
+      "kicker": "Só por um ano",
+      "to": 305,
+      "suffix": " km",
+      "label": "voltam em 2028, já prevê o regulamento",
+      "source": "fonte: FIA, anexo B5 (mudanças para 2028)",
+      "falado": "E é só por um ano: o regulamento já prevê a volta aos trezentos e cinco quilômetros em dois mil e vinte e oito.",
+      "legenda": "E é só por um ano: o regulamento já prevê a volta aos 305 km em 2028."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: corrida mais curta é melhor?",
+    "falado": "Segue o perfil e comenta: corrida mais curta é melhor ou pior?",
+    "legenda": "Segue o perfil e comenta: corrida mais curta é melhor ou pior?"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Estudo Open World",
+    "big": "55%",
+    "sub": "do tempo de jogo: GTA 6",
+    "ask": "É o seu caso?",
+    "source": "fonte: Open World (18/12/2026)",
+    "falado": "GTA seis ainda come cinquenta e cinco por cento do seu tempo de jogo?",
+    "legenda": "GTA 6 ainda come 55% do seu tempo de jogo?"
+  },
+  "cenas": [
+    {
+      "kicker": "3 semanas depois",
+      "to": 55,
+      "suffix": "%",
+      "label": "do tempo de jogo de quem joga GTA 6",
+      "stamp": "AMOSTRA: 22.585 JOGADORES",
+      "source": "fonte: Open World, via GamesIndustry.biz (18/12/2026)",
+      "falado": "Uma pesquisa da Open World acompanhou vinte e dois mil, quinhentos e oitenta e cinco jogadores. Três semanas depois da estreia, GTA seis ainda ocupava cinquenta e cinco por cento do tempo de jogo deles.",
+      "legenda": "Uma pesquisa da Open World acompanhou 22.585 jogadores. Três semanas depois da estreia, GTA 6 ainda ocupava 55% do tempo de jogo deles."
+    },
+    {
+      "kicker": "Mesmo jogando menos",
+      "bigText": "-39%",
+      "label": "de horas em GTA 6 desde a 1ª semana",
+      "source": "fonte: Open World, via GamesIndustry.biz (18/12/2026)",
+      "falado": "As horas em GTA seis caíram trinta e nove por cento desde a semana de estreia. Mas esse tempo não voltou para os outros jogos.",
+      "legenda": "As horas em GTA 6 caíram 39% desde a semana de estreia. Mas esse tempo não voltou para os outros jogos."
+    },
+    {
+      "kicker": "Os 30 jogos rivais",
+      "to": 44,
+      "suffix": "%",
+      "label": "das horas de antes, em média; CoD: 25%",
+      "source": "fonte: Open World, via GamesIndustry.biz (18/12/2026)",
+      "falado": "Em média, os trinta jogos rivais recuperaram só quarenta e quatro por cento das horas de antes. Call of Duty, só vinte e cinco por cento.",
+      "legenda": "Em média, os 30 jogos rivais recuperaram só 44% das horas de antes. Call of Duty, só 25%."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: largou outro jogo?",
+    "falado": "Segue o perfil e comenta: você largou algum jogo por GTA seis?",
+    "legenda": "Segue o perfil e comenta: você largou algum jogo por GTA 6?"
+  }
+}

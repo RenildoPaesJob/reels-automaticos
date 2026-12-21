@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Bancos no fim de ano",
+    "big": "31/12",
+    "sub": "sem agência aberta e sem TED",
+    "ask": "Tem conta vencendo?",
+    "source": "fonte: Febraban (11/12/2026)",
+    "falado": "Seu boleto vence dia trinta e um? Cuidado.",
+    "legenda": "Seu boleto vence dia 31? Cuidado."
+  },
+  "cenas": [
+    {
+      "kicker": "24/12, véspera de Natal",
+      "bigText": "9h-11h",
+      "label": "agências em horário especial (Brasília)",
+      "source": "fonte: Febraban (11/12/2026)",
+      "falado": "Na véspera de Natal, as agências abrem só das nove às onze, no horário de Brasília. O último dia normal do ano é trinta de dezembro.",
+      "legenda": "Na véspera de Natal, as agências abrem só das 9h às 11h, no horário de Brasília. O último dia normal do ano é 30 de dezembro."
+    },
+    {
+      "kicker": "25/12, 31/12 e 1º/1",
+      "bigText": "Sem TED",
+      "label": "sem compensação; o Pix funciona 24 h",
+      "source": "fonte: Febraban (11/12/2026)",
+      "falado": "Nos dias vinte e cinco e trinta e um de dezembro e primeiro de janeiro, não há compensação bancária, nem TED. Só o Pix funciona normalmente.",
+      "legenda": "Nos dias 25 e 31 de dezembro e 1º de janeiro, não há compensação bancária, nem TED. Só o Pix funciona normalmente."
+    },
+    {
+      "kicker": "Vence num desses dias?",
+      "bigText": "Imposto",
+      "label": "pague antes, para evitar juros e multa",
+      "source": "fonte: Febraban (11/12/2026)",
+      "falado": "Imposto que vence nesses dias precisa ser pago antes, para evitar juros e multa. Já água, luz e telefone podem ser pagos no dia útil seguinte, sem acréscimo.",
+      "legenda": "Imposto que vence nesses dias precisa ser pago antes, para evitar juros e multa. Já água, luz e telefone podem ser pagos no dia útil seguinte, sem acréscimo."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem paga as contas",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e comenta: ainda tem conta para pagar este ano?",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e comenta: ainda tem conta para pagar este ano?"
+  }
+}
