@@ -1,0 +1,46 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Glitches de dinheiro",
+    "big": "3",
+    "sub": "glitches ainda sem correção",
+    "ask": "Já usou algum?",
+    "source": "fonte: GamesRadar+ (atualizado em 21/12/2026)",
+    "falado": "A Rockstar matou seu glitch de dinheiro. Você já achou outro?",
+    "legenda": "A Rockstar matou seu glitch de dinheiro. Você já achou outro?"
+  },
+  "cenas": [
+    {
+      "kicker": "Atualização de 8/12",
+      "bigText": "Corrigido",
+      "label": "o glitch original da bolsa de stash",
+      "source": "fonte: GamesRadar+ e Notebookcheck (16 e 21/12/2026)",
+      "falado": "A atualização de oito de dezembro tirou do jogo o glitch original da bolsa de stash, que dava dinheiro fácil.",
+      "legenda": "A atualização de 8 de dezembro tirou do jogo o glitch original da bolsa de stash, que dava dinheiro fácil."
+    },
+    {
+      "kicker": "Perto do Cottonmouth Lake",
+      "to": 3600,
+      "prefix": "$",
+      "label": "por leva de 3 pacotes vendida ao Tyrone",
+      "stamp": "RELATO, NÃO OFICIAL",
+      "source": "fonte: Notebookcheck, citando Reddit (16/12/2026)",
+      "falado": "Logo depois, jogadores relataram pacotes que reaparecem num carro velho perto do Cottonmouth Lake. Vender os três ao Tyrone rende até três mil e seiscentos dólares do jogo.",
+      "legenda": "Logo depois, jogadores relataram pacotes que reaparecem num carro velho perto do Cottonmouth Lake. Vender os 3 ao Tyrone rende até $3.600 do jogo."
+    },
+    {
+      "kicker": "Situação em 21/12",
+      "to": 3,
+      "label": "sem correção: 2 de stash, 1 de modo deus",
+      "source": "fonte: GamesRadar+ (atualizado em 21/12/2026)",
+      "falado": "Em vinte e um de dezembro, o GamesRadar contava três glitches ainda no jogo: dois de stash, um deles com escada, e um de modo deus. A próxima atualização pode tirar todos.",
+      "legenda": "Em 21 de dezembro, o GamesRadar contava 3 glitches ainda no jogo: 2 de stash, um deles com escada, e 1 de modo deus. A próxima atualização pode tirar todos."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: glitch ou jogo limpo?",
+    "falado": "Segue o perfil e comenta: você usa glitch ou joga limpo?",
+    "legenda": "Segue o perfil e comenta: você usa glitch ou joga limpo?"
+  }
+}
