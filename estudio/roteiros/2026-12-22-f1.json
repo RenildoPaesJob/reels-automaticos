@@ -1,0 +1,45 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Balanço oficial da F1 2026",
+    "big": "41 MI",
+    "sub": "de espectadores no Brasil",
+    "ask": "Você viu?",
+    "source": "fonte: Formula 1, balanço de 2026 (21/12/2026)",
+    "falado": "Você fez parte do recorde de quarenta e um milhões da F1?",
+    "legenda": "Você fez parte do recorde de 41 milhões da F1?"
+  },
+  "cenas": [
+    {
+      "kicker": "GP de São Paulo",
+      "to": 41,
+      "suffix": " mi",
+      "label": "de espectadores na TV no Brasil, recorde",
+      "source": "fonte: Formula 1, balanço de 2026 (21/12/2026)",
+      "falado": "O fim de semana do GP de São Paulo teve audiência recorde de quarenta e um milhões de espectadores no Brasil, segundo o balanço oficial da F1.",
+      "legenda": "O fim de semana do GP de São Paulo teve audiência recorde de 41 milhões de espectadores no Brasil, segundo o balanço oficial da F1."
+    },
+    {
+      "kicker": "Nos autódromos",
+      "bigText": "7,2 mi",
+      "label": "de pessoas em 2026: +6%, 1 GP a menos",
+      "source": "fonte: Formula 1, balanço de 2026 (21/12/2026)",
+      "falado": "Nos autódromos, foram sete vírgula dois milhões de pessoas, seis por cento a mais que em dois mil e vinte e cinco, mesmo com uma corrida a menos.",
+      "legenda": "Nos autódromos, foram 7,2 milhões de pessoas, 6% a mais que em 2025, mesmo com uma corrida a menos."
+    },
+    {
+      "kicker": "Maior público da história",
+      "bigText": "564 mil",
+      "label": "no GP da Inglaterra, no fim de semana",
+      "source": "fonte: Formula 1, balanço de 2026 (21/12/2026)",
+      "falado": "E o GP da Inglaterra levou quinhentas e sessenta e quatro mil pessoas no fim de semana. É o maior público já registrado num evento de F1.",
+      "legenda": "E o GP da Inglaterra levou 564 mil pessoas no fim de semana. É o maior público já registrado num evento de F1."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: viu o GP de SP?",
+    "falado": "Segue o perfil e comenta: você assistiu ao GP de São Paulo?",
+    "legenda": "Segue o perfil e comenta: você assistiu ao GP de São Paulo?"
+  }
+}
