@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Regra nova do Banco Central",
+    "big": "R$ 7 mil",
+    "sub": "limite do que chega à noite",
+    "ask": "Você recebe à noite?",
+    "source": "fonte: Resolução BCB nº 639 (18/12/2026)",
+    "falado": "Cuidado: Pix acima de sete mil recebido à noite vai travar.",
+    "legenda": "Cuidado: Pix acima de 7 mil recebido à noite vai travar."
+  },
+  "cenas": [
+    {
+      "kicker": "Das 20h às 6h e feriados",
+      "bigText": "R$ 7 mil",
+      "label": "pessoa física; o resto, no dia útil",
+      "source": "fonte: Resolução BCB nº 639, via Poder360 (21/12/2026)",
+      "falado": "O dinheiro que você receber das vinte às seis horas, no fim de semana ou no feriado, só pode ser usado até sete mil reais. O resto libera às seis da manhã do próximo dia útil.",
+      "legenda": "O dinheiro que você receber das 20h às 6h, no fim de semana ou no feriado, só pode ser usado até R$ 7 mil. O resto libera às 6h do próximo dia útil."
+    },
+    {
+      "kicker": "Exemplo prático",
+      "bigText": "R$ 8 mil",
+      "label": "de R$ 15 mil do sábado só na segunda",
+      "source": "fonte: Poder360 (21/12/2026); conta: 15 mil - 7 mil",
+      "falado": "Recebeu quinze mil reais no sábado? Usa sete mil no fim de semana. Os outros oito mil só às seis horas de segunda. O saldo que já estava na conta não entra no limite.",
+      "legenda": "Recebeu R$ 15 mil no sábado? Usa R$ 7 mil no fim de semana. Os outros R$ 8 mil só às 6h de segunda. O saldo que já estava na conta não entra no limite."
+    },
+    {
+      "kicker": "Quando começa",
+      "bigText": "1º/3/2027",
+      "label": "dá para pedir limite maior ao banco",
+      "source": "fonte: Resolução BCB nº 639; Poder360 e Diário de SP (21/12/2026)",
+      "falado": "A regra vale para todos os bancos a partir de primeiro de março de dois mil e vinte e sete. Quem precisa de mais pode pedir um limite maior ao banco, que analisa o risco de fraude.",
+      "legenda": "A regra vale para todos os bancos a partir de 1º de março de 2027. Quem precisa de mais pode pedir um limite maior ao banco, que analisa o risco de fraude."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem recebe à noite",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e comenta: essa regra te atrapalha?",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e comenta: essa regra te atrapalha?"
+  }
+}
