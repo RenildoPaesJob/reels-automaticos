@@ -1,0 +1,45 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Rockstar explica",
+    "big": "Pós-jogo",
+    "sub": "não existe depois do final",
+    "ask": "Você zerou?",
+    "source": "fonte: Rob Nelson (Rockstar) à VGC, via VICE (22/12/2026)",
+    "falado": "Você zerou GTA 6? A Rockstar explicou o final.",
+    "legenda": "Você zerou GTA 6? A Rockstar explicou o final."
+  },
+  "cenas": [
+    {
+      "kicker": "Rob Nelson, Rockstar",
+      "bigText": "Por quê?",
+      "label": "\"Por que ainda seriam criminosos?\"",
+      "source": "fonte: entrevista à VGC, via VICE (22/12/2026)",
+      "falado": "Rob Nelson, da Rockstar, disse que continuar a vida de crime de Jason e Lucia depois do final não fazia sentido. A pergunta dele foi: por que eles ainda seriam criminosos?",
+      "legenda": "Rob Nelson, da Rockstar, disse que continuar a vida de crime de Jason e Lucia depois do final não fazia sentido. A pergunta dele foi: por que eles ainda seriam criminosos?"
+    },
+    {
+      "kicker": "Depois dos créditos",
+      "bigText": "Volta",
+      "label": "para antes da missão final",
+      "source": "fonte: VICE (22/12/2026) e Kotaku, via Nacionale",
+      "falado": "Por isso, depois dos créditos o jogo te leva de volta para antes da última missão. Dá para explorar, fazer dinheiro, terminar missões paralelas e repetir o final para tentar outro desfecho.",
+      "legenda": "Por isso, depois dos créditos o jogo te leva de volta para antes da última missão. Dá para explorar, fazer dinheiro, terminar missões paralelas e repetir o final para tentar outro desfecho."
+    },
+    {
+      "kicker": "5 capítulos em janeiro?",
+      "bigText": "Boato",
+      "label": "a Rockstar não anunciou nada",
+      "stamp": "NÃO CONFIRMADO",
+      "source": "fonte: Nacionale (23/12/2026), citando Complex e PS LifeStyle",
+      "falado": "E os cinco capítulos novos em janeiro que estão circulando? É boato de rede social. A Rockstar não anunciou nenhuma expansão da história.",
+      "legenda": "E os 5 capítulos novos em janeiro que estão circulando? É boato de rede social. A Rockstar não anunciou nenhuma expansão da história."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: queria jogar após o final?",
+    "falado": "Segue o perfil e comenta: você queria jogar depois do final?",
+    "legenda": "Segue o perfil e comenta: você queria jogar depois do final?"
+  }
+}
