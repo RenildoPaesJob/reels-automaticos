@@ -1,0 +1,45 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Bortoleto defende",
+    "big": "F2 2022",
+    "sub": "campeão e sem vaga na F1",
+    "ask": "Lembra dele?",
+    "source": "fonte: RacingNews365 (23/12/2026)",
+    "falado": "Campeão da F2 em dois mil e vinte e dois e sem vaga na F1. Você lembra dele?",
+    "legenda": "Campeão da F2 em 2022 e sem vaga na F1. Você lembra dele?"
+  },
+  "cenas": [
+    {
+      "kicker": "Felipe Drugovich",
+      "bigText": "Reserva",
+      "label": "da Aston Martin desde o título",
+      "source": "fonte: RacingNews365 (23/12/2026)",
+      "falado": "É o Felipe Drugovich. No dia em que ganhou a F2, virou reserva da Aston Martin. Fez vários treinos livres, nunca ganhou vaga de titular e hoje corre na Fórmula E.",
+      "legenda": "É o Felipe Drugovich. No dia em que ganhou a F2, virou reserva da Aston Martin. Fez vários treinos livres, nunca ganhou vaga de titular e hoje corre na Fórmula E."
+    },
+    {
+      "kicker": "Palavra de Bortoleto",
+      "bigText": "O melhor",
+      "label": "estreante de treino livre, segundo ele",
+      "source": "fonte: Bortoleto à RacingNews365 (23/12/2026)",
+      "falado": "Bortoleto disse que o amigo é provavelmente o melhor estreante de treino livre que já existiu, e que todo campeão da F2 merece uma chance. Neste mês, Drugovich testou o carro da Cadillac em Abu Dhabi.",
+      "legenda": "Bortoleto disse que o amigo é provavelmente o melhor estreante de treino livre que já existiu, e que todo campeão da F2 merece uma chance. Neste mês, Drugovich testou o carro da Cadillac em Abu Dhabi."
+    },
+    {
+      "kicker": "Bortoleto em 2026",
+      "to": 15,
+      "suffix": " pts",
+      "label": "14º no Mundial, 1 à frente de Hülkenberg",
+      "source": "fonte: classificação final 2026 (Jolpica-F1)",
+      "falado": "E o próprio Bortoleto fechou dois mil e vinte e seis em décimo quarto, com quinze pontos, um a mais que o companheiro Hülkenberg.",
+      "legenda": "E o próprio Bortoleto fechou 2026 em 14º, com 15 pontos, um a mais que o companheiro Hülkenberg."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: Drugovich merece vaga?",
+    "falado": "Segue o perfil e comenta: Drugovich merece uma vaga na F1?",
+    "legenda": "Segue o perfil e comenta: Drugovich merece uma vaga na F1?"
+  }
+}
