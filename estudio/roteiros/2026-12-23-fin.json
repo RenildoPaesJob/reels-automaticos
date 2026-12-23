@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Lote residual do IR",
+    "big": "R$ 498 mi",
+    "sub": "de restituição no dia 30/12",
+    "ask": "Tem o seu?",
+    "source": "fonte: Receita Federal (18/12/2026)",
+    "falado": "Quatrocentos e noventa e oito milhões do Imposto de Renda caem dia trinta. Tem o seu?",
+    "legenda": "R$ 498 milhões do Imposto de Renda caem dia 30. Tem o seu?"
+  },
+  "cenas": [
+    {
+      "kicker": "Crédito em 30/12",
+      "to": 141594,
+      "label": "restituições no lote de dezembro",
+      "source": "fonte: Receita Federal (18/12/2026)",
+      "falado": "A Receita paga em trinta de dezembro cento e quarenta e um mil restituições. Entram declarações de dois mil e vinte e seis entregues fora do prazo ou que saíram da malha, e restos de anos anteriores.",
+      "legenda": "A Receita paga em 30 de dezembro 141 mil restituições. Entram declarações de 2026 entregues fora do prazo ou que saíram da malha, e restos de anos anteriores."
+    },
+    {
+      "kicker": "Furou a fila",
+      "to": 90968,
+      "label": "usaram a pré-preenchida ou o Pix",
+      "source": "fonte: Receita Federal (18/12/2026)",
+      "falado": "Depois de idosos, pessoas com deficiência e professores, noventa mil ganharam prioridade só por usar a declaração pré-preenchida ou pedir a restituição no Pix.",
+      "legenda": "Depois de idosos, pessoas com deficiência e professores, 90 mil ganharam prioridade só por usar a declaração pré-preenchida ou pedir a restituição no Pix."
+    },
+    {
+      "kicker": "Banco errado?",
+      "bigText": "1 ano",
+      "label": "para reagendar no Banco do Brasil",
+      "source": "fonte: Receita Federal (18/12/2026)",
+      "falado": "Consulte em Meu Imposto de Renda, no site da Receita. O dinheiro só cai na conta do titular. Se der erro, você tem até um ano para reagendar no Banco do Brasil.",
+      "legenda": "Consulte em Meu Imposto de Renda, no site da Receita. O dinheiro só cai na conta do titular. Se der erro, você tem até 1 ano para reagendar no Banco do Brasil."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem caiu na malha",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Salva e comenta: sua restituição já caiu?",
+    "legenda": "Conteúdo educativo, não é recomendação. Salva e comenta: sua restituição já caiu?"
+  }
+}
