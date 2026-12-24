@@ -1083,5 +1083,52 @@
     "post_id": "6b2baecd563ce827e756476f",
     "video": "videos/gta/2026-12-23-gta6-sem-pos-jogo.mp4",
     "aprendizado": "Retenção média de 11%: 3 cenas, 42 s; melhores posts foram 'perdeu algo' (nota 99) e novidade com pergunta ao jogador, piores foram recordes (receita, speedrun), então escolhida explicação oficial que afeta quem zerou + checagem de boato, gancho em pergunta 'Você zerou GTA 6?' (hookscore 83,2)."
+  },
+  {
+    "data": "2026-12-24",
+    "perfil": "fin",
+    "tema": "IPCA-15 de dezembro (IBGE, 23/12/2026): +0,67% no mês; tomate +16,52%, cebola +15,76%, batata-inglesa +11,81%, passagem aérea +12,47%, energia elétrica +1,39%; alimentos, transportes e habitação = 82% da alta; 5,08% em 2026, acima do teto de 4,5% (meta 3% ±1,5); R$ 100 -> R$ 105 na média",
+    "fontes": [
+      "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9260-indice-nacional-de-precos-ao-consumidor-amplo-15.html",
+      "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ipca-15-previa-da-inflacao-dezembro-2026/",
+      "https://trademap.com.br/noticias/news-8743030"
+    ],
+    "hashtags": "#reels #viral #financas #economia #dinheiro",
+    "horario": "2026-12-24T12:00:00-03:00",
+    "post_id": "6b2cfef7f4651c6202f2d383",
+    "video": "videos/fin/2026-12-24-ipca15-ceia.mp4",
+    "aprendizado": "Retenção média de 6% (<25%): vídeo de 38 s com 3 cenas e o número mais forte (+16,52% no tomate) no gancho; tema de conta prática no bolso, como os melhores (IPVA, LCI/LCA), evitando macro abstrato (pior: PIB do BC); hashtags #economia (12,9 mi posts) e #dinheiro (7,0 mi, presente no post de maior alcance)."
+  },
+  {
+    "data": "2026-12-24",
+    "perfil": "f1",
+    "tema": "Lista oficial de inscritos da FIA para 2027 (via RacingNews365, 23/12/2026): campeão Antonelli (442 pts em 2026) segue com o nº 12 em vez do 1; Norris devolve o 1 e volta ao 4; Alpine vira Gucci Racing Alpine F1 Team (22 pts e último em 2025 -> 89 pts e 6º em 2026, Jolpica-F1); Cadillac única das 11 equipes sem patrocinador no nome; abertura no Bahrein 12-14/3 (Sky Sports)",
+    "fontes": [
+      "https://racingnews365.com/f1-team-name-change-confirmed-by-official-fia-entry-list-for-2027",
+      "https://api.jolpi.ca/ergast/f1/2026/driverstandings.json",
+      "https://api.jolpi.ca/ergast/f1/2026/constructorstandings.json",
+      "https://www.skysports.com/f1/news/13621278/fernando-alonso-reveals-who-he-ranks-alongside-himself-among-f1s-top-four-drivers-following-2026-season"
+    ],
+    "hashtags": "#reels #viral #f1 #formula1 #racing",
+    "horario": "2026-12-24T19:00:00-03:00",
+    "post_id": "6b2cff02a67e7d5caa8a8a15",
+    "video": "videos/f1/2026-12-24-f1-numero-12.mp4",
+    "aprendizado": "Retenção média de 14% (<25%): 37 s em 3 cenas; gancho 'Pare tudo' no formato do 2º melhor (equipe chinesa) e tema de novidade oficial da temporada 2027, como o melhor (horários 2027), evitando bastidor de chefe de equipe (pior: Vasseur); CTA em pergunta direta, que gerou comentários no melhor post; hashtags #formula1 (9,9 mi) e #racing (23,8 mi)."
+  },
+  {
+    "data": "2026-12-24",
+    "perfil": "gta",
+    "tema": "Carta do ACEP (Colégio Americano de Médicos de Emergência, 38 mil membros, 15/12/2026) a Sam Houser pede à Rockstar: tirar missões que incentivam violência em hospitais, tornar hospitais áreas protegidas e apoiar publicamente os profissionais de saúde; pesquisa ACEP 2024: 91% dos médicos de emergência ou colegas ameaçados/atacados no último ano; Rockstar não respondeu até a reportagem da Fox 13 (23/12)",
+    "fontes": [
+      "https://www.acep.org/news/acep-newsroom-articles/12-15-26-acep-urges-removal-of-hospital-violence-from-grand-theft-auto-vi2",
+      "https://www.acep.org/siteassets/new-pdfs/gta-vi.pdf",
+      "https://www.fox13news.com/news/grand-theft-auto-vi-emergency-physicians-urge-rockstar-games-ban-hospital-violence",
+      "https://www.beckershospitalreview.com/workforce/emergency-physician-group-calls-on-rockstar-to-remove-hospital-violence-in-new-grand-theft-auto-game/"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "horario": "2026-12-24T20:00:00-03:00",
+    "post_id": "6b2cff0d19ced2050aae8844",
+    "video": "videos/gta/2026-12-24-gta6-medicos-hospital.mp4",
+    "aprendizado": "Retenção média de 11% (<25%): 42 s em 3 cenas; tema de polêmica/pedido de mudança no jogo, mais perto dos melhores (nota do Metacritic, vazamento do online) que dos piores (recordes de venda e speedrun); gancho curto 'Pare tudo: médicos querem mudar GTA 6.' (hookscore 83)."
   }
 ]
