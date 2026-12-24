@@ -1,0 +1,44 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Carta à Rockstar",
+    "big": "Hospitais",
+    "sub": "médicos querem proteger",
+    "ask": "Concorda?",
+    "source": "fonte: ACEP, carta de 15/12/2026",
+    "falado": "Pare tudo: médicos querem mudar GTA 6.",
+    "legenda": "Pare tudo: médicos querem mudar GTA 6."
+  },
+  "cenas": [
+    {
+      "kicker": "Médicos de emergência",
+      "bigText": "38 mil",
+      "label": "membros da ACEP, que mandou a carta",
+      "source": "fonte: ACEP, carta de 15/12/2026",
+      "falado": "O Colégio Americano de Médicos de Emergência, com trinta e oito mil membros, escreveu à Rockstar contra a violência num pronto-socorro de GTA 6.",
+      "legenda": "O Colégio Americano de Médicos de Emergência, com 38 mil membros, escreveu à Rockstar contra a violência num pronto-socorro de GTA 6."
+    },
+    {
+      "kicker": "O que eles pedem",
+      "bigText": "3 pedidos",
+      "label": "tirar missões e proteger hospitais",
+      "source": "fonte: ACEP, carta de 15/12/2026",
+      "falado": "São três pedidos: tirar missões que incentivam violência em hospitais, tornar hospitais áreas protegidas no jogo e apoiar publicamente os profissionais de saúde.",
+      "legenda": "São 3 pedidos: tirar missões que incentivam violência em hospitais, tornar hospitais áreas protegidas no jogo e apoiar publicamente os profissionais de saúde."
+    },
+    {
+      "kicker": "Pesquisa da ACEP",
+      "bigText": "91%",
+      "label": "viram ameaça ou ataque em 1 ano",
+      "source": "fonte: pesquisa ACEP 2024, citada na carta; Fox 13 (23/12)",
+      "falado": "Numa pesquisa da entidade, noventa e um por cento dos médicos disseram que eles ou um colega foram ameaçados ou atacados no último ano. Até agora, a Rockstar não respondeu.",
+      "legenda": "Numa pesquisa da entidade, 91% dos médicos disseram que eles ou um colega foram ameaçados ou atacados no último ano. Até agora, a Rockstar não respondeu."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: a Rockstar deve mudar?",
+    "falado": "Segue o perfil e comenta: a Rockstar deve mudar o jogo?",
+    "legenda": "Segue o perfil e comenta: a Rockstar deve mudar o jogo?"
+  }
+}

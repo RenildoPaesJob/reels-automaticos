@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Prévia da inflação",
+    "big": "+16,52%",
+    "sub": "no tomate em dezembro",
+    "ask": "Sentiu na ceia?",
+    "source": "fonte: IBGE, IPCA-15 (23/12/2026)",
+    "falado": "Pare tudo: o tomate subiu dezesseis por cento antes do Natal.",
+    "legenda": "Pare tudo: o tomate subiu 16% antes do Natal."
+  },
+  "cenas": [
+    {
+      "kicker": "Feira mais cara",
+      "bigText": "+15,76%",
+      "label": "cebola; a batata subiu 11,81%",
+      "source": "fonte: IBGE, IPCA-15 (23/12/2026)",
+      "falado": "A cebola subiu quinze vírgula sete por cento e a batata, onze vírgula oito. Alimentos, transportes e habitação foram oitenta e dois por cento da alta do mês.",
+      "legenda": "A cebola subiu 15,7% e a batata, 11,8%. Alimentos, transportes e habitação foram 82% da alta do mês."
+    },
+    {
+      "kicker": "Viagem de fim de ano",
+      "bigText": "+12,47%",
+      "label": "passagem aérea em dezembro",
+      "source": "fonte: IBGE, IPCA-15 (23/12/2026)",
+      "falado": "Quem vai viajar sentiu: a passagem aérea subiu doze e meio por cento. E a conta de luz, um vírgula quatro.",
+      "legenda": "Quem vai viajar sentiu: a passagem aérea subiu 12,5%. E a conta de luz, 1,4%."
+    },
+    {
+      "kicker": "Prévia de 2026",
+      "bigText": "5,08%",
+      "label": "acima do teto de 4,5% da meta",
+      "source": "fonte: IBGE (23/12/2026); meta de 3% ±1,5: BC",
+      "falado": "No ano, a prévia fechou em cinco vírgula zero oito por cento, acima do teto de quatro e meio. Na média, o que custava cem reais custa cento e cinco.",
+      "legenda": "No ano, a prévia fechou em 5,08%, acima do teto de 4,5%. Na média, o que custava R$ 100 custa R$ 105."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem faz a ceia",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Comenta: o que mais subiu na sua ceia?",
+    "legenda": "Conteúdo educativo, não é recomendação. Comenta: o que mais subiu na sua ceia?"
+  }
+}

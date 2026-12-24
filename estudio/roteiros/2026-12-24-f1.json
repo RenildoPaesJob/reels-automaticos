@@ -1,0 +1,45 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Lista oficial da FIA",
+    "big": "Nº 12",
+    "sub": "o campeão sem o número 1",
+    "ask": "Faria igual?",
+    "source": "fonte: lista de inscritos FIA 2027, via RacingNews365 (23/12/2026)",
+    "falado": "Pare tudo: o campeão da F1 não vai usar o número um em dois mil e vinte e sete.",
+    "legenda": "Pare tudo: o campeão da F1 não vai usar o número 1 em 2027."
+  },
+  "cenas": [
+    {
+      "kicker": "Antonelli campeão",
+      "to": 442,
+      "suffix": " pts",
+      "label": "no título de 2026; segue com o 12",
+      "source": "fonte: Jolpica-F1; RacingNews365 (23/12/2026)",
+      "falado": "Antonelli foi campeão com quatrocentos e quarenta e dois pontos, mas segue com o doze. E Norris devolve o número um e volta ao quatro.",
+      "legenda": "Antonelli foi campeão com 442 pontos, mas segue com o 12. E Norris devolve o número 1 e volta ao 4."
+    },
+    {
+      "kicker": "Alpine muda de nome",
+      "bigText": "22 → 89",
+      "label": "pontos de 2025 para 2026",
+      "source": "fonte: Jolpica-F1; RacingNews365 (23/12/2026)",
+      "falado": "A única mudança grande é de nome: a Alpine vira Gucci Racing Alpine. Ela foi de vinte e dois para oitenta e nove pontos, do último ao sexto lugar.",
+      "legenda": "A única mudança grande é de nome: a Alpine vira Gucci Racing Alpine. Ela foi de 22 para 89 pontos, do último ao 6º lugar."
+    },
+    {
+      "kicker": "11 equipes em 2027",
+      "bigText": "Cadillac",
+      "label": "única sem patrocinador no nome",
+      "source": "fonte: RacingNews365 (23/12); Sky Sports (Bahrein 12-14/3)",
+      "falado": "Das onze equipes, só a Cadillac não tem patrocinador no nome. A temporada começa no Bahrein, de doze a catorze de março.",
+      "legenda": "Das 11 equipes, só a Cadillac não tem patrocinador no nome. A temporada começa no Bahrein, de 12 a 14 de março."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: você usaria o 1?",
+    "falado": "Segue o perfil e comenta: se fosse campeão, você usaria o número um?",
+    "legenda": "Segue o perfil e comenta: se fosse campeão, você usaria o número 1?"
+  }
+}
