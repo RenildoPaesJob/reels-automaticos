@@ -1,0 +1,44 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Aviso de 22/12",
+    "big": "2.441",
+    "sub": "repositórios de GTA 6 derrubados",
+    "ask": "Exagero?",
+    "source": "fonte: GitHub, aviso DMCA da Take-Two (22/12/2026)",
+    "falado": "Pare tudo: dois mil quatrocentos e quarenta e um repositórios de GTA 6 sumiram.",
+    "legenda": "Pare tudo: 2.441 repositórios de GTA 6 sumiram."
+  },
+  "cenas": [
+    {
+      "kicker": "Port não oficial",
+      "bigText": "2.441",
+      "label": "repositórios na rede do Vodka",
+      "source": "fonte: GitHub, aviso DMCA da Take-Two (22/12/2026)",
+      "falado": "A Take-Two pediu ao GitHub para derrubar o Vodka, um port não oficial que rodava no PC uma versão de console vazada. Com as cópias, foram dois mil quatrocentos e quarenta e um repositórios.",
+      "legenda": "A Take-Two pediu ao GitHub para derrubar o Vodka, um port não oficial que rodava no PC uma versão de console vazada. Com as cópias, foram 2.441 repositórios."
+    },
+    {
+      "kicker": "No mesmo pedido",
+      "bigText": "8 projetos",
+      "label": "o Vodka e mais 7, com as cópias",
+      "source": "fonte: GitHub, aviso DMCA da Take-Two (22/12/2026)",
+      "falado": "No mesmo aviso, a Take-Two mirou oito projetos ligados a GTA 6 no PC, e disse que a investigação continua.",
+      "legenda": "No mesmo aviso, a Take-Two mirou 8 projetos ligados a GTA 6 no PC, e disse que a investigação continua."
+    },
+    {
+      "kicker": "Véspera de Natal",
+      "bigText": "Fim",
+      "label": "criador encerra o Vodka em 24/12",
+      "source": "fonte: Beebom e Notebookcheck (24/12/2026)",
+      "falado": "Na véspera de Natal, o criador anunciou o fim do Vodka. E a versão oficial de PC? A Rockstar ainda não confirmou data.",
+      "legenda": "Na véspera de Natal, o criador anunciou o fim do Vodka. E a versão oficial de PC? A Rockstar ainda não confirmou data."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: espera a versão de PC?",
+    "falado": "Segue o perfil e comenta: você espera a versão oficial de PC?",
+    "legenda": "Segue o perfil e comenta: você espera a versão oficial de PC?"
+  }
+}

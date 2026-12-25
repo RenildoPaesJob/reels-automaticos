@@ -1,0 +1,44 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Motores de 2030",
+    "big": "4 equipes",
+    "sub": "usam motor Mercedes hoje",
+    "ask": "Quem sai?",
+    "source": "fonte: RacingNews365 (24/12/2026)",
+    "falado": "Pare tudo: a Mercedes pode ter que largar duas equipes.",
+    "legenda": "Pare tudo: a Mercedes pode ter que largar 2 equipes."
+  },
+  "cenas": [
+    {
+      "kicker": "Proposta em debate",
+      "bigText": "Máximo 2",
+      "label": "equipes por fabricante de motor",
+      "source": "fonte: RacingNews365 (24/12); proposta, não aprovada",
+      "falado": "Para a volta dos motores V8 em dois mil e trinta, uma proposta em debate limita cada fabricante a duas equipes, contando a de fábrica. Ainda não foi aprovada.",
+      "legenda": "Para a volta dos motores V8 em 2030, uma proposta em debate limita cada fabricante a 2 equipes, contando a de fábrica. Ainda não foi aprovada."
+    },
+    {
+      "kicker": "Só a Mercedes sofre",
+      "bigText": "3 clientes",
+      "label": "McLaren, Williams e Alpine",
+      "source": "fonte: RacingNews365 (24/12/2026)",
+      "falado": "A Mercedes tem três clientes: McLaren, Williams e Alpine. Duas teriam que sair. Audi e Honda equipam uma equipe só, e a Ferrari fica só com a Haas quando a Cadillac fizer o próprio motor.",
+      "legenda": "A Mercedes tem 3 clientes: McLaren, Williams e Alpine. Duas teriam que sair. Audi e Honda equipam uma equipe só, e a Ferrari fica só com a Haas quando a Cadillac fizer o próprio motor."
+    },
+    {
+      "kicker": "Resposta da Mercedes",
+      "bigText": "Em aberto",
+      "label": "McLaren diz estar fechada com a Mercedes",
+      "source": "fonte: Bradley Lord e Zak Brown à RacingNews365",
+      "falado": "Zak Brown diz que a McLaren está fechada com a Mercedes. Bradley Lord, da Mercedes, não deu garantia: disse que é cedo para cravar algo para daqui a quatro anos.",
+      "legenda": "Zak Brown diz que a McLaren está fechada com a Mercedes. Bradley Lord, da Mercedes, não deu garantia: disse que é cedo para cravar algo para daqui a 4 anos."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: quem a Mercedes deve manter?",
+    "falado": "Segue o perfil e comenta: quem a Mercedes deve manter?",
+    "legenda": "Segue o perfil e comenta: quem a Mercedes deve manter?"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Decreto de 23/12",
+    "big": "10 dias",
+    "sub": "de licença-paternidade em 2027",
+    "ask": "Sabia disso?",
+    "source": "fonte: Decreto 13.213/2026 (Planalto)",
+    "falado": "Pare tudo: pai vai ganhar dez dias de licença.",
+    "legenda": "Pare tudo: pai vai ganhar 10 dias de licença."
+  },
+  "cenas": [
+    {
+      "kicker": "Hoje são 5 dias",
+      "bigText": "15 e 20",
+      "label": "dias em 2028 e em 2029",
+      "source": "fonte: Decreto 13.213/2026, art. 103-M",
+      "falado": "Hoje são cinco dias. A partir de primeiro de janeiro, dez. Em dois mil e vinte e oito, quinze. E em dois mil e vinte e nove, vinte dias.",
+      "legenda": "Hoje são 5 dias. A partir de 1º de janeiro, 10. Em 2028, 15. E em 2029, 20 dias."
+    },
+    {
+      "kicker": "Quem paga",
+      "bigText": "INSS",
+      "label": "na CLT a empresa paga e é reembolsada",
+      "source": "fonte: Decreto 13.213/2026; Agência Brasil (24/12)",
+      "falado": "Vira o salário-paternidade, da Previdência. Na CLT, a empresa paga e é reembolsada. MEI, doméstico, autônomo e desempregado que ainda é segurado recebem do INSS, sem carência.",
+      "legenda": "Vira o salário-paternidade, da Previdência. Na CLT, a empresa paga e é reembolsada. MEI, doméstico, autônomo e desempregado que ainda é segurado recebem do INSS, sem carência."
+    },
+    {
+      "kicker": "Exemplo na prática",
+      "bigText": "R$ 1.000",
+      "label": "salário de R$ 3 mil, 10 dias",
+      "source": "conta: R$ 3.000 ÷ 30 × 10 (exemplo, CLT)",
+      "falado": "Exemplo: quem ganha três mil por mês recebe o salário integral dos dez dias, mil reais. Pede no Meu INSS ou no cento e trinta e cinco, com a certidão de nascimento.",
+      "legenda": "Exemplo: quem ganha R$ 3 mil por mês recebe o salário integral dos 10 dias, R$ 1.000. Pede no Meu INSS ou no 135, com a certidão de nascimento."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pro futuro papai",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Comenta: dez dias é suficiente?",
+    "legenda": "Conteúdo educativo, não é recomendação. Comenta: 10 dias é suficiente?"
+  }
+}
