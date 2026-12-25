@@ -1130,5 +1130,48 @@
     "post_id": "6b2cff0d19ced2050aae8844",
     "video": "videos/gta/2026-12-24-gta6-medicos-hospital.mp4",
     "aprendizado": "Retenção média de 11% (<25%): 42 s em 3 cenas; tema de polêmica/pedido de mudança no jogo, mais perto dos melhores (nota do Metacritic, vazamento do online) que dos piores (recordes de venda e speedrun); gancho curto 'Pare tudo: médicos querem mudar GTA 6.' (hookscore 83)."
+  },
+  {
+    "data": "2026-12-25",
+    "perfil": "fin",
+    "tema": "Decreto 13.213 (23/12/2026, regulamenta a Lei 15.371/2026): licença-paternidade de 5 para 10 dias a partir de 1º/1/2027, 15 em 2028 e 20 em 2029 (art. 103-M); salário-paternidade pela Previdência: CLT paga pela empresa com reembolso, demais categorias (MEI, doméstico, autônomo, desempregado com qualidade de segurado) pelo INSS, sem carência; pedido no Meu INSS ou 135 com certidão; exemplo: salário R$ 3.000 -> R$ 1.000 pelos 10 dias",
+    "fontes": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13213.htm",
+      "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade",
+      "https://soubrasilia.com/salario-paternidade-decreto-13213-10-dias-quem-recebe/"
+    ],
+    "hashtags": "#reels #viral #financas #inss #paternidade",
+    "horario": "2026-12-25T12:00:00-03:00",
+    "post_id": "6b2e52b06a8dfd2bf7be932f",
+    "video": "videos/fin/2026-12-25-licenca-paternidade.mp4",
+    "aprendizado": "Retenção média abaixo de 25% nos 3 perfis (fin 7%, f1 13%, gta 11%): vídeo curto de 3 cenas (~40 s) e número mais forte no gancho. Os melhores de finanças foram regra nova com data/conta prática no bolso (IPVA, IR em LCI); os piores, macro (PIB do BC, IFIX). Escolhido tema prático de regra nova com exemplo em reais."
+  },
+  {
+    "data": "2026-12-25",
+    "perfil": "f1",
+    "tema": "Proposta em debate para os motores V8 de 2030 limitaria cada fabricante a 2 equipes (incluindo a de fábrica); Mercedes HPP equipa 4 (Mercedes, McLaren, Williams, Alpine) e teria de largar 2 clientes; Audi e Honda equipam 1 equipe; Ferrari fica só com a Haas quando a Cadillac fizer motor próprio; Zak Brown: McLaren 'all in' na Mercedes; Bradley Lord sem garantia (RacingNews365, 24/12/2026). Não aprovada.",
+    "fontes": [
+      "https://racingnews365.com/mclaren-receive-huge-mercedes-boost-over-possible-thorny-f1-decision"
+    ],
+    "hashtags": "#reels #viral #f1 #formula1 #mercedes",
+    "horario": "2026-12-25T19:00:00-03:00",
+    "post_id": "6b2e52ba9150bd720a372764",
+    "video": "videos/f1/2026-12-25-motores-mercedes-2030.mp4",
+    "aprendizado": "Retenção média abaixo de 25% nos 3 perfis (fin 7%, f1 13%, gta 11%): vídeo curto de 3 cenas (~40 s) e número mais forte no gancho. Melhores de F1: bastidores de equipes/negócio (equipe chinesa, Mercedes campeã); piores: evento e saída de chefe. Escolhido bastidor de regra/negócio com a Mercedes; hashtag #mercedes repetida do post de maior alcance."
+  },
+  {
+    "data": "2026-12-25",
+    "perfil": "gta",
+    "tema": "Aviso DMCA da Take-Two ao GitHub (22/12/2026): o port não oficial Vodka (rodava no PC build de console vazada) teve a rede de 2.441 repositórios derrubada; o mesmo aviso mirou 8 projetos; em 24/12 o criador (SKUZA) anunciou o fim do Vodka; Rockstar não confirmou data da versão oficial de PC",
+    "fontes": [
+      "https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md",
+      "https://beebom.com/gta-6-unofficial-vodka-pc-port-taken-down/",
+      "https://www.notebookcheck.net/Take-Two-DMCAs-popular-Vodka-GTA-6-PC-port-and-2-441-GitHub-repos-in-new-takedown.1486542.0.html"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "horario": "2026-12-25T20:00:00-03:00",
+    "post_id": "6b2e52c03b7750b7ea85befa",
+    "video": "videos/gta/2026-12-25-take-two-derruba-vodka.mp4",
+    "aprendizado": "Retenção média abaixo de 25% nos 3 perfis (fin 7%, f1 13%, gta 11%): vídeo curto de 3 cenas (~40 s) e número mais forte no gancho. Melhores de GTA: polêmica/notícia com número no gancho (nota 99 caiu, IA); o DMCA anterior (20/12) teve 113 views. Escolhida nova ação da Take-Two com o número 2.441 no gancho."
   }
 ]
