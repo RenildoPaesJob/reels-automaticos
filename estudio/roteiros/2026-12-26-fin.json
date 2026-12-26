@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Decreto de 23/12",
+    "big": "R$ 1.743",
+    "sub": "o salário mínimo de 2027",
+    "ask": "Já sabia?",
+    "source": "fonte: Decreto 13.219/2026 (Planalto)",
+    "falado": "Pare tudo: o salário mínimo agora tem dois valores por hora.",
+    "legenda": "Pare tudo: o salário mínimo agora tem dois valores por hora."
+  },
+  "cenas": [
+    {
+      "kicker": "A partir de 1º/1",
+      "bigText": "R$ 8,30",
+      "label": "por hora; R$ 58,10 por dia",
+      "source": "fonte: Decreto 13.219/2026, art. 1º (divisor 210)",
+      "falado": "Em janeiro, o mínimo vai a mil setecentos e quarenta e três. Dá cinquenta e oito e dez por dia e oito e trinta por hora.",
+      "legenda": "Em janeiro, o mínimo vai a R$ 1.743. Dá R$ 58,10 por dia e R$ 8,30 por hora."
+    },
+    {
+      "kicker": "A partir de 16/12/2027",
+      "bigText": "R$ 8,72",
+      "label": "por hora, com divisor 200",
+      "source": "fonte: Decreto 13.219/2026; UOL (24/12/2026)",
+      "falado": "Em dezesseis de dezembro de dois mil e vinte e sete, a hora sobe para oito e setenta e dois, com o fim da escala seis por um.",
+      "legenda": "Em 16 de dezembro de 2027, a hora sobe para R$ 8,72, com o fim da escala 6x1."
+    },
+    {
+      "kicker": "Também sobe",
+      "bigText": "+R$ 122",
+      "label": "piso do INSS, BPC e seguro-desemprego",
+      "source": "fonte: Decreto 13.219/2026; UOL (24/12/2026)",
+      "falado": "São cento e vinte e dois reais a mais. O piso do INSS, o BPC e o seguro-desemprego mínimo sobem junto. No salário, aparece em fevereiro.",
+      "legenda": "São R$ 122 a mais. O piso do INSS, o BPC e o seguro-desemprego mínimo sobem junto. No salário, aparece em fevereiro."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem ganha o mínimo",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Você recebe por hora ou por mês?",
+    "legenda": "Conteúdo educativo, não é recomendação. Você recebe por hora ou por mês?"
+  }
+}

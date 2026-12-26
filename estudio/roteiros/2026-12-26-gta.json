@@ -1,0 +1,45 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Vídeos virais de Natal",
+    "big": "Neve?",
+    "sub": "em Vice City, no GTA 6",
+    "ask": "Caiu nessa?",
+    "source": "fonte: VICE (20/12/2026)",
+    "falado": "Pare tudo: a neve de GTA 6 não é da Rockstar.",
+    "legenda": "Pare tudo: a neve de GTA 6 não é da Rockstar."
+  },
+  "cenas": [
+    {
+      "kicker": "Não está no jogo",
+      "bigText": "Mod",
+      "label": "arquivos de neve ativados por fãs",
+      "source": "fonte: VICE (20/12/2026); ScreenRant (24/12/2026)",
+      "falado": "Não está nevando no GTA 6. Os vídeos usam mods que ligam arquivos de neve escondidos no jogo, ainda incompletos.",
+      "legenda": "Não está nevando no GTA 6. Os vídeos usam mods que ligam arquivos de neve escondidos no jogo, ainda incompletos."
+    },
+    {
+      "kicker": "Neve de verdade",
+      "bigText": "Até 6/1",
+      "label": "só no GTA Online, o do GTA 5",
+      "source": "fonte: ScreenRant (24/12/2026)",
+      "falado": "Neve oficial, só no GTA Online, o do GTA 5, até seis de janeiro. A Rockstar não confirmou neve no GTA 6.",
+      "legenda": "Neve oficial, só no GTA Online, o do GTA 5, até 6 de janeiro. A Rockstar não confirmou neve no GTA 6."
+    },
+    {
+      "kicker": "Miami, 19/1/1977",
+      "bigText": "50 anos",
+      "label": "da única neve de Miami, em 19/1",
+      "source": "fonte: ScreenRant (24/12/2026), citando Miami Beach",
+      "stamp": "EVENTO NÃO CONFIRMADO",
+      "falado": "E tem fã torcendo por dezenove de janeiro: faz cinquenta anos da única neve registrada em Miami. Mas é só torcida, nada confirmado.",
+      "legenda": "E tem fã torcendo por 19 de janeiro: faz 50 anos da única neve registrada em Miami. Mas é só torcida, nada confirmado."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: quer neve em Vice City?",
+    "falado": "Segue o perfil e comenta: você quer neve em Vice City?",
+    "legenda": "Segue o perfil e comenta: você quer neve em Vice City?"
+  }
+}

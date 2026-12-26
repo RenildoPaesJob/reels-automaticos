@@ -1,0 +1,44 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Lista da FIA para 2027",
+    "big": "Nº 50",
+    "sub": "Rafael Câmara, titular da Haas",
+    "ask": "Lembra dele?",
+    "source": "fonte: FIA, inscritos 2027 (via Bahia Notícias, 25/12)",
+    "falado": "Pare tudo: ele largou a liderança da F2 pela F1. Lembra dele?",
+    "legenda": "Pare tudo: ele largou a liderança da F2 pela F1. Lembra dele?"
+  },
+  "cenas": [
+    {
+      "kicker": "Novembro de 2026",
+      "bigText": "7 pontos",
+      "label": "de vantagem na F2 quando saiu",
+      "source": "fonte: Motorsport.com (22/11/2026)",
+      "falado": "Em novembro, o pernambucano Rafael Câmara liderava a Fórmula 2 por sete pontos. A Haas o manteve na F1, e o título da F2 foi para Alex Dunne.",
+      "legenda": "Em novembro, o pernambucano Rafael Câmara liderava a Fórmula 2 por 7 pontos. A Haas o manteve na F1, e o título da F2 foi para Alex Dunne."
+    },
+    {
+      "kicker": "4 GPs em 2026",
+      "bigText": "15º",
+      "label": "melhor resultado, em Abu Dhabi",
+      "source": "fonte: formula1.com, resultados 2026",
+      "falado": "Estreou em Interlagos, em vigésimo. Depois, dois décimos sextos e um décimo quinto lugar em Abu Dhabi.",
+      "legenda": "Estreou em Interlagos, em 20º. Depois, dois 16º lugares e um 15º em Abu Dhabi."
+    },
+    {
+      "kicker": "Temporada 2027",
+      "bigText": "Nº 50",
+      "label": "ao lado de Oliver Bearman, o nº 87",
+      "source": "fonte: FIA, inscritos 2027 (via Bahia Notícias, 25/12)",
+      "falado": "Em dois mil e vinte e sete, faz a temporada inteira com o número cinquenta. E o Brasil terá dois titulares, com Bortoleto na Audi.",
+      "legenda": "Em 2027, faz a temporada inteira com o número 50. E o Brasil terá dois titulares, com Bortoleto na Audi."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: ele pontua em 2027?",
+    "falado": "Segue o perfil e comenta: o Câmara pontua em dois mil e vinte e sete?",
+    "legenda": "Segue o perfil e comenta: o Câmara pontua em 2027?"
+  }
+}
