@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "INSS a partir de 1º/1",
+    "big": "94 e 104",
+    "sub": "pontos para se aposentar",
+    "ask": "Já sabia?",
+    "source": "fonte: EC 103/2019; IstoÉ Dinheiro (27/12/2026)",
+    "falado": "Pare tudo: aposentadoria fica mais difícil em dois mil e vinte e sete.",
+    "legenda": "Pare tudo: aposentadoria fica mais difícil em 2027."
+  },
+  "cenas": [
+    {
+      "kicker": "Regra de pontos",
+      "bigText": "+1 ponto",
+      "label": "mulheres 94, homens 104",
+      "source": "fonte: EC 103/2019; IstoÉ Dinheiro (27/12/2026)",
+      "falado": "Idade mais tempo de contribuição: a partir de janeiro, a mulher precisa de noventa e quatro pontos e o homem, de cento e quatro.",
+      "legenda": "Idade + tempo de contribuição: a partir de janeiro, a mulher precisa de 94 pontos e o homem, de 104."
+    },
+    {
+      "kicker": "Idade progressiva",
+      "bigText": "60 e 65",
+      "label": "anos, mais 6 meses que em 2026",
+      "source": "fonte: EC 103/2019; IstoÉ Dinheiro (27/12/2026)",
+      "falado": "Na outra regra, a idade mínima sobe seis meses: sessenta anos para mulheres e sessenta e cinco para homens.",
+      "legenda": "Na outra regra, a idade mínima sobe 6 meses: 60 anos para mulheres e 65 para homens."
+    },
+    {
+      "kicker": "Fechou até 31/12?",
+      "bigText": "Direito",
+      "label": "vale a regra de 2026 depois",
+      "source": "fonte: IstoÉ Dinheiro (27/12/2026)",
+      "falado": "Quem cumprir tudo até trinta e um de dezembro mantém a regra de dois mil e vinte e seis, mesmo pedindo depois. Simule no Meu INSS.",
+      "legenda": "Quem cumprir tudo até 31 de dezembro mantém a regra de 2026, mesmo pedindo depois. Simule no Meu INSS."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem vai se aposentar",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Quantos pontos você já tem?",
+    "legenda": "Conteúdo educativo, não é recomendação. Quantos pontos você já tem?"
+  }
+}

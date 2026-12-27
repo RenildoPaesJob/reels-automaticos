@@ -1,0 +1,45 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Pedido de marca",
+    "big": "SixM",
+    "sub": "registrado pela Take-Two",
+    "ask": "RP no GTA 6?",
+    "source": "fonte: UK IPO, marca UK00004492441",
+    "falado": "Pare tudo: a Take-Two registrou SixM.",
+    "legenda": "Pare tudo: a Take-Two registrou SixM."
+  },
+  "cenas": [
+    {
+      "kicker": "Registro no Reino Unido",
+      "bigText": "21/12",
+      "label": "pedido de marca SixM, em análise",
+      "source": "fonte: UK IPO, marca UK00004492441",
+      "falado": "Em vinte e um de dezembro, a Take-Two pediu a marca SixM no Reino Unido. O pedido ainda está em análise.",
+      "legenda": "Em 21 de dezembro, a Take-Two pediu a marca SixM no Reino Unido. O pedido ainda está em análise."
+    },
+    {
+      "kicker": "O que diz o pedido",
+      "bigText": "Servidores",
+      "label": "software para jogos online e mods",
+      "source": "fonte: UK IPO, marca UK00004492441 (classes 9 e 42)",
+      "falado": "O texto fala em software para administrar jogos online, hospedar servidores dedicados e rodar mods multiplayer.",
+      "legenda": "O texto fala em software para administrar jogos online, hospedar servidores dedicados e rodar mods multiplayer."
+    },
+    {
+      "kicker": "Por que importa",
+      "bigText": "FiveM",
+      "label": "RP do GTA 5; equipe comprada em 2023",
+      "source": "fonte: GamesRadar+ (26/12/2026)",
+      "stamp": "NADA ANUNCIADO",
+      "falado": "O nome lembra o FiveM, a plataforma de RP do GTA 5. A Rockstar comprou a equipe por trás dele em dois mil e vinte e três. Mas nada foi anunciado.",
+      "legenda": "O nome lembra o FiveM, a plataforma de RP do GTA 5. A Rockstar comprou a equipe por trás dele em 2023. Mas nada foi anunciado."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: você jogaria RP no GTA 6?",
+    "falado": "Segue o perfil e comenta: você jogaria RP no GTA 6?",
+    "legenda": "Segue o perfil e comenta: você jogaria RP no GTA 6?"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "McLaren, desde 2023",
+    "big": "93 GPs",
+    "sub": "e faltam 7 para os 100",
+    "ask": "Lembra da estreia?",
+    "source": "fonte: Jolpica-F1 (dados até Abu Dhabi 2026)",
+    "falado": "Pare tudo: Piastri vai chegar a cem GPs.",
+    "legenda": "Pare tudo: Piastri vai chegar a 100 GPs."
+  },
+  "cenas": [
+    {
+      "kicker": "Em 4 temporadas",
+      "bigText": "9 vitórias",
+      "label": "e 31 pódios na carreira",
+      "source": "fonte: Jolpica-F1; Speedcafe (26/12/2026)",
+      "falado": "Em quatro temporadas, Oscar Piastri somou nove vitórias e trinta e um pódios, sete das vitórias em dois mil e vinte e cinco.",
+      "legenda": "Em 4 temporadas, Oscar Piastri somou 9 vitórias e 31 pódios, 7 das vitórias em 2025."
+    },
+    {
+      "kicker": "Temporada 2026",
+      "bigText": "0 vitória",
+      "label": "7º lugar, com 200 pontos",
+      "source": "fonte: Jolpica-F1 (classificação 2026)",
+      "falado": "Mas dois mil e vinte e seis passou em branco: nenhuma vitória, sétimo lugar com duzentos pontos.",
+      "legenda": "Mas 2026 passou em branco: nenhuma vitória, 7º lugar com 200 pontos."
+    },
+    {
+      "kicker": "Conta simples",
+      "bigText": "7º GP",
+      "label": "de 2027 seria o de número 100",
+      "source": "fonte: Jolpica-F1 (93 largadas)",
+      "stamp": "SE LARGAR EM TODAS",
+      "falado": "Com noventa e três largadas, o centésimo GP chega na sétima corrida de dois mil e vinte e sete, se ele largar em todas.",
+      "legenda": "Com 93 largadas, o 100º GP chega na 7ª corrida de 2027, se ele largar em todas."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: Piastri volta a vencer?",
+    "falado": "Segue o perfil e comenta: o Piastri volta a vencer em dois mil e vinte e sete?",
+    "legenda": "Segue o perfil e comenta: o Piastri volta a vencer em 2027?"
+  }
+}
