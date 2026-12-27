@@ -1217,5 +1217,47 @@
     "post_id": "6b2fa37373b72b98a4151dba",
     "video": "videos/gta/2026-12-26-neve-gta6-mod.mp4",
     "aprendizado": "Retenção média de 9%: vídeo de 34,5 s e 3 cenas; tema do tipo 'o que tem ou não tem no jogo', perto do melhor post (glitch removido); evitado o tipo pior (final/história); gancho 'Pare tudo:' com negação (nota 83)."
+  },
+  {
+    "data": "2026-12-27",
+    "perfil": "fin",
+    "tema": "Aposentadoria INSS em 2027 (regras de transição da EC 103/2019): regra de pontos sobe para 94 (mulheres) e 104 (homens); idade progressiva sobe 6 meses, para 60 e 65 anos; contribuição mínima 30/35 anos; quem cumprir os requisitos até 31/12/2026 mantém o direito adquirido; simular no Meu INSS",
+    "fontes": [
+      "https://istoedinheiro.com.br/aposentadoria-inss-2027-idade-minima-pontos",
+      "Emenda Constitucional 103/2019"
+    ],
+    "hashtags": "#reels #viral #financas #aposentadoria #inss",
+    "horario": "2026-12-27T12:00:00-03:00",
+    "post_id": "6b30f2b0e1a66c0620b788ba",
+    "video": "videos/fin/2026-12-27-aposentadoria-2027.mp4",
+    "aprendizado": "Retenção média de 7% (<25%): vídeo curto de 3 cenas (35 s) com o número forte (94 e 104) no gancho; tema de 'regra/data que muda no bolso', o tipo dos melhores posts (IPVA, IR de LCI/LCA), em vez de macroeconomia (PIB, IFIX), o tipo dos piores."
+  },
+  {
+    "data": "2026-12-27",
+    "perfil": "f1",
+    "tema": "Oscar Piastri a 7 largadas dos 100 GPs: 93 largadas pela McLaren desde 2023, 9 vitórias (7 em 2025) e 31 pódios; 2026 sem vitória, 7º com 200 pts; 100º GP seria a 7ª corrida de 2027 se largar em todas (Jolpica-F1; Speedcafe 26/12/2026)",
+    "fontes": [
+      "https://api.jolpi.ca/ergast/f1/drivers/piastri/results.json",
+      "https://speedcafe.com/f1-news-2026-oscar-piastri-season-review-exclusive-interview-comments-highlights-summer-grill/"
+    ],
+    "hashtags": "#reels #viral #f1 #formula1 #mclaren",
+    "horario": "2026-12-27T19:00:00-03:00",
+    "post_id": "6b30f2bee1a66c0620b78cd6",
+    "video": "videos/f1/2026-12-27-piastri-100-gps.mp4",
+    "aprendizado": "Retenção média de 15% (<25%): 3 cenas e 34 s, número forte (93 GPs) no gancho; melhores posts eram sobre um piloto específico e seu futuro (Drugovich), então foco num piloto com contagem regressiva; CTA de pergunta direta mantido."
+  },
+  {
+    "data": "2026-12-27",
+    "perfil": "gta",
+    "tema": "Take-Two pede a marca SixM no Reino Unido (UK IPO UK00004492441, depósito 21/12/2026, em análise): software para administrar jogos online, hospedar servidores dedicados e rodar mods multiplayer; nome lembra o FiveM (RP do GTA 5), cuja equipe (Cfx.re) a Rockstar comprou em 2023; nada anunciado sobre RP/online do GTA 6 (GamesRadar+ 26/12)",
+    "fontes": [
+      "https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00004492441",
+      "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm/"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "horario": "2026-12-27T20:00:00-03:00",
+    "post_id": "6b30f2cbe1a66c0620b78e8f",
+    "video": "videos/gta/2026-12-27-take-two-sixm.mp4",
+    "aprendizado": "Retenção média de 9% (<25%): 3 cenas e 35 s; melhores posts tratavam de algo que afeta o jogador (glitch removido, nota no Metacritic) e os piores de explicação/recorde, então tema sobre o futuro do online/RP, com fonte primária (registro oficial)."
   }
 ]
