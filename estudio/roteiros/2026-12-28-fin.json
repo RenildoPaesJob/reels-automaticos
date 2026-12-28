@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Bolsa Família em 2027",
+    "big": "4 dias",
+    "sub": "em vez de 10 dias úteis",
+    "ask": "Qual o seu NIS?",
+    "source": "fonte: MDS, Portaria nº 1.243 (22/12/2026)",
+    "falado": "Pare tudo: o Bolsa Família muda de calendário em dois mil e vinte e sete.",
+    "legenda": "Pare tudo: o Bolsa Família muda de calendário em 2027."
+  },
+  "cenas": [
+    {
+      "kicker": "A partir de março",
+      "bigText": "10 → 4",
+      "label": "dias úteis seguidos de pagamento",
+      "source": "fonte: MDS (23/12/2026)",
+      "falado": "A partir de março, os pagamentos saem em quatro dias úteis seguidos, e não mais em dez, a partir da terceira semana do mês.",
+      "legenda": "A partir de março, os pagamentos saem em 4 dias úteis seguidos, e não mais em 10, a partir da 3ª semana do mês."
+    },
+    {
+      "kicker": "Pelo final do NIS",
+      "bigText": "1-2 | 3-5",
+      "label": "6 a 8 no 3º dia; 9 e 0 no 4º",
+      "source": "fonte: MDS, Portaria nº 1.243/2026",
+      "falado": "No primeiro dia, NIS final um e dois. No segundo, três a cinco. No terceiro, seis a oito. No quarto, nove e zero.",
+      "legenda": "No 1º dia, NIS final 1 e 2. No 2º, 3 a 5. No 3º, 6 a 8. No 4º, 9 e 0."
+    },
+    {
+      "kicker": "Janeiro e fevereiro",
+      "bigText": "Transição",
+      "label": "veja o calendário oficial do MDS",
+      "source": "fonte: MDS (23/12/2026)",
+      "falado": "Janeiro e fevereiro são meses de transição, com datas próprias. Confira o calendário oficial do MDS.",
+      "legenda": "Janeiro e fevereiro são meses de transição, com datas próprias. Confira o calendário oficial do MDS."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem recebe",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Qual é o final do seu NIS?",
+    "legenda": "Conteúdo educativo, não é recomendação. Qual é o final do seu NIS?"
+  }
+}

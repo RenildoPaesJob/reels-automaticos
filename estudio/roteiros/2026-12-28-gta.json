@@ -1,0 +1,45 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Achado nos arquivos",
+    "big": "Vinheta",
+    "sub": "opção escondida no GTA 6",
+    "ask": "Você viu?",
+    "source": "fonte: datamine de Tex2 (26/12/2026), via VICE",
+    "falado": "A Rockstar escondeu uma opção no GTA 6. Você viu?",
+    "legenda": "A Rockstar escondeu uma opção no GTA 6. Você viu?"
+  },
+  "cenas": [
+    {
+      "kicker": "Datamine de 26/12",
+      "bigText": "Reduzir",
+      "label": "opção \"Reduce Vignetting\" nos arquivos",
+      "source": "fonte: Tex2 no X (26/12/2026), via VICE",
+      "falado": "Em vinte e seis de dezembro, o dataminer Tex2 achou nos arquivos a opção Reduzir Vinheta, que suaviza as bordas escuras da tela.",
+      "legenda": "Em 26 de dezembro, o dataminer Tex2 achou nos arquivos a opção Reduzir Vinheta, que suaviza as bordas escuras da tela."
+    },
+    {
+      "kicker": "O detalhe",
+      "bigText": "Oculta",
+      "label": "Rockstar pode ligar pelo servidor",
+      "source": "fonte: Tex2 no X (26/12/2026), via VICE",
+      "falado": "Ela está escondida do menu, mas, segundo o Tex2, a Rockstar pode ativar a opção pelo servidor.",
+      "legenda": "Ela está escondida do menu, mas, segundo o Tex2, a Rockstar pode ativar a opção pelo servidor."
+    },
+    {
+      "kicker": "Mas atenção",
+      "bigText": "Só reduz",
+      "label": "não desliga o efeito de vez",
+      "source": "fonte: VICE (26/12/2026)",
+      "stamp": "NÃO ANUNCIADO",
+      "falado": "Pela descrição, ela só reduz o efeito, não desliga. E a Rockstar ainda não anunciou nada.",
+      "legenda": "Pela descrição, ela só reduz o efeito, não desliga. E a Rockstar ainda não anunciou nada."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: a vinheta te incomoda?",
+    "falado": "Segue o perfil e comenta: a vinheta do GTA 6 te incomoda?",
+    "legenda": "Segue o perfil e comenta: a vinheta do GTA 6 te incomoda?"
+  }
+}

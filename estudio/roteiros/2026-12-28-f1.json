@@ -1,0 +1,44 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Entrevista ao Blick",
+    "big": "80 kg",
+    "sub": "com capacete, hoje",
+    "ask": "Meta: 78 kg",
+    "source": "fonte: Blick (27/12/2026), entrevista de Verstappen",
+    "falado": "Pare tudo: Verstappen quer perder dois quilos.",
+    "legenda": "Pare tudo: Verstappen quer perder 2 quilos."
+  },
+  "cenas": [
+    {
+      "kicker": "O problema para 2027",
+      "bigText": "-2 kg",
+      "label": "\"cada grama conta\", diz Max",
+      "source": "fonte: Blick (27/12/2026)",
+      "falado": "Ao jornal suíço Blick, Verstappen disse que pesa oitenta quilos com capacete. O ideal seriam setenta e oito. Cada grama conta.",
+      "legenda": "Ao jornal suíço Blick, Verstappen disse que pesa 80 kg com capacete. O ideal seriam 78. Cada grama conta."
+    },
+    {
+      "kicker": "Regra da FIA",
+      "bigText": "82 kg",
+      "label": "piloto + equipamento + lastro",
+      "source": "fonte: FIA, Regulamento Técnico 2026, art. C4.5.2",
+      "falado": "Pela regra da FIA, a massa do piloto com equipamento, mais o lastro, não pode ficar abaixo de oitenta e dois quilos.",
+      "legenda": "Pela regra da FIA, a massa do piloto com equipamento, mais o lastro, não pode ficar abaixo de 82 kg."
+    },
+    {
+      "kicker": "Outra meta",
+      "bigText": "76 x 91",
+      "label": "vitórias: Max x Schumacher",
+      "source": "fonte: Jolpica-F1 (até Abu Dhabi 2026); Blick",
+      "falado": "Ele tem setenta e seis vitórias, quinze a menos que as noventa e uma de Schumacher. Max diz que é possível em quatro anos.",
+      "legenda": "Ele tem 76 vitórias, 15 a menos que as 91 de Schumacher. Max diz que é possível em 4 anos."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: Max passa Schumacher?",
+    "falado": "Segue o perfil e comenta: o Max passa o Schumacher?",
+    "legenda": "Segue o perfil e comenta: o Max passa o Schumacher?"
+  }
+}
