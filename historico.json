@@ -1259,5 +1259,51 @@
     "post_id": "6b30f2cbe1a66c0620b78e8f",
     "video": "videos/gta/2026-12-27-take-two-sixm.mp4",
     "aprendizado": "Retenção média de 9% (<25%): 3 cenas e 35 s; melhores posts tratavam de algo que afeta o jogador (glitch removido, nota no Metacritic) e os piores de explicação/recorde, então tema sobre o futuro do online/RP, com fonte primária (registro oficial)."
+  },
+  {
+    "data": "2026-12-28",
+    "perfil": "fin",
+    "tema": "Novo calendário do Bolsa Família (Portaria MDS nº 1.243, de 22/12/2026; MDS 23/12): a partir de março de 2027 os pagamentos passam de 10 para 4 dias úteis seguidos, a partir da 3ª semana do mês, pelo final do NIS (1-2; 3-5; 6-8; 9-0); janeiro e fevereiro são meses de transição",
+    "fontes": [
+      "https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis",
+      "https://www.in.gov.br/web/dou/-/portaria-mds-n-1.243-de-22-de-dezembro-de-2026-752398766"
+    ],
+    "hashtags": "#reels #viral #financas #bolsafamilia #dinheiro",
+    "horario": "2026-12-28T12:00:00-03:00",
+    "post_id": "6b32463ec2d107f90361d089",
+    "video": "videos/fin/2026-12-28-bolsa-familia-calendario-2027.mp4",
+    "aprendizado": "Retenção média de 6% (<25%): 3 cenas e 34 s; os melhores posts eram datas/regras práticas que mexem no bolso (IPVA, juro do MCMV) e os piores eram macro (PIB do BC, salário mínimo por hora), então tema de calendário prático com fonte oficial em vez do Boletim Focus; gancho no formato 'Pare tudo: X já tem data'."
+  },
+  {
+    "data": "2026-12-28",
+    "perfil": "f1",
+    "tema": "Verstappen ao Blick (27/12/2026): pesa 80 kg com capacete e o ideal seriam 78 ('cada grama conta'); regra da FIA (Reg. Técnico 2026, art. C4.5.2): massa de referência do piloto + lastro >= 82 kg; 76 vitórias na carreira (Jolpica-F1, 2016-2026), 15 a menos que as 91 de Schumacher, 'possível em 4 anos'",
+    "fontes": [
+      "https://www.blick.ch/sport/formel1/verstappen-im-interview-ueber-ziele-saison-und-antonelli/3ewl613",
+      "https://blog.f1livepulse.com/pt/verstappen-aponta-o-peso-como-seu-problema-para-a-f1-2027",
+      "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf",
+      "https://api.jolpi.ca/ergast/f1"
+    ],
+    "hashtags": "#reels #viral #f1 #formula1 #verstappen",
+    "horario": "2026-12-28T19:00:00-03:00",
+    "post_id": "6b32464b566862e1b5c61e98",
+    "video": "videos/f1/2026-12-28-verstappen-peso-78kg.mp4",
+    "aprendizado": "Retenção média de 12% (<25%): 3 cenas e 34 s com o número no gancho; melhores posts usaram gancho curto com nome/fato e pergunta no fim, então gancho 'Pare tudo: Verstappen quer perder 2 quilos' e CTA de opinião (passa Schumacher?)."
+  },
+  {
+    "data": "2026-12-28",
+    "perfil": "gta",
+    "tema": "Opção oculta 'Reduce Vignetting' nos arquivos do GTA 6 (datamine de Tex2, 26/12/2026): descrição 'suaviza os efeitos de vinheta da câmera', escondida do menu, Rockstar pode ativar pelo servidor segundo Tex2; só reduz, não desliga; Rockstar não anunciou (VICE 26/12; GTA BOOM 27/12)",
+    "fontes": [
+      "https://x.com/TexFunz2/status/2136763217397354645",
+      "https://www.vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch/",
+      "https://www.gtaboom.com/dataminer-says-gta-6-files-contain-a-hidden-reduce-vignetting-setting-2bd5",
+      "https://en.gamegpu.com/news/igry/rockstar-games-dobavila-skrytuyu-nastrojku-reduce-vignetting-v-fajly-gta-6"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "horario": "2026-12-28T20:00:00-03:00",
+    "post_id": "6b32465871989f398817ab3d",
+    "video": "videos/gta/2026-12-28-vinheta-escondida.mp4",
+    "aprendizado": "Retenção média de 7% (<25%): 3 cenas e 32 s; melhores posts eram mudanças no jogo que afetam o jogador (glitch removido, nota no Metacritic) e os 2 piores abriam com 'Pare tudo:' sobre PC/mods, então tema de configuração do jogo e gancho em pergunta direta ao jogador ('Você viu?'), como o melhor post."
   }
 ]
