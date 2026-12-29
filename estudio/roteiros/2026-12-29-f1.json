@@ -1,0 +1,44 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Entrevista de 27/12",
+    "big": "Último ano?",
+    "sub": "Verstappen pensou em parar",
+    "ask": "Você sabia?",
+    "source": "fonte: Motorsport.com (27/12/2026)",
+    "falado": "Verstappen quase largou a F1, mas ficou. Você sabia?",
+    "legenda": "Verstappen quase largou a F1, mas ficou. Você sabia?"
+  },
+  "cenas": [
+    {
+      "kicker": "O que ele disse",
+      "bigText": "Último ano",
+      "label": "disse à família e ao empresário",
+      "source": "fonte: Motorsport.com (27/12/2026)",
+      "falado": "Verstappen contou que, no início de 2026, disse em casa: este pode muito bem ser o meu último ano.",
+      "legenda": "Verstappen contou que, no início de 2026, disse em casa: \"este pode muito bem ser o meu último ano\"."
+    },
+    {
+      "kicker": "O motivo",
+      "bigText": "Regras 2026",
+      "label": "pediu à Red Bull para pausar o contrato",
+      "source": "fonte: Motorsport.com (27/12/2026)",
+      "falado": "O motivo foram as regras de dois mil e vinte e seis. Ele pediu à Red Bull para pausar as conversas de contrato.",
+      "legenda": "O motivo foram as regras de 2026. Ele pediu à Red Bull para pausar as conversas de contrato."
+    },
+    {
+      "kicker": "Mas ficou",
+      "bigText": "341 pts",
+      "label": "vice, 5 vitórias; contrato até 2030",
+      "source": "fonte: Jolpica-F1; Motorsport.com",
+      "falado": "No fim, ficou: foi vice com trezentos e quarenta e um pontos e cinco vitórias, e tem contrato até o fim de dois mil e trinta.",
+      "legenda": "No fim, ficou: foi vice com 341 pontos e 5 vitórias, e tem contrato até o fim de 2030."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: ele larga antes de 2030?",
+    "falado": "Segue o perfil e comenta: ele larga a F1 antes de dois mil e trinta?",
+    "legenda": "Segue o perfil e comenta: ele larga a F1 antes de 2030?"
+  }
+}

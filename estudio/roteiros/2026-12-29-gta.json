@@ -1,0 +1,46 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Processo em NY",
+    "big": "Boobie",
+    "sub": "ator diz que tem o rosto dele",
+    "ask": "Você viu?",
+    "source": "fonte: TMZ e IGN (28/12/2026)",
+    "falado": "Um ator processou a Rockstar por causa do Boobie. Você viu?",
+    "legenda": "Um ator processou a Rockstar por causa do Boobie. Você viu?"
+  },
+  "cenas": [
+    {
+      "kicker": "Ação de 22/12",
+      "bigText": "Processo",
+      "label": "contra a Rockstar, em Nova York",
+      "source": "fonte: Suprema Corte do Condado de NY, via Parade",
+      "falado": "Em vinte e dois de dezembro, o ator George Anthony Richardson processou a Rockstar e a Take-Two em Nova York.",
+      "legenda": "Em 22 de dezembro, o ator George Anthony Richardson processou a Rockstar e a Take-Two em Nova York."
+    },
+    {
+      "kicker": "A acusação",
+      "bigText": "Rosto",
+      "label": "usado além do contrato, diz ele",
+      "source": "fonte: processo, via Sportskeeda (29/12)",
+      "stamp": "SÓ ACUSAÇÃO",
+      "falado": "Ele diz que usaram o rosto e o físico dele no Boobie Ike além do que os contratos permitiam.",
+      "legenda": "Ele diz que usaram o rosto e o físico dele no Boobie Ike além do que os contratos permitiam."
+    },
+    {
+      "kicker": "Nos créditos",
+      "bigText": "Mike Forbs",
+      "label": "é quem faz o Boobie no jogo",
+      "source": "fonte: créditos do GTA 6, via Sportskeeda",
+      "stamp": "NADA JULGADO",
+      "falado": "Nos créditos, o Boobie é do Mike Forbs. O ator aparece como população local. E nada foi julgado ainda.",
+      "legenda": "Nos créditos, o Boobie é do Mike Forbs. O ator aparece como \"população local\". E nada foi julgado ainda."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: ele tem razão?",
+    "falado": "Segue o perfil e comenta: você acha que ele tem razão?",
+    "legenda": "Segue o perfil e comenta: você acha que ele tem razão?"
+  }
+}

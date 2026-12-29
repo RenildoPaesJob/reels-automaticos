@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Salário de dezembro",
+    "big": "7/1",
+    "sub": "quinta-feira, prazo final",
+    "ask": "Já marcou?",
+    "source": "fonte: CLT, art. 459, § 1º",
+    "falado": "Seu salário cai até sete de janeiro. Sabia?",
+    "legenda": "Seu salário cai até 7 de janeiro. Sabia?"
+  },
+  "cenas": [
+    {
+      "kicker": "A regra da CLT",
+      "bigText": "5º dia útil",
+      "label": "do mês seguinte ao trabalhado",
+      "source": "fonte: CLT, art. 459, § 1º",
+      "falado": "Pela CLT, o salário mensal deve ser pago até o quinto dia útil do mês seguinte.",
+      "legenda": "Pela CLT, o salário mensal deve ser pago até o 5º dia útil do mês seguinte."
+    },
+    {
+      "kicker": "Sábado conta",
+      "bigText": "Dia 2 a 7",
+      "label": "1º/1 é feriado; domingo não conta",
+      "source": "fonte: IN SRT nº 1 (7/11/1989)",
+      "falado": "Sábado conta como dia útil; domingo e feriado, não. Primeiro de janeiro é feriado, então a conta é dia dois, quatro, cinco, seis e sete.",
+      "legenda": "Sábado conta como dia útil; domingo e feriado, não. 1º de janeiro é feriado, então a conta é dia 2, 4, 5, 6 e 7."
+    },
+    {
+      "kicker": "Atenção",
+      "bigText": "Municipal",
+      "label": "pode empurrar a data na sua cidade",
+      "source": "fonte: ND Mais (28/12/2026)",
+      "falado": "Feriado municipal no começo do mês pode adiar o prazo. Confira também a convenção da sua categoria.",
+      "legenda": "Feriado municipal no começo do mês pode adiar o prazo. Confira também a convenção da sua categoria."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem é CLT",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Sua empresa paga antes ou no limite?",
+    "legenda": "Conteúdo educativo, não é recomendação. Sua empresa paga antes ou no limite?"
+  }
+}
