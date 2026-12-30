@@ -1,0 +1,44 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Voto dos pilotos 2026",
+    "big": "2º lugar",
+    "sub": "para o campeão Antonelli",
+    "ask": "Concorda?",
+    "source": "fonte: Formula1.com (22/12/2026)",
+    "falado": "Antonelli foi campeão, mas ficou em segundo no voto dos pilotos. Concorda?",
+    "legenda": "Antonelli foi campeão, mas ficou em 2º no voto dos pilotos. Concorda?"
+  },
+  "cenas": [
+    {
+      "kicker": "6 anos seguidos",
+      "bigText": "Verstappen",
+      "label": "1º no voto, vice no campeonato",
+      "source": "fonte: Formula1.com (22/12/2026)",
+      "falado": "Pela sexta vez seguida, os pilotos elegeram Max Verstappen o melhor do ano. E em dois mil e vinte e seis ele foi só o vice-campeão.",
+      "legenda": "Pela 6ª vez seguida, os pilotos elegeram Max Verstappen o melhor do ano. E em 2026 ele foi só o vice-campeão."
+    },
+    {
+      "kicker": "Como funciona",
+      "bigText": "25 a 1",
+      "label": "voto anônimo, pontos como num GP",
+      "source": "fonte: Formula1.com (22/12/2026)",
+      "falado": "O voto é anônimo. Cada piloto monta o seu top dez, e os pontos seguem a tabela de corrida: vinte e cinco para o primeiro, um para o décimo.",
+      "legenda": "O voto é anônimo. Cada piloto monta o seu top 10, e os pontos seguem a tabela de corrida: 25 para o 1º, 1 para o 10º."
+    },
+    {
+      "kicker": "O resto do top 5",
+      "bigText": "Norris 3º",
+      "label": "Hamilton 4º e Leclerc 5º",
+      "source": "fonte: Formula1.com (22/12/2026)",
+      "falado": "Depois vêm Lando Norris em terceiro, Lewis Hamilton em quarto e Charles Leclerc em quinto.",
+      "legenda": "Depois vêm Lando Norris em 3º, Lewis Hamilton em 4º e Charles Leclerc em 5º."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: quem é o seu nº 1?",
+    "falado": "Segue o perfil e comenta: quem foi o melhor piloto de dois mil e vinte e seis pra você?",
+    "legenda": "Segue o perfil e comenta: quem foi o melhor piloto de 2026 pra você?"
+  }
+}
