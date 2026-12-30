@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Mega da Virada",
+    "big": "1 em 50 mi",
+    "sub": "chance da aposta de R$ 6",
+    "ask": "Sabia?",
+    "source": "fonte: Caixa, via g1 e ND+ (30/12/2026)",
+    "falado": "Seus seis reais na Mega valem uma chance em cinquenta milhões.",
+    "legenda": "Seus R$ 6 na Mega valem 1 chance em 50 milhões."
+  },
+  "cenas": [
+    {
+      "kicker": "De onde vem a conta",
+      "bigText": "50.063.860",
+      "label": "jeitos de escolher 6 de 60 números",
+      "source": "fonte: Caixa; conta C(60,6)",
+      "falado": "São cinquenta milhões, sessenta e três mil, oitocentos e sessenta jeitos de escolher seis números entre sessenta. Qualquer combinação tem a mesma chance.",
+      "legenda": "São 50.063.860 jeitos de escolher 6 números entre 60. Qualquer combinação tem a mesma chance."
+    },
+    {
+      "kicker": "O prêmio estimado",
+      "bigText": "R$ 1 bi",
+      "label": "apostas até 22h de 31/12; sorteio 1º/1",
+      "source": "fonte: Caixa, via g1 (30/12/2026)",
+      "falado": "A Caixa estima um prêmio de um bilhão de reais. Dá para apostar até as vinte e duas horas do dia trinta e um, e o sorteio é dia primeiro, às onze.",
+      "legenda": "A Caixa estima um prêmio de R$ 1 bilhão. Dá para apostar até as 22h do dia 31, e o sorteio é dia 1º, às 11h."
+    },
+    {
+      "kicker": "Regra mudou em dezembro",
+      "bigText": "41,68%",
+      "label": "vai a prêmio e IR; antes, 43,79%",
+      "source": "fonte: MP 1.407/2026, via Migalhas (29/12)",
+      "falado": "E uma medida provisória de dezembro baixou de quarenta e três vírgula setenta e nove para quarenta e um vírgula sessenta e oito por cento a parte da arrecadação que vai para prêmios e imposto.",
+      "legenda": "E uma medida provisória de dezembro baixou de 43,79% para 41,68% a parte da arrecadação que vai para prêmios e imposto."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem vai apostar",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Você sabia que a chance era tão pequena?",
+    "legenda": "Conteúdo educativo, não é recomendação. Você sabia que a chance era tão pequena?"
+  }
+}

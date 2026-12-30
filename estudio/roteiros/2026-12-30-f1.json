@@ -1,0 +1,47 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Taxa de inscrição 2027",
+    "big": "US$ 7,18 mi",
+    "sub": "estimativa, conta da Mercedes",
+    "ask": "Sabia?",
+    "source": "fonte: PlanetF1, via Grande Prêmio (30/12/2026)",
+    "falado": "Você sabia? Ser campeã vai custar sete milhões de dólares à Mercedes.",
+    "legenda": "Você sabia? Ser campeã vai custar 7 milhões de dólares à Mercedes."
+  },
+  "cenas": [
+    {
+      "kicker": "Quase 7 equipes juntas",
+      "bigText": "US$ 7,22 mi",
+      "label": "Racing Bulls a Cadillac somadas",
+      "stamp": "ESTIMATIVA, NÃO OFICIAL",
+      "source": "fonte: PlanetF1, via Grande Prêmio (30/12)",
+      "falado": "A inscrição de dois mil e vinte e sete da Mercedes é estimada em sete vírgula dezoito milhões. As sete equipes de fora do top quatro, somadas, pagam só quarenta e dois mil a mais.",
+      "legenda": "A inscrição de 2027 da Mercedes é estimada em US$ 7,18 milhões. As 7 equipes de fora do top 4, somadas, pagam só US$ 42 mil a mais."
+    },
+    {
+      "kicker": "Cada ponto tem preço",
+      "bigText": "US$ 8.760",
+      "label": "por ponto da campeã; demais, US$ 7.300",
+      "stamp": "ESTIMATIVA, NÃO OFICIAL",
+      "source": "fonte: PlanetF1; pontos: Jolpica-F1",
+      "falado": "A taxa cresce com os pontos do ano anterior. A campeã paga cerca de oito mil e setecentos dólares por ponto, e a Mercedes fez setecentos e trinta e seis.",
+      "legenda": "A taxa cresce com os pontos do ano anterior. A campeã paga cerca de US$ 8.760 por ponto, e a Mercedes fez 736."
+    },
+    {
+      "kicker": "Zero ponto",
+      "bigText": "US$ 730 mil",
+      "label": "Cadillac paga só a taxa fixa",
+      "stamp": "ESTIMATIVA, NÃO OFICIAL",
+      "source": "fonte: PlanetF1, via Grande Prêmio (30/12)",
+      "falado": "A Cadillac não pontuou em dois mil e vinte e seis e paga só a parte fixa, uns setecentos e trinta mil dólares. A FIA não divulgou as faturas.",
+      "legenda": "A Cadillac não pontuou em 2026 e paga só a parte fixa, uns US$ 730 mil. A FIA não divulgou as faturas."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: a regra é justa?",
+    "falado": "Segue o perfil e comenta: é justo a campeã pagar mais?",
+    "legenda": "Segue o perfil e comenta: é justo a campeã pagar mais?"
+  }
+}
