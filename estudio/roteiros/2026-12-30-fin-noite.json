@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Reforma tributária",
+    "big": "Em março",
+    "sub": "cobrança da CBS e do IBS",
+    "ask": "Sabia?",
+    "source": "fonte: Receita Federal/CGIBS (23/12/2026)",
+    "falado": "Pare tudo: o novo imposto não começa dia primeiro.",
+    "legenda": "Pare tudo: o novo imposto não começa dia 1º."
+  },
+  "cenas": [
+    {
+      "kicker": "Nova data",
+      "bigText": "1º/3/2027",
+      "label": "cobrança de CBS, IBS e Imposto Seletivo",
+      "source": "fonte: nota conjunta Receita Federal/CGIBS (23/12/2026)",
+      "falado": "A Receita Federal confirmou: a cobrança da CBS, do IBS e do Imposto Seletivo começa em primeiro de março de dois mil e vinte e sete, e não em janeiro. O adiamento veio de um acordo no STF.",
+      "legenda": "A Receita Federal confirmou: a cobrança da CBS, do IBS e do Imposto Seletivo começa em 1º de março de 2027, e não em janeiro. O adiamento veio de um acordo no STF."
+    },
+    {
+      "kicker": "Janeiro e fevereiro",
+      "bigText": "Tudo igual",
+      "label": "PIS, Cofins e IPI seguem como hoje",
+      "source": "fonte: nota conjunta Receita Federal/CGIBS (23/12/2026)",
+      "falado": "Em janeiro e fevereiro, PIS, Cofins e IPI continuam com as regras de hoje. As notas fiscais mostram a CBS e o IBS só como teste, sem cobrança.",
+      "legenda": "Em janeiro e fevereiro, PIS, Cofins e IPI continuam com as regras de hoje. As notas fiscais mostram a CBS e o IBS só como teste, sem cobrança."
+    },
+    {
+      "kicker": "Na nota fiscal",
+      "bigText": "10,4%",
+      "label": "de CBS, mais 0,1% de IBS em teste",
+      "source": "fonte: Senado, Resolução nº 61/2026; Receita Federal",
+      "falado": "Na nota, a CBS aparece com dez vírgula quatro por cento e o IBS com zero vírgula um. Somados, dão dez e meio, a alíquota de referência que o Senado fixou para dois mil e vinte e sete.",
+      "legenda": "Na nota, a CBS aparece com 10,4% e o IBS com 0,1%. Somados, dão 10,5%, a alíquota de referência que o Senado fixou para 2027."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem tem empresa",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Você sabia que ficou para março?",
+    "legenda": "Conteúdo educativo, não é recomendação. Você sabia que ficou para março?"
+  }
+}
