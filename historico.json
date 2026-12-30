@@ -1353,5 +1353,48 @@
     "post_id": "6b3397a508b98c8bb3f68aac",
     "video": "videos/gta/2026-12-29-processo-boobie-ike.mp4",
     "aprendizado": "Retenção média de 6% (<25%): 3 cenas e 30 s; o melhor post abriu com pergunta direta ao jogador e os piores tinham 'Pare tudo:', então gancho 'Você viu?' (hookscore 77) e CTA de opinião; tema do filtro amarelo descartado por ser só alegação sem prova e próximo do post de ontem (vinheta)."
+  },
+  {
+    "data": "2026-12-30",
+    "perfil": "fin",
+    "tema": "Mega da Virada 2026 (sorteio 1º/1/2027 às 11h, apostas até 22h de 31/12): aposta de R$ 6 com 6 números = 1 chance em 50.063.860 (C(60,6), conferido em Python; Caixa); prêmio estimado de R$ 1 bilhão (Caixa); MP 1.407/2026 (10/12) baixou de 43,79% para 41,68% a parte da arrecadação para prêmios e IR; conteúdo educativo sobre probabilidade, sem incentivo a apostar",
+    "fontes": [
+      "https://g1.globo.com/loterias/noticia/2026/12/30/mega-da-virada-2026-paga-r-1-bi-ate-quando-posso-jogar.ghtml",
+      "https://ndmais.com.br/loterias/chance-ganhar-mega-da-virada/",
+      "https://www.migalhas.com.br/quentes/471234/entenda-como-mp-pode-reduzir-premio-da-mega-da-virada-em-r-40-milhoes"
+    ],
+    "hashtags": "#reels #viral #financas #megadavirada #dinheiro",
+    "horario": "2026-12-30T12:00:00-03:00",
+    "post_id": "6b34e9cc6fcef7f14cecb91a",
+    "video": "videos/fin/2026-12-30-chance-mega-da-virada.mp4",
+    "aprendizado": "Retenção média de 6% (<25%): 3 cenas e número mais forte (1 em 50 mi) no gancho (hookscore 81); os melhores posts foram 'conta prática no bolso' com data (IPVA, MCMV) e os piores, macro (PIB/BC), então tema prático e datado; #dinheiro mantida por estar no post de maior alcance (IPVA). Corte da desoneração da gasolina descartado: ainda era só plano (Reuters 29/12, sem decreto)."
+  },
+  {
+    "data": "2026-12-30",
+    "perfil": "f1",
+    "tema": "Taxas de inscrição da F1 2027 (estimativa do PlanetF1, via Grande Prêmio 30/12/2026; FIA não divulga faturas): Mercedes campeã ~US$ 7,18 mi; as 7 equipes fora do top 4 somam US$ 7,22 mi (só US$ 42.540 a mais); campeã paga ~US$ 8.760 por ponto x US$ 7.300 das demais; Mercedes fez 736 pts (Jolpica-F1); Cadillac, 0 pt, paga só a fixa de ~US$ 730.060",
+    "fontes": [
+      "https://grandepremio.com/en/f1/mercedes-faces-almost-as-much-in-2027-f1-entry-fees-as-seven-rival-teams-combined/",
+      "https://api.jolpi.ca/ergast/f1/2026/constructorstandings.json"
+    ],
+    "hashtags": "#reels #viral #f1 #mercedes #formula1",
+    "horario": "2026-12-30T19:00:00-03:00",
+    "post_id": "6b34e9d5efeef029ca0121b1",
+    "video": "videos/f1/2026-12-30-taxa-inscricao-mercedes.mp4",
+    "aprendizado": "Retenção média de 14% (<25%): 3 cenas; 'dinheiro em jogo' e gancho em pergunta ('Você sabia?') estão entre os melhores e 'Pare tudo:' entre os piores, então gancho 'Você sabia?' (hookscore 64) com o valor no início; hashtags de maior volume ligadas ao tema: #mercedes (41,1M) e #formula1 (11,3M, IQHashtags)."
+  },
+  {
+    "data": "2026-12-30",
+    "perfil": "gta",
+    "tema": "Glitch do cofre em GTA 6 (Notebookcheck 30/12/2026; Reddit r/GTA6): atirar na maçaneta com submetralhadora empurra a porta do cofre; o normal é abrir só a partir do capítulo 4; jogadores relatam ~US$ 80 mil já no capítulo 3 e pouco mais de US$ 100 mil; só funciona na Fleeca de Ocean Beach e o alarme dispara (relatos de jogadores)",
+    "fontes": [
+      "https://www.notebookcheck.net/GTA-6-Players-discover-bank-vault-glitch-with-up-to-100-000-in-loot.1491871.0.html",
+      "https://www.reddit.com/r/GTA6/comments/1ywwqg2/chinese_player_on_gta_6_discovered_a_bug_that/"
+    ],
+    "hashtags": "#reels #viral #gta #gta6 #gamer",
+    "horario": "2026-12-30T20:00:00-03:00",
+    "post_id": "6b34eadb0ddb17bb3ed1354f",
+    "video": "videos/gta/2026-12-30-glitch-cofre-fleeca.mp4",
+    "aprendizado": "Retenção média de 6% (<25%): 3 cenas e 37 s; o melhor post do perfil foi sobre glitch de dinheiro com gancho em pergunta, então repeti o tipo (glitch novo) e o formato 'Você testou?' (hookscore 83), com selo de relato de jogadores."
   }
 ]
