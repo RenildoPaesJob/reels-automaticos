@@ -1,0 +1,46 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Atualização silenciosa",
+    "big": "6h → 3h",
+    "sub": "até o casal começar a esfriar",
+    "ask": "Notou?",
+    "source": "fonte: Dexerto (30/12/2026); Game Rant (29/12)",
+    "falado": "A Rockstar cortou de seis para três horas. Você notou?",
+    "legenda": "A Rockstar cortou de 6 para 3 horas. Você notou?"
+  },
+  "cenas": [
+    {
+      "kicker": "O que mudou",
+      "bigText": "Metade",
+      "label": "do tempo até a relação começar a cair",
+      "stamp": "DATAMINE, NÃO OFICIAL",
+      "source": "fonte: Tex2 (GTAForums), via Dexerto",
+      "falado": "Segundo o dataminer Tex2, uma atualização recente cortou pela metade o tempo até a relação de Jason e Lucia começar a cair: de seis para três horas do jogo.",
+      "legenda": "Segundo o dataminer Tex2, uma atualização recente cortou pela metade o tempo até a relação de Jason e Lucia começar a cair: de 6 para 3 horas do jogo."
+    },
+    {
+      "kicker": "Na prática",
+      "bigText": "15 min",
+      "label": "reais; dá para perder 5 pontos",
+      "stamp": "DATAMINE, NÃO OFICIAL",
+      "source": "fonte: Dexerto (30/12/2026)",
+      "falado": "Três horas do jogo dão uns quinze minutos reais. E o encontro com o parceiro leva uns quinze minutos para aparecer, então você pode perder cinco pontos antes.",
+      "legenda": "3 horas do jogo dão uns 15 minutos reais. E o encontro com o parceiro leva uns 15 minutos para aparecer, então você pode perder 5 pontos antes."
+    },
+    {
+      "kicker": "Fora das notas",
+      "bigText": "Sem aviso",
+      "label": "e atividades rendendo menos pontos",
+      "source": "fonte: Dexerto; Game Rant (29/12/2026)",
+      "falado": "A mudança não aparece nas notas da atualização, e a Rockstar não confirmou. O Tex2 diz ainda que várias atividades passaram a dar menos pontos.",
+      "legenda": "A mudança não aparece nas notas da atualização, e a Rockstar não confirmou. O Tex2 diz ainda que várias atividades passaram a dar menos pontos."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: sentiu a diferença?",
+    "falado": "Segue o perfil e comenta: você sentiu a diferença no seu jogo?",
+    "legenda": "Segue o perfil e comenta: você sentiu a diferença no seu jogo?"
+  }
+}
