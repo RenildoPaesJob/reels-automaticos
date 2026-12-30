@@ -1,0 +1,45 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Glitch do cofre",
+    "big": "US$ 100 mil",
+    "sub": "relato de jogadores",
+    "ask": "Testou?",
+    "source": "fonte: Notebookcheck (30/12/2026); Reddit r/GTA6",
+    "falado": "Glitch novo: cem mil dólares no cofre. Você testou?",
+    "legenda": "Glitch novo: 100 mil dólares no cofre. Você testou?"
+  },
+  "cenas": [
+    {
+      "kicker": "Como funciona",
+      "bigText": "A tiro",
+      "label": "cada tiro na maçaneta empurra a porta",
+      "source": "fonte: Notebookcheck (30/12/2026)",
+      "falado": "Jogadores mostram que dá para abrir o cofre atirando na maçaneta com uma submetralhadora. Cada tiro empurra a porta um pouco.",
+      "legenda": "Jogadores mostram que dá para abrir o cofre atirando na maçaneta com uma submetralhadora. Cada tiro empurra a porta um pouco."
+    },
+    {
+      "kicker": "Antes da hora",
+      "bigText": "Capítulo 3",
+      "label": "o normal é só a partir do Capítulo 4",
+      "stamp": "RELATO DE JOGADORES",
+      "source": "fonte: Notebookcheck; Reddit r/GTA6",
+      "falado": "Normalmente o cofre só abre a partir do capítulo quatro. Um jogador diz que pegou oitenta mil dólares já no capítulo três, e outro, pouco mais de cem mil.",
+      "legenda": "Normalmente o cofre só abre a partir do capítulo 4. Um jogador diz que pegou 80 mil dólares já no capítulo 3, e outro, pouco mais de 100 mil."
+    },
+    {
+      "kicker": "Mas atenção",
+      "bigText": "Só a Fleeca",
+      "label": "de Ocean Beach; e o alarme dispara",
+      "source": "fonte: Notebookcheck (30/12/2026)",
+      "falado": "Por enquanto, só funciona na agência Fleeca de Ocean Beach. E o alarme continua: quando você pega o dinheiro, a polícia já está a caminho.",
+      "legenda": "Por enquanto, só funciona na agência Fleeca de Ocean Beach. E o alarme continua: quando você pega o dinheiro, a polícia já está a caminho."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e comenta: conseguiu abrir?",
+    "falado": "Segue o perfil e comenta: você conseguiu abrir o cofre?",
+    "legenda": "Segue o perfil e comenta: você conseguiu abrir o cofre?"
+  }
+}
