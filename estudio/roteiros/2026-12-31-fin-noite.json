@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Gasolina a partir de 1º/1",
+    "big": "+R$ 3,40",
+    "sub": "de imposto num tanque de 50 litros",
+    "ask": "Vai abastecer hoje?",
+    "source": "fonte: decreto no DOU de 31/12/2026, via CBN; conta própria",
+    "falado": "Pare tudo: seu tanque pode subir três reais e quarenta amanhã.",
+    "legenda": "Pare tudo: seu tanque pode subir R$ 3,40 amanhã."
+  },
+  "cenas": [
+    {
+      "kicker": "Decreto de hoje",
+      "bigText": "R$ 0,10",
+      "label": "de PIS e Cofins por litro de gasolina A",
+      "source": "fonte: decreto no DOU de 31/12/2026, via CBN",
+      "falado": "Um decreto publicado hoje volta a cobrar parte do PIS e da Cofins na gasolina: dez centavos por litro da gasolina pura, a partir de primeiro de janeiro.",
+      "legenda": "Um decreto publicado hoje volta a cobrar parte do PIS e da Cofins na gasolina: R$ 0,10 por litro da gasolina pura, a partir de 1º de janeiro."
+    },
+    {
+      "kicker": "Na bomba",
+      "bigText": "R$ 0,068",
+      "label": "por litro, com 32% de etanol na mistura",
+      "source": "fonte: CBN (31/12/2026); conta conferida em Python",
+      "falado": "Como a gasolina do posto tem trinta e dois por cento de etanol, o imposto a mais fica em uns seis vírgula oito centavos por litro. Num tanque de cinquenta litros, três reais e quarenta. O preço final depende de cada posto.",
+      "legenda": "Como a gasolina do posto tem 32% de etanol, o imposto a mais fica em uns R$ 0,068 por litro. Num tanque de 50 litros, R$ 3,40. O preço final depende de cada posto."
+    },
+    {
+      "kicker": "Até 31 de janeiro",
+      "bigText": "Etanol",
+      "label": "segue sem PIS e Cofins; Cide continua zero",
+      "source": "fonte: decreto no DOU de 31/12/2026, via CBN",
+      "falado": "O etanol hidratado continua sem PIS e Cofins, e a Cide segue zerada. As regras valem até trinta e um de janeiro, quando o governo pode mudar tudo de novo.",
+      "legenda": "O etanol hidratado continua sem PIS e Cofins, e a Cide segue zerada. As regras valem até 31 de janeiro, quando o governo pode mudar tudo de novo."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem tem carro",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Você abastece com gasolina ou etanol?",
+    "legenda": "Conteúdo educativo, não é recomendação. Você abastece com gasolina ou etanol?"
+  }
+}
