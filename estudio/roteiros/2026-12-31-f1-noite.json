@@ -1,0 +1,44 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Calendário 2027",
+    "big": "10 sprints",
+    "sub": "em 24 GPs, contra 6 em 2026",
+    "ask": "Gostou?",
+    "source": "fonte: Formula1.com (09/12/2026)",
+    "falado": "Pare tudo: a F1 dois mil e vinte e sete terá dez sprints.",
+    "legenda": "Pare tudo: a F1 2027 terá 10 sprints."
+  },
+  "cenas": [
+    {
+      "kicker": "Recorde de sprints",
+      "bigText": "6 → 10",
+      "label": "corridas sprint em 24 GPs",
+      "source": "fonte: Formula1.com (09/12/2026); Sky Sports",
+      "falado": "A F1 sobe de seis para dez fins de semana com sprint, em vinte e quatro GPs. Austrália, Japão e Mônaco recebem sprint pela primeira vez.",
+      "legenda": "A F1 sobe de 6 para 10 fins de semana com sprint, em 24 GPs. Austrália, Japão e Mônaco recebem sprint pela primeira vez."
+    },
+    {
+      "kicker": "Primeira corrida",
+      "bigText": "14/03",
+      "label": "Bahrein, 12h no horário de Brasília",
+      "source": "fonte: Formula1.com (horários oficiais da FIA)",
+      "falado": "A temporada abre no Bahrein, em catorze de março, às dezoito horas de lá, meio-dia em Brasília. De hoje até lá, são setenta e três dias.",
+      "legenda": "A temporada abre no Bahrein, em 14/03, às 18h de lá, meio-dia em Brasília. De hoje até lá, são 73 dias."
+    },
+    {
+      "kicker": "GP de São Paulo",
+      "bigText": "07/11",
+      "label": "sprint no sábado, corrida às 14h",
+      "source": "fonte: Formula1.com (horários oficiais da FIA)",
+      "falado": "Interlagos tem sprint de novo: no sábado, às onze da manhã. A corrida é no domingo, sete de novembro, às duas da tarde.",
+      "legenda": "Interlagos tem sprint de novo: no sábado, às 11h. A corrida é no domingo, 07/11, às 14h."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "pra não perder nenhum GP",
+    "falado": "Qual GP de dois mil e vinte e sete você mais quer ver? Comenta aí.",
+    "legenda": "Qual GP de 2027 você mais quer ver? Comenta aí."
+  }
+}
