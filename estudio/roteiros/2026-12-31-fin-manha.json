@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Ranking de 2026",
+    "big": "8,29% x 4,33%",
+    "sub": "poupança contra Ibovespa no ano",
+    "ask": "Sabia?",
+    "source": "fonte: Elos Ayta, via UOL (31/12/2026)",
+    "falado": "Pare tudo: a poupança venceu a Bolsa em dois mil e vinte e seis.",
+    "legenda": "Pare tudo: a poupança venceu a Bolsa em 2026."
+  },
+  "cenas": [
+    {
+      "kicker": "1º lugar do ano",
+      "bigText": "13,92%",
+      "label": "CDI, entre 13 investimentos",
+      "source": "fonte: Elos Ayta, via UOL (31/12/2026)",
+      "falado": "O CDI, referência da renda fixa, rendeu treze vírgula noventa e dois por cento e ficou em primeiro entre treze investimentos. Mil reais viraram mil cento e trinta e nove.",
+      "legenda": "O CDI, referência da renda fixa, rendeu 13,92% e ficou em 1º entre 13 investimentos. R$ 1.000 viraram R$ 1.139."
+    },
+    {
+      "kicker": "Poupança x Bolsa",
+      "bigText": "Quase 2x",
+      "label": "poupança 8,29%, Ibovespa 4,33%",
+      "source": "fonte: Elos Ayta, via UOL (31/12/2026); B3",
+      "falado": "A poupança rendeu oito vírgula vinte e nove por cento, quase o dobro do Ibovespa, que subiu quatro vírgula trinta e três. Até setembro, a Bolsa liderava o ranking.",
+      "legenda": "A poupança rendeu 8,29%, quase o dobro do Ibovespa, que subiu 4,33%. Até setembro, a Bolsa liderava o ranking."
+    },
+    {
+      "kicker": "Último lugar",
+      "bigText": "-42,17%",
+      "label": "bitcoin em 2026",
+      "source": "fonte: Elos Ayta, via UOL (31/12/2026)",
+      "falado": "Na lanterna, o bitcoin caiu quarenta e dois por cento. Mil reais viraram quinhentos e setenta e oito. Rendimento passado não garante o futuro.",
+      "legenda": "Na lanterna, o bitcoin caiu 42%. R$ 1.000 viraram R$ 578. Rendimento passado não garante o futuro."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem investe",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Qual desses você tinha em dois mil e vinte e seis?",
+    "legenda": "Conteúdo educativo, não é recomendação. Qual desses você tinha em 2026?"
+  }
+}
