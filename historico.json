@@ -1517,5 +1517,21 @@
   "post_id": "6b363d620ddb17bb3e62e131",
   "video": "videos/gta/2026-12-31-mapa-areas-futuro-dlc.mp4",
   "aprendizado": "Retenção de 5%: 3 cenas e 39 s; segundo melhor tipo foi 'o que a Rockstar disse/não disse' (data falsa do Online), então usei a fala oficial de Donkin com pergunta aberta no CTA para puxar comentários (zero até agora); gancho 'Pare tudo' (hookscore 83)."
+ },
+ {
+  "data": "2026-12-31",
+  "perfil": "fin",
+  "turno": "noite",
+  "tema": "Gasolina volta a ter PIS/Cofins parcial em 1º/1/2027 (decreto no DOU de 31/12/2026, via CBN): R$ 17,81 + R$ 82,21 por m³ = R$ 0,10/L de gasolina A; com 32% de etanol anidro, ~R$ 0,068/L na bomba, R$ 3,40 num tanque de 50 L (conferido em Python); etanol hidratado segue isento, Cide zerada, regras até 31/01/2027; preço final depende do posto",
+  "fontes": [
+   "https://cbn.globo.com/economia/noticia/2026/12/31/governo-decide-prorrogar-parte-dos-incentivos-fiscais-sobre-combustiveis.ghtml",
+   "https://www.infomoney.com.br/economia/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro/",
+   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano"
+  ],
+  "hashtags": "#reels #viral #financas #economia #dinheiro",
+  "horario": "2026-12-31T18:00:00-03:00",
+  "post_id": "6b363ec92d966fc1e326ff0d",
+  "video": "videos/fin/2026-12-31-gasolina-pis-cofins-janeiro.mp4",
+  "aprendizado": "Melhores posts de finanças foram mudanças práticas com data (salário 7/1, IPVA): decreto do dia sobre a gasolina, com a conta do tanque no gancho (hookscore 86) e 3 cenas (46 s) por causa da retenção de 8%. Vagas livres: #economia (12,9 mi) e #dinheiro (7 mi), best-hashtags."
  }
 ]
