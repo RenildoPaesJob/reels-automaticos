@@ -1442,5 +1442,21 @@
   "post_id": "6b350a291ce30ac4b7ea39ee",
   "video": "videos/fin/2026-12-30-cbs-adiada-marco.mp4",
   "aprendizado": "Retenção média de 6% (<25%): 3 cenas e 45 s; os melhores posts foram datas/regras práticas que mudam no bolso (IPVA, MCMV), então escolhi a nova data da CBS, com gancho 'Pare tudo' (hookscore 85). Pesquisa feita com WebSearch/WebFetch porque o Firecrawl ficou sem créditos (2 falhas seguidas); hashtags das vagas livres escolhidas sem consulta de volume."
+ },
+ {
+  "data": "2026-12-31",
+  "perfil": "fin",
+  "turno": "manha",
+  "tema": "Ranking de investimentos de 2026 (Elos Ayta, via UOL 31/12/2026): CDI 1º com 13,92% (R$ 1.000 -> R$ 1.139); poupança 8,29% (5º), quase o dobro do Ibovespa 4,33% (6º); bitcoin último com -42,17% (R$ 1.000 -> R$ 578); conteúdo educativo, rendimento passado não garante futuro",
+  "fontes": [
+   "https://economia.uol.com.br/noticias/redacao/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo.htm",
+   "https://veja.abril.com.br/economia/em-2026-ibovespa-bate-e-perde-recorde-fecha-no-azul-mas-perde-para-o-cdi-e-a-inflacao/",
+   "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/30/bolsa-ibovespa-fechamento-ano-30-dezembro-2026.ghtm"
+  ],
+  "hashtags": "#reels #viral #financas #investimento #investimentos",
+  "horario": "2026-12-31T10:00:00-03:00",
+  "post_id": "6b363775897ea29066052df8",
+  "video": "videos/fin/2026-12-31-ranking-investimentos-2026.mp4",
+  "aprendizado": "Retenção média de 8% (<25%): 3 cenas e 43 s com o número mais forte no gancho; melhores posts foram contas práticas no bolso (salário, IPVA), então usei 'R$ 1.000 viraram...' e o gancho 'Pare tudo' (hookscore 82). Vagas livres: #investimento (11,2 mi posts, iqhashtags) e #investimentos (6,1 mi, best-hashtags)."
  }
 ]

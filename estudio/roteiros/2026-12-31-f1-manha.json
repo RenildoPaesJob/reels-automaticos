@@ -1,0 +1,45 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Vaga de chefe na Ferrari",
+    "big": "Horner?",
+    "sub": "ex-chefe da Red Bull foi procurado",
+    "ask": "Daria certo?",
+    "source": "fonte: BBC Sport (28/12/2026)",
+    "falado": "Pare tudo: a Ferrari procurou Christian Horner.",
+    "legenda": "Pare tudo: a Ferrari procurou Christian Horner."
+  },
+  "cenas": [
+    {
+      "kicker": "Sem chefe desde 14/12",
+      "bigText": "Horner",
+      "label": "procurado para substituir Vasseur",
+      "source": "fonte: BBC Sport (28/12/2026)",
+      "falado": "Sem chefe desde a saída de Vasseur, em catorze de dezembro, a Ferrari procurou Horner, segundo a BBC. O presidente John Elkann apoia. O CEO Benedetto Vigna é contra.",
+      "legenda": "Sem chefe desde a saída de Vasseur, em 14/12, a Ferrari procurou Horner, segundo a BBC. O presidente John Elkann apoia. O CEO Benedetto Vigna é contra."
+    },
+    {
+      "kicker": "Salário oferecido",
+      "bigText": "£5–6,7 mi",
+      "label": "por ano, contra cerca de £8 mi na Red Bull",
+      "source": "fonte: BBC Sport, citando fontes (28/12/2026)",
+      "stamp": "NÃO OFICIAL",
+      "falado": "Segundo fontes da BBC, a Ferrari pagaria entre cinco e seis vírgula sete milhões de libras por ano, menos que os cerca de oito milhões da Red Bull, mas com bônus gordo por um título.",
+      "legenda": "Segundo fontes da BBC, a Ferrari pagaria entre £5 mi e £6,7 mi por ano, menos que os cerca de £8 mi da Red Bull, mas com bônus gordo por um título."
+    },
+    {
+      "kicker": "O impasse",
+      "bigText": "Controle",
+      "label": "Horner quer responder só a Elkann",
+      "source": "fonte: BBC Sport (28/12/2026)",
+      "falado": "O impasse é o poder: Horner quer responder direto a Elkann. E o prazo aperta, porque o carro de dois mil e vinte e sete será apresentado em dezessete de fevereiro.",
+      "legenda": "O impasse é o poder: Horner quer responder direto a Elkann. E o prazo aperta, porque o carro de 2027 será apresentado em 17/02."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "pra saber quem a Ferrari escolhe",
+    "falado": "Horner na Ferrari daria certo? Comenta aí.",
+    "legenda": "Horner na Ferrari daria certo? Comenta aí."
+  }
+}
