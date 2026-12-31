@@ -1,0 +1,44 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Mapa de Leonida",
+    "big": "DLC?",
+    "sub": "a Rockstar deixou áreas para o futuro",
+    "ask": "Você quer?",
+    "source": "fonte: Kotaku (18/11/2026); GameHall (30/12/2026)",
+    "falado": "Pare tudo: a Rockstar guardou partes do mapa do GTA seis.",
+    "legenda": "Pare tudo: a Rockstar guardou partes do mapa do GTA 6."
+  },
+  "cenas": [
+    {
+      "kicker": "Portas fechadas",
+      "bigText": "Cassinos",
+      "label": "estão no mapa, mas não dá para entrar",
+      "source": "fonte: Kotaku, entrevista com a Rockstar (18/11/2026)",
+      "falado": "Os cassinos estão no mapa, mas não dá para entrar. Segundo Stephen Donkin, vice-presidente de design da Rockstar, a história de Jason e Lucia não era o lugar certo para apostas.",
+      "legenda": "Os cassinos estão no mapa, mas não dá para entrar. Segundo Stephen Donkin, vice-presidente de design da Rockstar, a história de Jason e Lucia não era o lugar certo para apostas."
+    },
+    {
+      "kicker": "O que a Rockstar disse",
+      "bigText": "Futuro",
+      "label": "mapa feito para o longo prazo",
+      "source": "fonte: Kotaku, Stephen Donkin (18/11/2026)",
+      "falado": "Ele disse que o mapa foi feito para o longo prazo, e que algumas áreas dão opções no futuro, se a jogabilidade ou a história precisarem delas.",
+      "legenda": "Ele disse que o mapa foi feito para o longo prazo, e que algumas áreas dão opções no futuro, se a jogabilidade ou a história precisarem delas."
+    },
+    {
+      "kicker": "Fãs investigando",
+      "bigText": "0 DLCs",
+      "label": "anunciadas até agora",
+      "source": "fonte: GameHall (30/12/2026)",
+      "falado": "Fãs já mapeiam casas e prédios que não dá para acessar. Mas, até agora, nenhuma expansão da campanha foi anunciada. É só especulação.",
+      "legenda": "Fãs já mapeiam casas e prédios que não dá para acessar. Mas, até agora, nenhuma expansão da campanha foi anunciada. É só especulação."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "pra saber primeiro se vier DLC",
+    "falado": "O que você queria numa DLC do GTA seis? Comenta aí.",
+    "legenda": "O que você queria numa DLC do GTA 6? Comenta aí."
+  }
+}
