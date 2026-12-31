@@ -1,0 +1,46 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Depois do patch de 8/12",
+    "big": "4 glitches",
+    "sub": "de dinheiro ainda funcionando",
+    "ask": "Já testou?",
+    "source": "fonte: Cosmic Book News (30/12/2026)",
+    "falado": "Pare tudo: o glitch de dinheiro voltou no GTA seis.",
+    "legenda": "Pare tudo: o glitch de dinheiro voltou no GTA 6."
+  },
+  "cenas": [
+    {
+      "kicker": "O truque do lanche",
+      "bigText": "US$ 8",
+      "label": "dois cachorros-quentes em Emerald Springs",
+      "source": "fonte: Cosmic Book News (30/12/2026)",
+      "stamp": "RELATO DE JOGADORES",
+      "falado": "O truque do cachorro-quente custa oito dólares. Em Emerald Springs, com um lanche em cada mão, você larga e pega a bolsa só mexendo a câmera. Jogadores passaram de cem mil dólares.",
+      "legenda": "O truque do cachorro-quente custa US$ 8. Em Emerald Springs, com um lanche em cada mão, você larga e pega a bolsa só mexendo a câmera. Jogadores passaram de US$ 100 mil."
+    },
+    {
+      "kicker": "O mais rápido",
+      "bigText": "O barco",
+      "label": "perto da loja do Yasmani, valor dobra",
+      "source": "fonte: Cosmic Book News (30/12/2026)",
+      "stamp": "RELATO DE JOGADORES",
+      "falado": "O mais rápido é o do barco, achado em vinte e nove de dezembro, perto da loja do Yasmani. Larga a bolsa dentro do barco, pega de novo, e o valor dobra.",
+      "legenda": "O mais rápido é o do barco, achado em 29/12, perto da loja do Yasmani. Larga a bolsa dentro do barco, pega de novo, e o valor dobra."
+    },
+    {
+      "kicker": "Antes de tentar",
+      "bigText": "Salve",
+      "label": "a Rockstar pode corrigir em qualquer patch",
+      "source": "fonte: Cosmic Book News (30/12/2026)",
+      "falado": "Faça um save manual antes: a bolsa pode zerar, e a Rockstar pode corrigir tudo na próxima atualização. Não é oficial, são relatos de jogadores.",
+      "legenda": "Faça um save manual antes: a bolsa pode zerar, e a Rockstar pode corrigir tudo na próxima atualização. Não é oficial, são relatos de jogadores."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "antes que a Rockstar corrija",
+    "falado": "Qual glitch funcionou pra você? Comenta aí.",
+    "legenda": "Qual glitch funcionou pra você? Comenta aí."
+  }
+}
