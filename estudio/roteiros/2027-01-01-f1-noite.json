@@ -1,0 +1,44 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Regra nova de 2027",
+    "big": "-15 km",
+    "sub": "em cada Grande Prêmio",
+    "ask": "Sabia?",
+    "source": "fonte: RaceFans e Crash.net (01/01/2027)",
+    "falado": "Pare tudo: as corridas da F1 vão ficar quinze quilômetros mais curtas.",
+    "legenda": "Pare tudo: as corridas da F1 vão ficar 15 km mais curtas."
+  },
+  "cenas": [
+    {
+      "kicker": "Distância máxima",
+      "bigText": "290 km",
+      "label": "eram 305 km; Mônaco fica de fora",
+      "source": "fonte: RaceFans e Crash.net (01/01/2027)",
+      "falado": "A distância máxima de um GP cai de trezentos e cinco para duzentos e noventa quilômetros, menos em Mônaco. São duas ou três voltas a menos, porque o motor novo gasta mais combustível.",
+      "legenda": "A distância máxima de um GP cai de 305 para 290 km, menos em Mônaco. São 2 ou 3 voltas a menos, porque o motor novo gasta mais combustível."
+    },
+    {
+      "kicker": "Embaixo do carro",
+      "bigText": "-300 mm",
+      "label": "prancha do assoalho: de 900 para 600 mm",
+      "source": "fonte: Crash.net (01/01/2027)",
+      "falado": "A prancha embaixo do carro encolhe trezentos milímetros, de novecentos para seiscentos. E acaba o limite de três horas para corridas interrompidas.",
+      "legenda": "A prancha embaixo do carro encolhe 300 mm, de 900 para 600. E acaba o limite de 3 horas para corridas interrompidas."
+    },
+    {
+      "kicker": "Pré-temporada",
+      "bigText": "4 dias",
+      "label": "de testes no Bahrein, de 24 a 27/02",
+      "source": "fonte: RaceFans e Crash.net (01/01/2027)",
+      "falado": "Os testes serão quatro dias no Bahrein, de vinte e quatro a vinte e sete de fevereiro. No grid, a única troca é o brasileiro Rafael Câmara na Haas.",
+      "legenda": "Os testes serão 4 dias no Bahrein, de 24 a 27 de fevereiro. No grid, a única troca é o brasileiro Rafael Câmara na Haas."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e acompanha a pré-temporada",
+    "falado": "Corrida mais curta é melhor ou pior? Comenta aí.",
+    "legenda": "Corrida mais curta é melhor ou pior? Comenta aí."
+  }
+}
