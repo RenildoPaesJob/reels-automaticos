@@ -1,0 +1,45 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Glitch do Thrax",
+    "big": "US$ 1.050",
+    "sub": "um farol que deixa o carro quase imortal",
+    "ask": "Já testou?",
+    "source": "fonte: VICE (28/12/2026)",
+    "falado": "Glitch novo: seu Thrax fica quase imortal por mil e cinquenta dólares.",
+    "legenda": "Glitch novo: seu Thrax fica quase imortal por US$ 1.050."
+  },
+  "cenas": [
+    {
+      "kicker": "A peça",
+      "bigText": "Farol",
+      "label": "Sport Hood Lights, na Wasteland Off-Road",
+      "source": "fonte: VICE (28/12/2026)",
+      "falado": "Leve o Truffade Thrax à oficina Wasteland Off-Road, no norte de Port Gellhorn, e instale o farol Sport Hood Lights, de mil e cinquenta dólares.",
+      "legenda": "Leve o Truffade Thrax à oficina Wasteland Off-Road, no norte de Port Gellhorn, e instale o farol Sport Hood Lights, de US$ 1.050."
+    },
+    {
+      "kicker": "O efeito",
+      "bigText": "Barreira",
+      "label": "invisível na frente do carro",
+      "source": "fonte: VICE (28/12/2026)",
+      "stamp": "EFEITO NÃO INTENCIONAL",
+      "falado": "O farol cria uma barreira invisível na frente do carro. Em batidas de frente, em alta velocidade, o motor não quebra.",
+      "legenda": "O farol cria uma barreira invisível na frente do carro. Em batidas de frente, em alta velocidade, o motor não quebra."
+    },
+    {
+      "kicker": "Mas atenção",
+      "bigText": "Só de frente",
+      "label": "a lataria ainda amassa",
+      "source": "fonte: VICE (28/12/2026)",
+      "falado": "A lataria continua amassando, e o teste foi só em batidas de frente. A Rockstar pode corrigir numa próxima atualização.",
+      "legenda": "A lataria continua amassando, e o teste foi só em batidas de frente. A Rockstar pode corrigir numa próxima atualização."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "pra não perder o próximo glitch",
+    "falado": "Qual carro você blindaria assim? Comenta aí.",
+    "legenda": "Qual carro você blindaria assim? Comenta aí."
+  }
+}
