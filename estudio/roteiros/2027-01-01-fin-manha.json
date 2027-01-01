@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Vale a partir de hoje",
+    "big": "R$ 1.743",
+    "sub": "novo salário mínimo de 2027",
+    "ask": "Sabia?",
+    "source": "fonte: Decreto 13.219/2026, via Agência Senado",
+    "falado": "Seu salário mínimo subiu cento e vinte e dois reais hoje. Sabia?",
+    "legenda": "Seu salário mínimo subiu R$ 122 hoje. Sabia?"
+  },
+  "cenas": [
+    {
+      "kicker": "Reajuste de 2027",
+      "bigText": "+R$ 122",
+      "label": "de R$ 1.621 para R$ 1.743 (7,53%)",
+      "source": "fonte: Agência Senado (28/12/2026); conta conferida",
+      "falado": "O mínimo passou de mil seiscentos e vinte e um para mil setecentos e quarenta e três reais. São cento e vinte e dois reais a mais, um aumento de sete vírgula cinco por cento.",
+      "legenda": "O mínimo passou de R$ 1.621 para R$ 1.743. São R$ 122 a mais, um aumento de 7,5%."
+    },
+    {
+      "kicker": "Quando cai na conta",
+      "bigText": "Fevereiro",
+      "label": "o valor novo aparece no salário de janeiro",
+      "source": "fonte: g1 (01/01/2027)",
+      "falado": "Mas atenção: o valor novo só aparece no salário pago em fevereiro, que é o salário de janeiro.",
+      "legenda": "Mas atenção: o valor novo só aparece no salário pago em fevereiro, que é o salário de janeiro."
+    },
+    {
+      "kicker": "Também sobem",
+      "bigText": "INSS",
+      "label": "piso do INSS, BPC e abono até R$ 1.743",
+      "source": "fonte: g1 (01/01/2027)",
+      "falado": "Aposentadorias do INSS no valor do piso, o BPC e o teto do abono PIS e Pasep também vão para mil setecentos e quarenta e três reais.",
+      "legenda": "Aposentadorias do INSS no valor do piso, o BPC e o teto do abono PIS/Pasep também vão para R$ 1.743."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem ganha o mínimo",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. O que você faria com cento e vinte e dois reais a mais?",
+    "legenda": "Conteúdo educativo, não é recomendação. O que você faria com R$ 122 a mais?"
+  }
+}
