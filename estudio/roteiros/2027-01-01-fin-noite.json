@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "MEI em 2027",
+    "big": "+R$ 6,10",
+    "sub": "por mês no boleto do DAS",
+    "ask": "Você é MEI?",
+    "source": "fonte: Agência Sebrae (24/12/2026)",
+    "falado": "Pare tudo: seu DAS do MEI ficou mais caro.",
+    "legenda": "Pare tudo: seu DAS do MEI ficou mais caro."
+  },
+  "cenas": [
+    {
+      "kicker": "Parte do INSS",
+      "bigText": "R$ 87,15",
+      "label": "5% do mínimo de R$ 1.743 (era R$ 81,05)",
+      "source": "fonte: Agência Sebrae (24/12/2026); conta conferida",
+      "falado": "O INSS do MEI é cinco por cento do salário mínimo. Com o mínimo de mil setecentos e quarenta e três, passa de oitenta e um e cinco para oitenta e sete e quinze.",
+      "legenda": "O INSS do MEI é 5% do salário mínimo. Com o mínimo de R$ 1.743, passa de R$ 81,05 para R$ 87,15."
+    },
+    {
+      "kicker": "Guia completa",
+      "bigText": "R$ 88,15",
+      "label": "comércio; serviços R$ 92,15; os dois R$ 93,15",
+      "source": "fonte: Agência Sebrae (24/12/2026)",
+      "falado": "Somando ICMS e ISS, a guia fica em oitenta e oito e quinze no comércio, noventa e dois e quinze nos serviços e noventa e três e quinze para quem faz os dois.",
+      "legenda": "Somando ICMS e ISS, a guia fica em R$ 88,15 no comércio, R$ 92,15 nos serviços e R$ 93,15 para quem faz os dois."
+    },
+    {
+      "kicker": "Quando muda",
+      "bigText": "Fevereiro",
+      "label": "guia de 20/01 ainda sai com o valor antigo",
+      "source": "fonte: Agência Sebrae (24/12/2026)",
+      "falado": "A guia que vence em vinte de janeiro ainda é de dezembro, com o valor antigo. O valor novo começa na guia que vence em fevereiro.",
+      "legenda": "A guia que vence em 20 de janeiro ainda é de dezembro, com o valor antigo. O valor novo começa na guia que vence em fevereiro."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra um amigo MEI",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Você paga o DAS em dia? Comenta aí.",
+    "legenda": "Conteúdo educativo, não é recomendação. Você paga o DAS em dia? Comenta aí."
+  }
+}
