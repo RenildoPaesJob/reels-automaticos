@@ -1,0 +1,44 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "Bônus da pré-venda",
+    "big": "31/03",
+    "sub": "prazo do mês grátis de GTA+ no PlayStation",
+    "ask": "Já resgatou?",
+    "source": "fonte: PlayStation e Rockstar Support",
+    "falado": "Pare tudo: seu GTA mais grátis vence em trinta e um de março.",
+    "legenda": "Pare tudo: seu GTA+ grátis vence em 31 de março."
+  },
+  "cenas": [
+    {
+      "kicker": "Quem tem direito",
+      "bigText": "Digital",
+      "label": "comprou o GTA 6 digital até 19/11/2026",
+      "source": "fonte: termos da oferta PlayStation; Rockstar Support",
+      "falado": "Quem comprou a versão digital do GTA seis até dezenove de novembro ganhou um mês de GTA mais. Um resgate por conta.",
+      "legenda": "Quem comprou a versão digital do GTA 6 até 19 de novembro ganhou um mês de GTA+. Um resgate por conta."
+    },
+    {
+      "kicker": "Prazos",
+      "bigText": "89 dias",
+      "label": "no PlayStation; no Xbox, 180 dias após a compra",
+      "source": "fonte: Rockstar Support; contagem a partir de 01/01/2027",
+      "falado": "No PlayStation, o prazo é trinta e um de março: faltam oitenta e nove dias. No Xbox, são cento e oitenta dias depois da compra.",
+      "legenda": "No PlayStation, o prazo é 31 de março: faltam 89 dias. No Xbox, são 180 dias depois da compra."
+    },
+    {
+      "kicker": "Cuidado",
+      "bigText": "Renova",
+      "label": "sozinho, pelo preço normal, até cancelar",
+      "source": "fonte: Rockstar Support; termos da oferta PlayStation",
+      "falado": "Atenção: depois do mês grátis, a assinatura renova sozinha pelo preço normal até você cancelar.",
+      "legenda": "Atenção: depois do mês grátis, a assinatura renova sozinha pelo preço normal até você cancelar."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem comprou na pré-venda",
+    "falado": "Você já resgatou o seu? Comenta aí.",
+    "legenda": "Você já resgatou o seu? Comenta aí."
+  }
+}
