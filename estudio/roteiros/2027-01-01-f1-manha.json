@@ -1,0 +1,44 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Lançamentos de 2027",
+    "big": "17/02",
+    "sub": "Ferrari revela o SF-27",
+    "ask": "Vai assistir?",
+    "source": "fonte: Sky Sports (30/12/2026)",
+    "falado": "Pare tudo: a Ferrari já marcou a data do carro novo.",
+    "legenda": "Pare tudo: a Ferrari já marcou a data do carro novo."
+  },
+  "cenas": [
+    {
+      "kicker": "Primeiro a aparecer",
+      "bigText": "08/02",
+      "label": "Williams, 50 anos da equipe no mesmo dia",
+      "source": "fonte: Sky Sports (30/12/2026)",
+      "falado": "A primeira é a Williams, em oito de fevereiro, exatamente cinquenta anos depois da fundação da equipe. Faltam trinta e oito dias.",
+      "legenda": "A primeira é a Williams, em 8 de fevereiro, exatamente 50 anos depois da fundação da equipe. Faltam 38 dias."
+    },
+    {
+      "kicker": "Ferrari e Alpine",
+      "bigText": "20 anos",
+      "label": "sem título de pilotos na Ferrari",
+      "source": "fonte: Sky Sports (30/12/2026)",
+      "falado": "Ferrari e Alpine mostram os carros no dia dezessete. A Ferrari chega a vinte anos sem título de pilotos, desde Kimi Raikkonen.",
+      "legenda": "Ferrari e Alpine mostram os carros no dia 17. A Ferrari chega a 20 anos sem título de pilotos, desde Kimi Raikkonen."
+    },
+    {
+      "kicker": "Todos juntos",
+      "bigText": "18/02",
+      "label": "as 11 equipes num evento em Milão",
+      "source": "fonte: Sky Sports (30/12/2026)",
+      "falado": "No dia dezoito, as onze equipes se reúnem num evento em Milão. Mercedes, Red Bull e McLaren ainda não marcaram data própria.",
+      "legenda": "No dia 18, as 11 equipes se reúnem num evento em Milão. Mercedes, Red Bull e McLaren ainda não marcaram data própria."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e acompanha a pré-temporada",
+    "falado": "Qual carro novo você mais quer ver? Comenta aí.",
+    "legenda": "Qual carro novo você mais quer ver? Comenta aí."
+  }
+}
