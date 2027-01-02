@@ -1,0 +1,44 @@
+{
+  "perfil": "f1",
+  "hook": {
+    "kicker": "Audi em 2026",
+    "big": "8º lugar",
+    "sub": "no 1º ano, a 3 pontos da Haas",
+    "ask": "Surpreendeu?",
+    "source": "fonte: Motorsport.com (01/01/2027)",
+    "falado": "Pare tudo: a Audi ficou só três pontos atrás da Haas.",
+    "legenda": "Pare tudo: a Audi ficou só 3 pontos atrás da Haas."
+  },
+  "cenas": [
+    {
+      "kicker": "Estreia da Audi",
+      "bigText": "29 pontos",
+      "label": "8ª entre os construtores em 2026",
+      "source": "fonte: Motorsport.com (01/01/2027)",
+      "falado": "No primeiro ano como Audi, a equipe somou vinte e nove pontos e terminou em oitavo entre os construtores, só três atrás da Haas.",
+      "legenda": "No primeiro ano como Audi, a equipe somou 29 pontos e terminou em 8º entre os construtores, só 3 atrás da Haas."
+    },
+    {
+      "kicker": "Reta final",
+      "bigText": "9 de 15",
+      "label": "últimos fins de semana com pontos",
+      "source": "fonte: Motorsport.com (01/01/2027)",
+      "falado": "Depois de um começo irregular, a Audi pontuou em nove dos últimos quinze fins de semana. Bortoleto foi nono na Austrália e oitavo em Silverstone.",
+      "legenda": "Depois de um começo irregular, a Audi pontuou em 9 dos últimos 15 fins de semana. Bortoleto foi 9º na Austrália e 8º em Silverstone."
+    },
+    {
+      "kicker": "Bortoleto diz",
+      "bigText": "Meta 2027",
+      "label": "\"Podíamos ser os últimos\", diz Bortoleto",
+      "source": "fonte: Bortoleto ao Motorsport.com, após Abu Dhabi",
+      "falado": "Bortoleto disse que a equipe podia estar brigando no fim do grid, como Aston Martin e Cadillac. Para 2027, o foco é quebrar menos e pontuar mais.",
+      "legenda": "Bortoleto disse que a equipe podia estar brigando no fim do grid, como Aston Martin e Cadillac. Para 2027, o foco é quebrar menos e pontuar mais."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "e torce pelo Bortoleto",
+    "falado": "A Audi passa a Haas em 2027? Comenta aí.",
+    "legenda": "A Audi passa a Haas em 2027? Comenta aí."
+  }
+}
