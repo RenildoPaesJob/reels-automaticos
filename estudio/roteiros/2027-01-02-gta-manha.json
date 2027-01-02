@@ -1,0 +1,45 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "CES 2027",
+    "big": "Dia 7/1",
+    "sub": "chefe da Take-Two no palco",
+    "ask": "PC ou Online?",
+    "source": "fonte: CES.tech, agenda oficial de keynotes",
+    "falado": "Pare tudo: o chefe da Take-Two fala no dia sete.",
+    "legenda": "Pare tudo: o chefe da Take-Two fala no dia 7."
+  },
+  "cenas": [
+    {
+      "kicker": "Quando",
+      "bigText": "15h",
+      "label": "de Brasília, quinta 7/1, em Las Vegas",
+      "source": "fonte: CES.tech (10h no horário local); fuso conferido",
+      "falado": "Strauss Zelnick, presidente da Take-Two, dona da Rockstar, faz um keynote na CES na quinta, sete de janeiro, às quinze horas de Brasília.",
+      "legenda": "Strauss Zelnick, CEO da Take-Two, dona da Rockstar, faz um keynote na CES na quinta, 7/1, às 15h de Brasília."
+    },
+    {
+      "kicker": "Com quem",
+      "bigText": "40 min",
+      "label": "conversa com Geoff Keighley, do The Game Awards",
+      "source": "fonte: CES.tech; CTA/PR Newswire",
+      "falado": "São quarenta minutos de conversa com Geoff Keighley, do The Game Awards, sobre a próxima era do entretenimento interativo.",
+      "legenda": "São 40 minutos de conversa com Geoff Keighley, do The Game Awards, sobre a próxima era do entretenimento interativo."
+    },
+    {
+      "kicker": "Pé no chão",
+      "bigText": "0",
+      "label": "anúncios de jogo confirmados na agenda",
+      "stamp": "PC E ONLINE: SÓ ESPECULAÇÃO",
+      "source": "fonte: CES.tech; InvenGlobal (01/01/2027)",
+      "falado": "Mas atenção: a agenda oficial não cita nenhum anúncio de jogo. Versão de PC e modo online ainda são só especulação dos fãs.",
+      "legenda": "Mas atenção: a agenda oficial não cita nenhum anúncio de jogo. Versão de PC e modo online ainda são só especulação dos fãs."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "que a gente conta o que rolar",
+    "falado": "O que você quer ouvir: PC ou Online? Comenta aí.",
+    "legenda": "O que você quer ouvir: PC ou Online? Comenta aí."
+  }
+}
