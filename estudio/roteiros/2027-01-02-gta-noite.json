@@ -1,0 +1,47 @@
+{
+  "perfil": "gta",
+  "hook": {
+    "kicker": "40 dias de vendas",
+    "big": "US$ 5,7 bi",
+    "sub": "estimativa, não oficial",
+    "ask": "Você comprou?",
+    "source": "estimativa Alinea Analytics (29/12/2026), via VICE",
+    "falado": "Pare tudo: GTA 6 teria faturado cinco vírgula sete bilhões de dólares.",
+    "legenda": "Pare tudo: GTA 6 teria faturado US$ 5,7 bilhões."
+  },
+  "cenas": [
+    {
+      "kicker": "Em 40 dias",
+      "bigText": "65,4 mi",
+      "label": "cópias no PS5 e Xbox até 28/12",
+      "stamp": "ESTIMATIVA · NÃO OFICIAL",
+      "source": "estimativa Alinea Analytics, via VICE (31/12/2026)",
+      "falado": "Segundo estimativa da consultoria Alinea, foram sessenta e cinco vírgula quatro milhões de cópias até vinte e oito de dezembro. A Take-Two ainda não confirmou.",
+      "legenda": "Segundo estimativa da consultoria Alinea, foram 65,4 milhões de cópias até 28/12. A Take-Two ainda não confirmou."
+    },
+    {
+      "kicker": "Semana do Natal",
+      "bigText": "US$ 204 mi",
+      "label": "3,6 vezes o 2º ao 5º lugar somados",
+      "stamp": "ESTIMATIVA · NÃO OFICIAL",
+      "source": "estimativa Alinea Analytics, via VICE; conta conferida",
+      "falado": "Só na semana do Natal, seriam duzentos e quatro milhões de dólares. Três vezes e meia o que os outros quatro jogos do top cinco fizeram juntos.",
+      "legenda": "Só na semana do Natal, seriam US$ 204 milhões: 3,6 vezes o que os outros 4 jogos do top 5 fizeram juntos."
+    },
+    {
+      "kicker": "Comparação",
+      "bigText": "4,5 anos",
+      "label": "o GTA 5 levou para chegar a US$ 6 bi",
+      "stamp": "ESTIMATIVA · NÃO OFICIAL",
+      "source": "via VICE (31/12/2026)",
+      "falado": "Para comparar: o GTA 5 levou mais de quatro anos e meio para chegar a seis bilhões. E o GTA 6 ainda nem saiu no PC.",
+      "legenda": "Para comparar: o GTA 5 levou mais de 4 anos e meio para chegar a US$ 6 bilhões. E o GTA 6 ainda nem saiu no PC."
+    }
+  ],
+  "outro": {
+    "titulo": "SEGUE",
+    "pill": "pra ver o número oficial",
+    "falado": "Você acha que passa de cem milhões de cópias? Comenta aí.",
+    "legenda": "Você acha que passa de 100 milhões de cópias? Comenta aí."
+  }
+}
