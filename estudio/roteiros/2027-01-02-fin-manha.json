@@ -1,0 +1,45 @@
+{
+  "perfil": "fin",
+  "hook": {
+    "kicker": "Metas para 2027",
+    "big": "48%",
+    "sub": "querem economizar dinheiro",
+    "ask": "Você também?",
+    "source": "fonte: Datafolha, 16 e 17/12/2026 (via Estadão)",
+    "falado": "Pare tudo: quarenta e oito por cento querem guardar dinheiro em 2027.",
+    "legenda": "Pare tudo: 48% querem guardar dinheiro em 2027."
+  },
+  "cenas": [
+    {
+      "kicker": "Meta número 1",
+      "bigText": "+4 pontos",
+      "label": "economizar: de 44% para 48% em um ano",
+      "source": "fonte: Datafolha; 2.002 entrevistas, margem 2 p.p.",
+      "falado": "Economizar é a meta número um e subiu de quarenta e quatro para quarenta e oito por cento em um ano.",
+      "legenda": "Economizar é a meta nº 1 e subiu de 44% para 48% em um ano."
+    },
+    {
+      "kicker": "Pessimismo recorde",
+      "bigText": "21%",
+      "label": "esperam ano pior para si (eram 11%)",
+      "source": "fonte: Datafolha; maior da série, iniciada em 2020",
+      "falado": "E vinte e um por cento esperam um ano pior para si. Eram onze por cento. É o maior nível desde 2020.",
+      "legenda": "E 21% esperam um ano pior para si. Eram 11%. É o maior nível desde 2020."
+    },
+    {
+      "kicker": "O peso das dívidas",
+      "bigText": "28,9%",
+      "label": "da renda das famílias vai para dívidas",
+      "source": "fonte: Banco Central, dado de outubro de 2026",
+      "falado": "Um motivo: segundo o Banco Central, as famílias comprometem vinte e oito vírgula nove por cento da renda com dívidas. Poupar começa por aí.",
+      "legenda": "Um motivo: segundo o Banco Central, as famílias comprometem 28,9% da renda com dívidas. Poupar começa por aí."
+    }
+  ],
+  "outro": {
+    "titulo": "SALVA",
+    "pill": "e manda pra quem quer poupar",
+    "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+    "falado": "Conteúdo educativo, não é recomendação. Qual é a sua meta de dinheiro para 2027? Comenta aí.",
+    "legenda": "Conteúdo educativo, não é recomendação. Qual é a sua meta de dinheiro para 2027? Comenta aí."
+  }
+}
